@@ -447,6 +447,85 @@ input[type="checkbox"] { width: 24px; height: 24px; accent-color: var(--amber); 
 .lesson-link svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
 .miss .lesson-link { margin-top: 4px; padding: 4px 0; }
 
+/* ---------- Practice examiner ---------- */
+.ex-choices { display: grid; gap: 8px; }
+.ex-choice {
+  display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; width: 100%; text-align: left;
+  padding: 13px 14px; min-height: 60px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface);
+  transition: border-color .15s, background .15s, transform .12s;
+}
+.ex-choice:active { transform: scale(.985); }
+.ex-choice .ttl { font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.2; }
+.ex-choice .meta { grid-column: 1; font-size: .78rem; color: var(--text-3); }
+.ex-choice .dot { grid-column: 2; grid-row: 1 / span 2; width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--line-strong); }
+.ex-choice[aria-checked="true"] { border-color: var(--amber); background: var(--amber-soft); }
+.ex-choice[aria-checked="true"] .dot { border-color: var(--amber); background: radial-gradient(circle, var(--amber) 0 45%, transparent 50%); }
+.ex-who { display: flex; align-items: center; gap: 8px; font-size: .78rem; color: var(--text-3); margin-bottom: 12px; }
+.ex-who .badge { font-family: var(--font-display); font-weight: 600; color: var(--amber); background: var(--amber-soft); border-radius: 999px; padding: 2px 10px; font-size: .74rem; letter-spacing: .02em; }
+.ex-who .badge.fu { color: var(--cyan); background: var(--cyan-soft); }
+.ex-who .area { color: var(--cyan); font-weight: 500; margin-left: auto; text-align: right; }
+.ex-note { margin-top: 12px; padding: 9px 12px; border-radius: 12px; background: var(--raised); border: 1px solid var(--line); font-size: .86rem; color: var(--text-2); }
+.ex-said { margin-top: 14px; padding: 10px 12px; border-left: 3px solid var(--line-strong); background: var(--raised); border-radius: 0 12px 12px 0; font-size: .9rem; color: var(--text-2); white-space: pre-wrap; overflow-wrap: anywhere; }
+.ex-said b { display: block; font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-3); font-weight: 600; margin-bottom: 2px; }
+.ex-answer { margin-top: 16px; }
+.ex-answer textarea { min-height: 132px; font-size: 1rem; }
+.ex-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.ex-tools .btn { min-height: 44px; padding: 8px 14px; font-size: .9rem; }
+.ex-tools svg, .btn .ic { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+.btn.listening { border-color: var(--bad); color: var(--bad); background: var(--bad-soft); }
+.btn.listening .pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--bad); animation: expulse 1.1s ease-in-out infinite; }
+@keyframes expulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
+.ex-pts { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.ex-pt {
+  display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: start; width: 100%; text-align: left;
+  min-height: 48px; padding: 11px 12px; border-radius: 14px; border: 1px solid var(--line-strong); background: var(--raised); line-height: 1.4; font-size: .95rem;
+}
+.ex-pt .mark { width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--line-strong); display: inline-flex; align-items: center; justify-content: center; margin-top: 1px; color: transparent; }
+.ex-pt .mark svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.ex-pt .st { display: block; font-size: .72rem; color: var(--text-3); margin-top: 3px; }
+.ex-pt.full { border-color: var(--good); background: var(--good-soft); }
+.ex-pt.full .mark { background: var(--good); border-color: var(--good); color: var(--on-good); }
+.ex-pt.full .st { color: var(--good); }
+.ex-pt.prompt { border-color: var(--amber); background: var(--amber-soft); }
+.ex-pt.prompt .mark { background: var(--amber); border-color: var(--amber); color: var(--amber-ink); }
+.ex-pt.prompt .st { color: var(--amber); }
+.ex-pt.miss .st { color: var(--bad); }
+.ex-pt.static { cursor: default; }
+.ex-trap { margin-top: 10px; padding: 10px 12px; border-left: 3px solid var(--bad); background: var(--bad-soft); border-radius: 0 12px 12px 0; font-size: .9rem; }
+.ex-trap .k { display: block; font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; color: var(--bad); margin-bottom: 2px; }
+.ex-trap.quiet { border-left-color: var(--line-strong); background: var(--raised); }
+.ex-trap.quiet .k { color: var(--text-3); }
+.ex-h { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; color: var(--text-3); margin-top: 18px; }
+.ex-h.c { color: var(--cyan); }
+.ex-result { font-family: var(--font-display); font-size: 1.9rem; font-weight: 700; line-height: 1.08; letter-spacing: -0.02em; margin-top: 6px; }
+.ex-result.sat { color: var(--good); }
+.ex-result.notes { color: var(--amber); }
+.ex-result.review { color: var(--bad); }
+.ex-area-row { padding: 10px 0; border-top: 1px solid var(--line); }
+.ex-area-row:first-child { border-top: 0; }
+.ex-area-row .top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin-bottom: 6px; }
+.ex-area-row .num { font-variant-numeric: tabular-nums; font-size: .85rem; color: var(--text-2); white-space: nowrap; }
+.bar > i.bad { background: var(--bad); }
+.ex-weak { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+.ex-weak:first-child { border-top: 0; }
+.ex-weak .btn { min-height: 44px; padding: 8px 14px; font-size: .9rem; white-space: nowrap; }
+.ex-hist { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; width: 100%; text-align: left; padding: 12px 0; border: 0; border-top: 1px solid var(--line); background: none; min-height: 52px; }
+.ex-hist:first-child { border-top: 0; }
+.ex-hist .ttl { font-weight: 500; }
+.ex-hist .meta { grid-column: 1; font-size: .78rem; color: var(--text-3); }
+.ex-hist .res { grid-column: 2; grid-row: 1 / span 2; font-size: .78rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.res.sat { color: var(--good); background: var(--good-soft); }
+.res.notes { color: var(--amber); background: var(--amber-soft); }
+.res.review { color: var(--bad); background: var(--bad-soft); }
+.ex-trend { display: block; width: 100%; height: 72px; margin-top: 10px; }
+.ex-trend .ln { fill: none; stroke: var(--cyan); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.ex-trend .gd { stroke: var(--line); stroke-width: 1; stroke-dasharray: 3 4; }
+.ex-trend circle { fill: var(--cyan); }
+.ex-trend text { fill: var(--text-3); font-size: 9px; font-family: var(--font-body); }
+.ex-refs { margin: 8px 0 0; padding-left: 18px; font-size: .88rem; color: var(--text-2); }
+.ex-refs li { margin-top: 4px; }
+.ex-cuehint { font-size: .85rem; color: var(--text-2); margin-top: 6px; }
+
 /* ---------- Overlays ---------- */
 .toast {
   position: fixed; left: 50%; bottom: calc(var(--tab-h) + env(safe-area-inset-bottom) + 16px); transform: translateX(-50%) translateY(10px);
@@ -518,6 +597,7 @@ input[type="checkbox"] { width: 24px; height: 24px; accent-color: var(--amber); 
 <script src="data-more.js"></script>
 <script src="data-lessons-a.js"></script>
 <script src="data-lessons-b.js"></script>
+<script src="data-examiner.js"></script>
 <script>
 (function () {
 'use strict';
@@ -670,7 +750,7 @@ var CHECKLIST = [
    ========================================================= */
 var STORE_VERSION = 2;
 function defaultStore() {
-  return { version: STORE_VERSION, theme: 'dark', items: {}, checklist: {}, notes: '', medical: '', sessions: 0, lessonsRead: {} };
+  return { version: STORE_VERSION, theme: 'dark', items: {}, checklist: {}, notes: '', medical: '', sessions: 0, lessonsRead: {}, examiner: { history: [], current: null, seen: {}, speak: false } };
 }
 function isObj(o) { return !!o && typeof o === 'object' && !Array.isArray(o); }
 /* Bring any older store shape up to the current version without losing progress. */
@@ -684,6 +764,14 @@ function migrate(st) {
   if (typeof st.sessions !== 'number' || !isFinite(st.sessions)) st.sessions = 0;
   if (!st.version || st.version < 2) { if (!isObj(st.lessonsRead)) st.lessonsRead = {}; }
   if (!isObj(st.lessonsRead)) st.lessonsRead = {};
+  /* Practice examiner history (added later; older exports simply lack it). */
+  if (!isObj(st.examiner)) st.examiner = {};
+  st.examiner = {
+    history: (Array.isArray(st.examiner.history) ? st.examiner.history : []).filter(function (r) { return isObj(r) && typeof r.id === 'string' && isObj(r.areas); }).slice(-60),
+    current: isObj(st.examiner.current) && Array.isArray(st.examiner.current.plan) ? st.examiner.current : null,
+    seen: isObj(st.examiner.seen) ? st.examiner.seen : {},
+    speak: !!st.examiner.speak
+  };
   st.version = STORE_VERSION;
   return st;
 }
@@ -907,20 +995,23 @@ var NAV = [
   ['home', 'Home', '<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>'],
   ['study', 'Study', '<path d="M4 5a2 2 0 0 1 2-2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>'],
   ['learn', 'Learn', '<path d="M12 6.5C10.5 5 8.3 4.5 3 4.5v13c5.3 0 7.5.5 9 2 1.5-1.5 3.7-2 9-2v-13c-5.3 0-7.5.5-9 2z"/><path d="M12 6.5v13"/>'],
+  /* Examiner sits in the desktop side navigation only; on the phone tab bar it is reached from Home and Study. */
+  ['exam', 'Examiner', '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>', true],
   ['aircraft', 'Aircraft', '<path d="M2 14l9-2V5.5a1.5 1.5 0 0 1 3 0V12l8 2v2l-8-1v3l2 1.5V21l-3.5-1L9 21v-1.5L11 18v-3l-9 1z"/>'],
   ['checklist', 'Checklist', '<path d="M9 5h10M9 12h10M9 19h10"/><path d="M4 5l1 1 2-2M4 12l1 1 2-2M4 19l1 1 2-2"/>'],
   ['stats', 'Stats', '<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>']
 ];
 var view = 'home';
-function navHtml() {
-  return NAV.map(function (n) {
-    return '<button class="tab" type="button" data-action="nav" data-view="' + n[0] + '"' + (view === n[0] ? ' aria-current="page"' : '') + '>' +
+function navHtml(mobile) {
+  return NAV.filter(function (n) { return !(mobile && n[3]); }).map(function (n) {
+    var on = view === n[0] || (mobile && view === 'exam' && n[0] === 'study');
+    return '<button class="tab" type="button" data-action="nav" data-view="' + n[0] + '"' + (on ? ' aria-current="page"' : '') + '>' +
       '<svg viewBox="0 0 24 24" aria-hidden="true">' + n[2] + '</svg><span>' + n[1] + '</span></button>';
   }).join('');
 }
 function renderNav() {
-  document.getElementById('tabbar').innerHTML = navHtml();
-  document.getElementById('sidenav-tabs').innerHTML = navHtml();
+  document.getElementById('tabbar').innerHTML = navHtml(true);
+  document.getElementById('sidenav-tabs').innerHTML = navHtml(false);
 }
 var learnId = null;   /* lesson open in the Learn tab, or null for the index */
 var learnQ = '';      /* Learn index search text */
@@ -962,7 +1053,7 @@ window.addEventListener('hashchange', routeFromHash);
 function render() {
   renderNav();
   var el = document.getElementById('view');
-  if (!BANK.length && view !== 'aircraft' && view !== 'checklist' && view !== 'stats' && view !== 'learn') {
+  if (!BANK.length && view !== 'aircraft' && view !== 'checklist' && view !== 'stats' && view !== 'learn' && view !== 'exam') {
     el.innerHTML = viewHomeEmpty();
     return;
   }
@@ -973,6 +1064,7 @@ function render() {
     case 'aircraft': el.innerHTML = viewAircraft(); break;
     case 'checklist': el.innerHTML = viewChecklist(); break;
     case 'stats': el.innerHTML = viewStats(); break;
+    case 'exam': el.innerHTML = viewExam(); break;
   }
 }
 
@@ -994,6 +1086,7 @@ function viewHome() {
   h += '<div class="hero-actions">' +
     '<button class="btn primary lg block" type="button" data-action="smart">Smart session</button>' +
     '<button class="btn lg block" type="button" data-action="diagnostic">Diagnostic — 20 questions</button></div>';
+  h += exEntryCard();
   if (LESSONS.length) {
     var nl = firstUnreadLesson();
     if (nl) {
@@ -1022,6 +1115,7 @@ function viewHome() {
 var study = { mode: 'mixed', topics: [], length: 20, tags: [] };
 function viewStudy() {
   var h = '<h1>Study</h1><p class="muted small" style="margin-top:4px">Build a session. Due items come first, then new ones.</p>';
+  h += exEntryCard();
   h += '<div class="field"><span class="lbl">Mode</span><div class="chips">';
   MODES.forEach(function (m) {
     h += '<button class="chip amber" type="button" data-action="study-mode" data-v="' + m[0] + '" aria-pressed="' + (study.mode === m[0]) + '">' + m[1] + '</button>';
@@ -1311,7 +1405,7 @@ function startSession(items, opts) {
     title: opts.title || 'Session', diagnostic: !!opts.diagnostic, phase: 'q', ui: {}
   };
   var el = document.getElementById('session');
-  el.hidden = false;
+  el.hidden = false; el.setAttribute('aria-label', 'Study session');
   document.body.style.overflow = 'hidden';
   renderSession();
 }
@@ -1565,6 +1659,686 @@ function reviewMisses() {
 }
 
 /* =========================================================
+   Practice examiner
+   A simulated oral: the examiner asks a line of questioning, the pilot answers by typing,
+   dictating or out loud, key points are matched by pattern and can be corrected by tapping,
+   missed points get follow-up questions, and the exam ends with a debrief.
+   Content lives in data-examiner.js (window.EXAMINER).
+   ========================================================= */
+var EX_AREAS = [
+  ['currency', 'Currency & privileges', { topics: ['regs'], kw: /61\.5[67]|currency|flight review|medical|basicmed|privileg|recent (flight )?experience|proficiency check/ }],
+  ['airworthiness', 'Airworthiness & documents', { topics: ['regs', 'systems'], kw: /airworth|inspection|annual|100-hour|91\.2(05|07|13)|inoperative|\belt\b|transponder|registration|required equipment|maintenance|91\.4/ }],
+  ['weather', 'Weather', { topics: ['weather'] }],
+  ['airspace', 'Airspace & airport ops', { topics: ['airspace'] }],
+  ['adm', 'ADM & aeromedical', { topics: ['aeromed'] }],
+  ['perf', 'Performance & W&B', { topics: ['perf', 'aero'] }],
+  ['systems', 'Aircraft systems', { topics: ['systems'] }],
+  ['ifrproc', 'IFR procedures', { topics: ['ifr', 'comms', 'charts'], kw: /hold|clearance|depart|\bodp\b|\bsid\b|\bmea\b|moca|en ?route|report|vor check|91\.17[1-9]|91\.18[37]/ }],
+  ['lostcomm', 'Lost comm', { topics: ['ifr', 'comms', 'emerg'], kw: /lost comm|two-way radio|radio (communications? )?failure|communications? failure|91\.185|7600/ }],
+  ['altfuel', 'Alternates & fuel', { topics: ['ifr', 'nav', 'regs'], kw: /alternate|91\.169|91\.167|fuel (requirement|reserve)|45 minutes/ }],
+  ['approaches', 'Approaches', { topics: ['ifr', 'charts', 'nav'], kw: /approach|minimums|\bmda\b|\bda\b|circling|missed|lpv|\bils\b|localizer|procedure turn/ }],
+  ['instruments', 'Instruments & navigation', { topics: ['systems', 'nav', 'ifr'], kw: /pitot|static (port|source|system)|gyro|attitude indicator|vacuum|compass|raim|waas|\bgps\b|ahrs|unusual attitude|partial panel/ }],
+  ['meaero', 'Multi-engine aerodynamics', { topics: ['multi'], kw: /vmc|critical engine|sideslip|service ceiling|p-factor|asymmetric/ }],
+  ['engineout', 'Engine-out procedures', { topics: ['multi', 'emerg'], kw: /engine (failure|out|inoperative)|feather|identify|blue line|vyse|one engine|single-engine/ }],
+  ['emerg', 'Emergencies', { topics: ['emerg'] }]
+];
+var EX_AREA_LABEL = {}, EX_AREA_RANK = {}, EX_AREA_STUDY = {};
+EX_AREAS.forEach(function (a, i) { EX_AREA_LABEL[a[0]] = a[1]; EX_AREA_RANK[a[0]] = i; EX_AREA_STUDY[a[0]] = a[2]; });
+var EX_EXAMS = [
+  ['fr', 'Flight review oral', '14 CFR 61.56 · Part 91 rules, airspace, weather, performance, judgment'],
+  ['ipc', 'IPC oral', '14 CFR 61.57(d) · IFR rules, procedures, approaches, lost comm, instruments'],
+  ['me', 'Multi-engine oral (PA-44)', 'Seminole systems, VMC, engine-out procedures and performance'],
+  ['c172', 'C172S aircraft oral', 'Systems, speeds, limits, performance and emergencies'],
+  ['full', 'Full return-to-flying checkride', 'A mix of everything above, the way a long oral really goes']
+];
+var EX_EXAM_LABEL = {};
+EX_EXAMS.forEach(function (x) { EX_EXAM_LABEL[x[0]] = x[1]; });
+var EX_LENGTHS = [['short', 'Short', 10], ['standard', 'Standard', 20], ['long', 'Long', 30]];
+var EX_MAX_FOLLOW = 2;      /* follow-up questions per line of questioning */
+var EX_HISTORY_MAX = 60;
+var EX_RESULT = { sat: 'Satisfactory', notes: 'Satisfactory, with items to review', review: 'Needs more review' };
+
+var EXLINES = [], EXBYID = {};
+function loadExaminer() {
+  var raw = (window.EXAMINER && Array.isArray(window.EXAMINER)) ? window.EXAMINER : [];
+  EXLINES = []; EXBYID = {};
+  raw.forEach(function (l) {
+    if (!l || typeof l !== 'object' || !l.id || EXBYID[l.id] || !EX_AREA_LABEL[l.area]) return;
+    if (typeof l.q !== 'string' || typeof l.model !== 'string' || !Array.isArray(l.points) || !l.points.length) return;
+    var ok = l.points.every(function (p) { return p && typeof p.t === 'string' && typeof p.ask === 'string' && Array.isArray(p.kw) && p.kw.length; });
+    if (!ok) return;
+    EXBYID[l.id] = l; EXLINES.push(l);
+  });
+}
+function exPool(examKey) {
+  if (examKey === 'full') return EXLINES.slice();
+  return EXLINES.filter(function (l) { return Array.isArray(l.exams) && l.exams.indexOf(examKey) !== -1; });
+}
+
+/* ---- Answer matching ---- */
+/* Normalize free text: lower case, number words to digits, no commas, hyphens or punctuation. Patterns are written against this form. */
+function exNorm(s) {
+  s = String(s == null ? '' : s).toLowerCase();
+  s = s.replace(/[‘’']/g, '').replace(/[“”"]/g, ' ');
+  s = s.replace(/½/g, ' half ').replace(/\b1\/2\b/g, ' half ').replace(/¾/g, ' 3 quarters ').replace(/\b3\/4\b/g, ' 3 quarters ');
+  s = s.replace(/°/g, ' degrees ').replace(/%/g, ' percent ').replace(/&/g, ' and ').replace(/\+/g, ' plus ');
+  s = s.replace(/(\d),(?=\d{3}\b)/g, '$1');
+  s = s.replace(/[‐-―\-\/]/g, ' ');
+  s = s.replace(/[^a-z0-9. ]+/g, ' ');
+  s = s.replace(/\.(?!\d)/g, ' ').replace(/(^|[^0-9])\.(?=\d)/g, '$1 0.');
+  s = s.replace(/\s+/g, ' ').trim();
+  var U = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19 };
+  var T = { twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
+  var w = s.split(' '), out = [], i = 0;
+  function has(o, k) { return Object.prototype.hasOwnProperty.call(o, k); }
+  while (i < w.length) {
+    var x = w[i];
+    if (!has(U, x) && !has(T, x)) { out.push(x); i++; continue; }
+    var total = 0, cur = 0, last = '';
+    while (i < w.length) {
+      x = w[i];
+      if (has(T, x)) { if (last === 't' || last === 'u') break; cur += T[x]; last = 't'; }
+      else if (has(U, x)) { if (last === 'u') break; if (last === 't' && U[x] > 9) break; cur += U[x]; last = 'u'; }
+      else if (x === 'hundred' && last && cur > 0 && cur < 100) { cur *= 100; last = 'h'; }
+      else if (x === 'thousand' && last && cur > 0) { total += cur * 1000; cur = 0; last = 'k'; }
+      else break;
+      i++;
+    }
+    out.push(String(total + cur));
+  }
+  s = out.join(' ');
+  s = s.replace(/(\d) point (\d)/g, '$1.$2');
+  return s;
+}
+function exTest(r, txt) { try { r.lastIndex = 0; return r.test(txt); } catch (e) { return false; } }
+/* Opening answer: every pattern of the point must appear in the answer. */
+function exHit(p, normAnswer) { return p.kw.every(function (r) { return exTest(r, normAnswer); }); }
+/* Follow-up answer: words the follow-up question itself supplies count as context, so a short
+   answer ("24") can complete the point; if the question supplies everything, the answer must stand alone. */
+function exFollowHit(p, answer) {
+  var na = exNorm(answer);
+  if (!na) return false;
+  if (Array.isArray(p.fkw) && p.fkw.length) return p.fkw.every(function (r) { return exTest(r, na); });
+  var nq = exNorm(p.ask);
+  var rem = p.kw.filter(function (r) { return !exTest(r, nq); });
+  if (!rem.length) rem = p.kw;
+  return rem.every(function (r) { return exTest(r, na); });
+}
+function exTraps(line, normAnswer) {
+  if (!normAnswer || !Array.isArray(line.wrong)) return [];
+  var out = [];
+  line.wrong.forEach(function (w, i) { if (w && w.kw && exTest(w.kw, normAnswer)) out.push(i); });
+  return out;
+}
+
+/* ---- Exam state ---- */
+var exam = null;                                   /* running exam, or { view: record } when showing a past debrief */
+var exSetup = { exam: 'fr', len: 'short' };
+function exStore() {
+  if (!isObj(store.examiner)) store.examiner = { history: [], current: null, seen: {}, speak: false };
+  if (!Array.isArray(store.examiner.history)) store.examiner.history = [];
+  if (!isObj(store.examiner.seen)) store.examiner.seen = {};
+  return store.examiner;
+}
+function exLenN(k) { var l = EX_LENGTHS.filter(function (x) { return x[0] === k; })[0]; return l ? l[2] : 10; }
+/* Balanced plan: round-robin across areas, least recently asked first, then ordered by area so the oral flows. */
+function exBuildPlan(examKey, n) {
+  var pool = exPool(examKey), seen = exStore().seen, by = {}, areas = [];
+  shuffle(pool).forEach(function (l) { if (!by[l.area]) { by[l.area] = []; areas.push(l.area); } by[l.area].push(l); });
+  areas.forEach(function (a) { by[a].sort(function (x, y) { return (seen[x.id] || 0) - (seen[y.id] || 0); }); });
+  areas = shuffle(areas).sort(function (a, b) { return by[b].length - by[a].length; });
+  var plan = [], left = true;
+  while (plan.length < n && left) {
+    left = false;
+    for (var i = 0; i < areas.length && plan.length < n; i++) {
+      var q = by[areas[i]];
+      if (q.length) { plan.push(q.shift()); left = true; }
+    }
+  }
+  plan.sort(function (a, b) { return EX_AREA_RANK[a.area] - EX_AREA_RANK[b.area]; });
+  return plan.map(function (l) { return l.id; });
+}
+function exNewCur(line) {
+  return { phase: 'ask', status: line.points.map(function () { return 'miss'; }), asked: line.points.map(function () { return false; }), fq: [], fi: 0, answer: '', fanswers: [], mode: '', draft: '', traps: [], cue: null, freveal: false };
+}
+function exStart() {
+  var n = exLenN(exSetup.len);
+  var plan = exBuildPlan(exSetup.exam, n);
+  if (!plan.length) { toast('No examiner questions are loaded for that exam.'); return; }
+  exam = { id: 'x' + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36), exam: exSetup.exam, len: exSetup.len, plan: plan, idx: 0, lines: [], start: Date.now(), elapsed: 0, extra: {}, added: 0, note: '', cur: null };
+  exam.cur = exNewCur(EXBYID[plan[0]]);
+  exOpen(); exSave(); exRender(true);
+}
+function exResume() {
+  var c = exStore().current;
+  if (!isObj(c) || !Array.isArray(c.plan)) { toast('There is no exam to resume.'); return; }
+  c = JSON.parse(JSON.stringify(c));
+  c.plan = c.plan.filter(function (id) { return !!EXBYID[id]; });
+  if (!Array.isArray(c.lines)) c.lines = [];
+  c.lines = c.lines.filter(function (r) { return r && EXBYID[r.id]; });
+  c.idx = Math.min(c.lines.length, c.plan.length);
+  if (!c.plan.length || c.idx >= c.plan.length) { exStore().current = null; save(); toast('That exam can no longer be resumed.'); render(); return; }
+  var line = EXBYID[c.plan[c.idx]];
+  if (!isObj(c.cur) || !Array.isArray(c.cur.status) || c.cur.status.length !== line.points.length || c.cur.lineId !== line.id) c.cur = exNewCur(line);
+  if (!isObj(c.extra)) c.extra = {};
+  c.start = Date.now();
+  exam = c;
+  exOpen(); exRender(true);
+}
+function exOpen() {
+  var el = document.getElementById('session');
+  el.hidden = false; el.setAttribute('aria-label', 'Practice examiner');
+  document.body.style.overflow = 'hidden';
+}
+function exSave() {
+  if (!exam || exam.view || exam.done) return;
+  exam.cur.lineId = exam.plan[exam.idx];
+  var snap = JSON.parse(JSON.stringify(exam));
+  snap.elapsed = (exam.elapsed || 0) + (Date.now() - exam.start);
+  exStore().current = snap;
+  save();
+}
+function exLine() { return EXBYID[exam.plan[exam.idx]]; }
+function exClose(force) {
+  if (!exam) return;
+  var running = !exam.view && !exam.done;
+  if (!force && running && (exam.idx > 0 || exam.cur.phase !== 'ask' || exam.cur.draft)) {
+    confirmDialog('Pause this exam?', 'Your place is saved on this device. You can resume it from the Examiner page.', 'Pause').then(function (ok) { if (ok) exClose(true); });
+    return;
+  }
+  exStopVoice(); exStopSpeak();
+  if (running) exSave();
+  exam = null;
+  var el = document.getElementById('session');
+  el.hidden = true; el.setAttribute('aria-label', 'Study session');
+  document.body.style.overflow = '';
+  render();
+  var first = document.querySelector('#view h1');
+  if (first) { first.setAttribute('tabindex', '-1'); first.focus(); }
+}
+function exAbandon() {
+  confirmDialog('Discard the paused exam?', 'Its answers so far will not be scored or added to your history.', 'Discard').then(function (ok) {
+    if (!ok) return;
+    exStore().current = null; save(); render();
+  });
+}
+
+/* ---- Voice in (Web Speech API, where the browser has it) and voice out ---- */
+var EX_SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+var exRec = null, exListening = false, exVoiceDead = false;
+function exVoiceOk() { return !!EX_SR && !exVoiceDead; }
+function exStopVoice() {
+  exListening = false;
+  if (exRec) { try { exRec.onend = null; exRec.onresult = null; exRec.onerror = null; exRec.stop(); } catch (e) { /* already stopped */ } exRec = null; }
+}
+function exMicBtnState() {
+  var b = document.getElementById('ex-mic');
+  if (!b) return;
+  b.classList.toggle('listening', exListening);
+  b.setAttribute('aria-pressed', exListening ? 'true' : 'false');
+  var lab = b.querySelector('.lab'); if (lab) lab.textContent = exListening ? 'Listening… tap to stop' : 'Dictate';
+  var p = b.querySelector('.pulse'); if (p) p.hidden = !exListening;
+}
+function exToggleMic() {
+  if (exListening) { exStopVoice(); exMicBtnState(); return; }
+  if (!exVoiceOk()) return;
+  var ta = document.getElementById('ex-answer');
+  if (!ta) return;
+  try {
+    exRec = new EX_SR();
+    exRec.lang = 'en-US'; exRec.continuous = true; exRec.interimResults = false;
+    exRec.onresult = function (ev) {
+      var t = document.getElementById('ex-answer'); if (!t) return;
+      var add = '';
+      for (var i = ev.resultIndex; i < ev.results.length; i++) { if (ev.results[i].isFinal) add += ev.results[i][0].transcript; }
+      add = add.replace(/\s+/g, ' ').trim();
+      if (!add) return;
+      t.value = (t.value && !/\s$/.test(t.value) ? t.value + ' ' : t.value) + add;
+      if (exam && exam.cur) exam.cur.draft = t.value;
+    };
+    exRec.onerror = function (ev) {
+      var err = ev && ev.error;
+      if (err === 'no-speech' || err === 'aborted') return;
+      exVoiceDead = true; exStopVoice();
+      toast('Voice input is not available here. Use the keyboard’s dictation key, or answer out loud.');
+      var b = document.getElementById('ex-mic'); if (b && b.parentNode) b.parentNode.removeChild(b);
+    };
+    exRec.onend = function () { exListening = false; exRec = null; exMicBtnState(); };
+    exRec.start();
+    exListening = true; exMicBtnState();
+  } catch (e) {
+    exVoiceDead = true; exStopVoice();
+    toast('Voice input is not available here. Use the keyboard’s dictation key, or answer out loud.');
+    var b = document.getElementById('ex-mic'); if (b && b.parentNode) b.parentNode.removeChild(b);
+  }
+}
+function exCanSpeak() { return !!(window.speechSynthesis && window.SpeechSynthesisUtterance); }
+function exStopSpeak() { if (exCanSpeak()) { try { window.speechSynthesis.cancel(); } catch (e) { /* ignore */ } } }
+function exSpeak(text) {
+  if (!exCanSpeak() || !text) return;
+  try {
+    window.speechSynthesis.cancel();
+    var u = new window.SpeechSynthesisUtterance(String(text).replace(/\bVMC\b/g, 'V M C'));
+    u.lang = 'en-US'; u.rate = 1;
+    window.speechSynthesis.speak(u);
+  } catch (e) { /* ignore */ }
+}
+
+/* ---- Exam flow ---- */
+function exReadDraft() {
+  var ta = document.getElementById('ex-answer');
+  if (ta && exam && exam.cur) exam.cur.draft = ta.value;
+  return exam && exam.cur ? (exam.cur.draft || '') : '';
+}
+function exQueueFollowups() {
+  var c = exam.cur, line = exLine();
+  c.fq = [];
+  line.points.forEach(function (p, i) { if (c.status[i] === 'miss' && c.fq.length < EX_MAX_FOLLOW) c.fq.push(i); });
+  c.fi = 0; c.freveal = false; c.draft = '';
+  c.phase = c.fq.length ? 'follow' : 'review';
+}
+/* Typed or dictated answer to the opening question. An empty answer is "I don't know". */
+function exSubmit(skip) {
+  if (!exam || exam.view || exam.cur.phase !== 'ask') return;
+  exStopVoice(); exStopSpeak();
+  var c = exam.cur, line = exLine();
+  var text = skip ? '' : exReadDraft().trim();
+  c.answer = text; c.mode = text ? 'typed' : 'skip';
+  var n = exNorm(text);
+  c.status = line.points.map(function (p) { return n && exHit(p, n) ? 'full' : 'miss'; });
+  c.traps = exTraps(line, n);
+  exQueueFollowups();
+  exSave(); exRender(true);
+}
+/* Answered out loud: the pilot ticks what was covered, using the follow-up questions as cues so nothing is given away. */
+function exAloud() {
+  if (!exam || exam.view || exam.cur.phase !== 'ask') return;
+  exStopVoice(); exStopSpeak();
+  var c = exam.cur;
+  c.mode = 'aloud'; c.answer = ''; c.cue = exLine().points.map(function () { return false; });
+  c.phase = 'cues';
+  exSave(); exRender(true);
+}
+function exCueToggle(i) {
+  var c = exam.cur;
+  if (c.phase !== 'cues' || !c.cue || i < 0 || i >= c.cue.length) return;
+  c.cue[i] = !c.cue[i];
+  exSave(); exRender(false);
+}
+function exCueDone() {
+  var c = exam.cur;
+  if (c.phase !== 'cues') return;
+  c.status = c.cue.map(function (v) { return v ? 'full' : 'miss'; });
+  exQueueFollowups();
+  exSave(); exRender(true);
+}
+function exFollowNext() {
+  var c = exam.cur;
+  c.fi += 1; c.freveal = false; c.draft = '';
+  if (c.fi >= c.fq.length) c.phase = 'review';
+  exSave(); exRender(true);
+}
+function exFollowSubmit(skip) {
+  if (!exam || exam.view || exam.cur.phase !== 'follow' || exam.cur.freveal) return;
+  exStopVoice(); exStopSpeak();
+  var c = exam.cur, line = exLine(), pi = c.fq[c.fi], p = line.points[pi];
+  var text = skip ? '' : exReadDraft().trim();
+  c.asked[pi] = true;
+  c.fanswers[c.fi] = text;
+  if (text && exFollowHit(p, text)) c.status[pi] = 'prompt';
+  var more = exTraps(line, exNorm(text));
+  more.forEach(function (t) { if (c.traps.indexOf(t) === -1) c.traps.push(t); });
+  exFollowNext();
+}
+function exFollowAloud() {
+  if (!exam || exam.view || exam.cur.phase !== 'follow') return;
+  exStopVoice(); exStopSpeak();
+  var c = exam.cur;
+  c.asked[c.fq[c.fi]] = true; c.fanswers[c.fi] = ''; c.freveal = true;
+  exSave(); exRender(true);
+}
+function exFollowGrade(ok) {
+  var c = exam.cur;
+  if (c.phase !== 'follow' || !c.freveal) return;
+  if (ok) c.status[c.fq[c.fi]] = 'prompt';
+  exFollowNext();
+}
+/* Self-assessment override on the review screen. A point that needed a follow-up can earn at most "after follow-up". */
+function exToggle(i) {
+  var c = exam.cur;
+  if (!exam || exam.view || c.phase !== 'review' || i < 0 || i >= c.status.length) return;
+  c.status[i] = c.status[i] === 'miss' ? (c.asked[i] ? 'prompt' : 'full') : 'miss';
+  exSave(); exRender(false);
+  var b = document.querySelector('[data-action="ex-toggle"][data-i="' + i + '"]'); if (b) b.focus({ preventScroll: true });
+}
+function exVal(s) { return s === 'full' ? 1 : s === 'prompt' ? 0.5 : 0; }
+function exNext() {
+  if (!exam || exam.view || exam.cur.phase !== 'review') return;
+  exStopSpeak();
+  var c = exam.cur, line = exLine();
+  var got = 0; c.status.forEach(function (s) { got += exVal(s); });
+  exam.lines.push({ id: line.id, area: line.area, st: c.status.slice(), asked: c.asked.slice(), mode: c.mode });
+  exStore().seen[line.id] = Date.now();
+  exam.note = '';
+  /* Adapt: a weak line earns one more line of questioning in the same area. */
+  var maxAdd = exam.len === 'short' ? 2 : exam.len === 'standard' ? 3 : 4;
+  if (got / line.points.length < 0.5 && !exam.extra[line.area] && exam.added < maxAdd) {
+    var used = {}; exam.plan.forEach(function (id) { used[id] = true; });
+    var seen = exStore().seen;
+    var spare = shuffle(exPool(exam.exam).filter(function (l) { return l.area === line.area && !used[l.id]; }))
+      .sort(function (a, b) { return (seen[a.id] || 0) - (seen[b.id] || 0); })[0];
+    if (spare) {
+      exam.plan.splice(exam.idx + 1, 0, spare.id);
+      exam.extra[line.area] = true; exam.added += 1;
+      exam.note = 'Let’s stay on ' + EX_AREA_LABEL[line.area] + ' a little longer.';
+    }
+  }
+  exam.idx += 1;
+  if (exam.idx >= exam.plan.length) { exFinish(); return; }
+  exam.cur = exNewCur(exLine());
+  exSave(); exRender(true);
+}
+function exScore(lines) {
+  var areas = {}, got = 0, max = 0, missed = [];
+  lines.forEach(function (r) {
+    var a = areas[r.area] || (areas[r.area] = [0, 0]);
+    r.st.forEach(function (s, i) {
+      var v = exVal(s);
+      a[0] += v; a[1] += 1; got += v; max += 1;
+      if (s !== 'full') missed.push([r.id, i, s === 'prompt' ? 1 : 0]);
+    });
+  });
+  var p = max ? Math.round(100 * got / max) : 0;
+  var low = 100;
+  Object.keys(areas).forEach(function (k) { low = Math.min(low, pct(areas[k][0], areas[k][1])); });
+  var result = (p >= 80 && low >= 60) ? 'sat' : (p >= 65 ? 'notes' : 'review');
+  return { pct: p, areas: areas, missed: missed, result: result };
+}
+function exFinish() {
+  var sc = exScore(exam.lines);
+  var rec = {
+    id: exam.id, at: Date.now(), exam: exam.exam, len: exam.len, n: exam.lines.length, added: exam.added || 0,
+    dur: (exam.elapsed || 0) + (Date.now() - exam.start),
+    pct: sc.pct, result: sc.result, areas: sc.areas, missed: sc.missed,
+    lines: exam.lines.map(function (r) { var g = 0; r.st.forEach(function (s) { g += exVal(s); }); return [r.id, g, r.st.length]; })
+  };
+  var es = exStore();
+  es.history.push(rec);
+  if (es.history.length > EX_HISTORY_MAX) es.history = es.history.slice(es.history.length - EX_HISTORY_MAX);
+  es.current = null;
+  save();
+  exam = { view: rec, done: true, fresh: true };
+  exRender(true);
+}
+function exOpenPast(id) {
+  var rec = exStore().history.filter(function (r) { return r && r.id === id; })[0];
+  if (!rec) { toast('That debrief is no longer available.'); return; }
+  exam = { view: rec, done: true };
+  exOpen(); exRender(true);
+}
+/* "Study this": a normal session from the existing bank, filtered to the area. */
+function exAreaItems(area) {
+  var cfg = EX_AREA_STUDY[area];
+  if (!cfg) return [];
+  var pool = BANK.filter(function (i) { return cfg.topics.indexOf(i.topic) !== -1; });
+  if (cfg.kw) {
+    var hit = pool.filter(function (i) { return cfg.kw.test(itemText(i) + ' ' + String(i.ref || '').toLowerCase()); });
+    if (hit.length >= 6) pool = hit;
+    else pool = BANK.filter(function (i) { return i.topic === cfg.topics[0]; });
+  }
+  return pool;
+}
+function exStudyArea(area) {
+  var items = orderSmart(exAreaItems(area), 15);
+  if (!items.length) { toast('No bank items match that area yet.'); return; }
+  exStopSpeak();
+  exam = null;
+  startSession(items, { keepOrder: true, title: EX_AREA_LABEL[area] || 'Study' });
+}
+
+/* ---- Rendering ---- */
+var EX_CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+var EX_MIC = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+var EX_SPK = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>';
+function exWho(line, badge, fu) {
+  return '<div class="ex-who"><span class="badge' + (fu ? ' fu' : '') + '">' + esc(badge) + '</span><span class="area">' + esc(EX_AREA_LABEL[line.area] || '') + '</span></div>';
+}
+function exAnswerBox(label, placeholder) {
+  var d = exam.cur.draft || '';
+  var h = '<div class="ex-answer"><label for="ex-answer" class="small muted">' + esc(label) + '</label>' +
+    '<textarea id="ex-answer" data-action="ex-draft" rows="5" placeholder="' + esc(placeholder) + '" autocapitalize="sentences" autocomplete="off" spellcheck="true" style="margin-top:6px">' + esc(d) + '</textarea>';
+  h += '<div class="ex-tools">';
+  if (exVoiceOk()) h += '<button class="btn" type="button" id="ex-mic" data-action="ex-mic" aria-pressed="false">' + EX_MIC + '<span class="pulse" hidden></span><span class="lab">Dictate</span></button>';
+  if (exCanSpeak()) h += '<button class="btn" type="button" data-action="ex-speak">' + EX_SPK + 'Read it to me</button>';
+  h += '</div>';
+  h += '<p class="tiny" style="margin-top:8px">' + (exVoiceOk() ? 'Dictation uses your browser’s speech service. ' : 'On iPhone, the microphone key on the keyboard dictates into this box. ') + 'Answers are not stored.</p></div>';
+  return h;
+}
+function exPointRow(p, st, asked, i, interactive) {
+  var lab = st === 'full' ? 'Covered' : st === 'prompt' ? 'Covered after the follow-up' : (asked ? 'Missed, even after the follow-up' : 'Not covered');
+  var inner = '<span class="mark">' + EX_CHECK + '</span><span>' + esc(p.t) + '<span class="st">' + lab + '</span></span>';
+  if (!interactive) return '<li><div class="ex-pt static ' + st + '">' + inner + '</div></li>';
+  return '<li><button class="ex-pt ' + st + '" type="button" data-action="ex-toggle" data-i="' + i + '" aria-pressed="' + (st !== 'miss') + '">' + inner + '</button></li>';
+}
+function exRender(focus) {
+  if (!exam) return;
+  var inner = document.getElementById('session-inner');
+  var count = document.getElementById('session-count'), bar = document.getElementById('session-bar');
+  if (exam.view) {
+    count.textContent = 'Debrief'; bar.style.width = '100%';
+    inner.innerHTML = exDebriefHtml(exam.view, !!exam.fresh);
+    document.querySelector('.session-body').scrollTop = 0;
+    if (focus) exFocus();
+    return;
+  }
+  var N = exam.plan.length, line = exLine(), c = exam.cur;
+  count.textContent = (exam.idx + 1) + ' / ' + N;
+  bar.style.width = pct(exam.idx, N) + '%';
+  var h = '';
+  if (c.phase === 'ask') {
+    h += '<div class="qcard" id="ex-focus" tabindex="-1">' + exWho(line, 'Examiner', false);
+    if (exam.note) h += '<p class="ex-note" style="margin:0 0 12px">' + esc(exam.note) + '</p>';
+    h += '<p class="qtext' + (line.q.length > 260 ? ' long' : '') + '" id="ex-q">' + esc(line.q) + '</p>';
+    h += exAnswerBox('Your answer: type it, dictate it, or say it out loud', 'Answer the way you would across the table…') + '</div>';
+    h += '<div class="session-actions"><button class="btn primary lg block" type="button" data-action="ex-submit">Submit answer</button>' +
+      '<div class="btn-row"><button class="btn" type="button" data-action="ex-aloud">I answered out loud</button>' +
+      '<button class="btn ghost" type="button" data-action="ex-skip">I don’t know</button></div></div>';
+  } else if (c.phase === 'cues') {
+    h += '<div class="qcard" id="ex-focus" tabindex="-1">' + exWho(line, 'Examiner', false) +
+      '<p class="qtext long">' + esc(line.q) + '</p>' +
+      '<p class="ex-h c">What did your answer cover?</p><p class="ex-cuehint">Tick each question you answered out loud, fully and correctly. Anything left unticked gets asked as a follow-up.</p><ul class="ex-pts">';
+    line.points.forEach(function (p, i) {
+      var on = !!c.cue[i];
+      h += '<li><button class="ex-pt ' + (on ? 'full' : 'miss') + '" type="button" data-action="ex-cue" data-i="' + i + '" aria-pressed="' + on + '"><span class="mark">' + EX_CHECK + '</span><span>' + esc(p.ask) + '</span></button></li>';
+    });
+    h += '</ul></div><div class="session-actions"><button class="btn primary lg block" type="button" data-action="ex-cue-done">Continue</button></div>';
+  } else if (c.phase === 'follow') {
+    var pi = c.fq[c.fi], p = line.points[pi];
+    var heard = c.status.filter(function (s) { return s === 'full'; }).length;
+    h += '<div class="qcard" id="ex-focus" tabindex="-1">' + exWho(line, 'Follow-up ' + (c.fi + 1) + ' of ' + c.fq.length, true);
+    if (c.fi === 0 && !c.freveal) {
+      h += '<p class="ex-note" style="margin:0 0 12px">' + (c.mode === 'skip' ? 'No answer to the opening question, so let’s take it in pieces.' :
+        'I heard ' + heard + ' of ' + line.points.length + ' key points' + (heard ? '' : ' in that') + '. Let me ask you about what was missing.') + '</p>';
+    }
+    h += '<p class="qtext" id="ex-q">' + esc(p.ask) + '</p>';
+    if (!c.freveal) {
+      h += exAnswerBox('Your answer', 'Short answer is fine…') + '</div>';
+      h += '<div class="session-actions"><button class="btn primary lg block" type="button" data-action="ex-fsubmit">Submit answer</button>' +
+        '<div class="btn-row"><button class="btn" type="button" data-action="ex-faloud">I answered out loud</button>' +
+        '<button class="btn ghost" type="button" data-action="ex-fskip">I don’t know</button></div></div>';
+    } else {
+      h += '<div class="oral-answer"><p class="ex-h c" style="margin-top:0">The point I was looking for</p><p class="exp" style="color:var(--text)">' + esc(p.t) + '</p></div></div>';
+      h += '<div class="session-actions"><p class="small muted" style="text-align:center">Did you say that?</p><div class="btn-row">' +
+        '<button class="btn bad" type="button" data-action="ex-fgrade" data-v="0">Missed it</button>' +
+        '<button class="btn good" type="button" data-action="ex-fgrade" data-v="1">Had it</button></div></div>';
+    }
+  } else {
+    var full = 0, prompt = 0;
+    c.status.forEach(function (s) { if (s === 'full') full++; else if (s === 'prompt') prompt++; });
+    h += '<div class="qcard" id="ex-focus" tabindex="-1">' + exWho(line, 'Debrief of this question', false) +
+      '<p class="qtext long">' + esc(line.q) + '</p>';
+    if (c.answer) h += '<div class="ex-said"><b>You said</b>' + esc(c.answer) + '</div>';
+    h += '<p class="ex-h c">Key points · ' + full + ' of ' + line.points.length + ' on your own' + (prompt ? ', ' + prompt + ' after a follow-up' : '') + '</p>' +
+      '<p class="ex-cuehint">Matching is by keyword and is not perfect. Tap a point to correct it.</p><ul class="ex-pts">';
+    line.points.forEach(function (pt, i) { h += exPointRow(pt, c.status[i], c.asked[i], i, true); });
+    h += '</ul>';
+    (c.traps || []).forEach(function (ti) {
+      var w = line.wrong[ti]; if (!w) return;
+      h += '<div class="ex-trap"><span class="k">Careful: it sounded like you said “' + esc(w.say) + '”</span>' + esc(w.fix) + '</div>';
+    });
+    h += '<p class="ex-h c">Model answer</p><p class="exp" style="color:var(--text);margin-top:6px">' + esc(line.model) + '</p>';
+    if (line.poh) h += '<p class="tiny" style="margin-top:8px">' + esc(POH_CAVEAT) + '</p>';
+    var others = (line.wrong || []).filter(function (w, i) { return (c.traps || []).indexOf(i) === -1; });
+    if (others.length) {
+      h += '<p class="ex-h">Common wrong answers</p>';
+      others.forEach(function (w) { h += '<div class="ex-trap quiet"><span class="k">“' + esc(w.say) + '”</span>' + esc(w.fix) + '</div>'; });
+    }
+    h += '<div class="srcline"><span class="pill">' + esc(line.ref || 'Source not listed') + ' <code>' + esc(line.id) + '</code></span></div></div>';
+    h += '<div class="session-actions"><button class="btn primary lg block" type="button" data-action="ex-next" id="ex-next">' + (exam.idx + 1 >= N ? 'Finish and debrief' : 'Next question') + '</button></div>';
+  }
+  inner.innerHTML = h;
+  if (focus) { document.querySelector('.session-body').scrollTop = 0; exFocus(); }
+  if (focus && (c.phase === 'ask' || (c.phase === 'follow' && !c.freveal)) && exStore().speak) exSpeak(c.phase === 'ask' ? line.q : line.points[c.fq[c.fi]].ask);
+}
+function exFocus() { var f = document.getElementById('ex-focus'); if (f) { try { f.focus({ preventScroll: true }); } catch (e) { f.focus(); } } }
+function exFmtDate(ts) {
+  var d = new Date(ts);
+  return isNaN(d.getTime()) ? '' : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+}
+function exAreaList(keys) {
+  var names = keys.map(function (k) { return EX_AREA_LABEL[k] || k; });
+  if (names.length <= 1) return names.join('');
+  return names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1];
+}
+function exDebriefHtml(rec, fresh) {
+  var areas = isObj(rec.areas) ? rec.areas : {};
+  var keys = Object.keys(areas).filter(function (k) { return Array.isArray(areas[k]) && areas[k][1] > 0; })
+    .sort(function (a, b) { return pct(areas[a][0], areas[a][1]) - pct(areas[b][0], areas[b][1]) || (EX_AREA_RANK[a] || 0) - (EX_AREA_RANK[b] || 0); });
+  var weak = keys.filter(function (k) { return pct(areas[k][0], areas[k][1]) < 100; }).slice(0, 3);
+  var res = EX_RESULT[rec.result] ? rec.result : 'review';
+  var label = EX_EXAM_LABEL[rec.exam] || 'Oral';
+  var say;
+  if (res === 'sat') say = 'If this had been the oral for the real thing, I would be comfortable moving on to the airplane.' + (weak.length ? ' You dropped a few details in ' + exAreaList(weak) + '; they are listed below. Tidy those up.' : ' Nothing to pick at. Do it again next week with different questions.');
+  else if (res === 'notes') say = 'The foundation is there, and I would keep going. But ' + (weak.length ? exAreaList(weak) + (weak.length > 1 ? ' were' : ' was') + ' thin' : 'some answers were thin') + ', and several answers only came out when I prompted you. I would want that tightened up before the real thing.';
+  else say = 'That is not a failure; a flight review and an IPC do not have one. But today I would stop here and send you back to the books on ' + (weak.length ? exAreaList(weak) : 'the areas below') + ' before we fly. Study the missed points, then take this oral again.';
+  var h = '<div class="qcard" id="ex-focus" tabindex="-1"><div class="ex-who"><span class="badge">Examiner’s debrief</span><span class="area">' + esc(exFmtDate(rec.at)) + '</span></div>' +
+    '<p class="tiny" style="color:var(--cyan)">' + esc(label) + '</p>' +
+    '<div class="ex-result ' + res + '">' + esc(EX_RESULT[res]) + '</div>' +
+    '<p style="margin-top:10px;line-height:1.55">' + esc(say) + '</p>' +
+    '<div class="summary-grid"><div class="stat"><b>' + (rec.pct || 0) + '%</b><span>of key points</span></div>' +
+    '<div class="stat"><b>' + (rec.n || 0) + '</b><span>questions' + (rec.added ? ' (' + rec.added + ' added)' : '') + '</span></div>' +
+    '<div class="stat"><b>' + fmtTime(rec.dur || 0) + '</b><span>time</span></div></div>' +
+    '<p class="tiny" style="margin-top:12px">A point you needed a follow-up for counts half. Scoring comes from keyword matching and your own corrections: it is a study aid, not an evaluation.</p></div>';
+  if (weak.length) {
+    h += '<div class="card" style="margin-top:14px"><h3>Work on these first</h3><p class="muted small" style="margin:4px 0 8px">Your weakest areas in this oral. Each button starts a normal study session on that area.</p>';
+    weak.forEach(function (k) {
+      var n = exAreaItems(k).length;
+      h += '<div class="ex-weak"><div><div style="font-weight:500">' + esc(EX_AREA_LABEL[k] || k) + '</div><div class="tiny">' + pct(areas[k][0], areas[k][1]) + '% of key points</div></div>' +
+        '<button class="btn cyan" type="button" data-action="ex-study" data-area="' + esc(k) + '"' + (n ? '' : ' disabled') + '>Study this</button></div>';
+    });
+    h += '</div>';
+  }
+  h += '<div class="card" style="margin-top:14px"><h3>By area</h3><div style="margin-top:8px">';
+  keys.forEach(function (k) {
+    var p = pct(areas[k][0], areas[k][1]);
+    h += '<div class="ex-area-row"><div class="top"><span>' + esc(EX_AREA_LABEL[k] || k) + '</span><span class="num">' + p + '%</span></div>' +
+      '<div class="bar" role="img" aria-label="' + esc(EX_AREA_LABEL[k] || k) + ' ' + p + ' percent"><i class="' + (p >= 80 ? 'good' : p >= 60 ? '' : 'bad') + '" style="width:' + p + '%"></i></div></div>';
+  });
+  h += '</div></div>';
+  var missed = Array.isArray(rec.missed) ? rec.missed : [], byLine = {}, order = [];
+  missed.forEach(function (m) {
+    if (!Array.isArray(m)) return;
+    var l = EXBYID[m[0]]; if (!l || !l.points[m[1]]) return;
+    if (!byLine[l.id]) { byLine[l.id] = []; order.push(l.id); }
+    byLine[l.id].push(m);
+  });
+  if (order.length) {
+    h += '<div class="card" style="margin-top:14px"><h3>Key points you missed</h3><div style="margin-top:8px">';
+    order.forEach(function (id) {
+      var l = EXBYID[id], q = l.q.length > 110 ? l.q.slice(0, 110) + '…' : l.q;
+      h += '<div class="miss"><div class="t">' + esc(EX_AREA_LABEL[l.area]) + ' · ' + esc(q) + '</div><ul class="ex-pts">';
+      byLine[id].forEach(function (m) { h += exPointRow(l.points[m[1]], m[2] ? 'prompt' : 'miss', !!m[2], m[1], false); });
+      h += '</ul><div class="srcline" style="margin-top:8px"><span class="pill">' + esc(l.ref) + '</span></div></div>';
+    });
+    h += '</div></div>';
+    var refs = [], seenRef = {};
+    order.forEach(function (id) { String(EXBYID[id].ref || '').split(/;\s*/).forEach(function (r) { r = r.trim(); if (r && !seenRef[r]) { seenRef[r] = true; refs.push(r); } }); });
+    h += '<div class="card" style="margin-top:14px"><h3>Read before next time</h3><ul class="ex-refs">' + refs.slice(0, 24).map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul></div>';
+  } else if ((rec.missed || []).length === 0) {
+    h += '<div class="card" style="margin-top:14px"><h3>Clean sweep</h3><p class="muted small" style="margin-top:4px">Every key point, without a prompt.</p></div>';
+  }
+  h += '<div class="session-actions">' + (fresh ? '<button class="btn primary lg block" type="button" data-action="ex-again">Another oral</button>' : '') +
+    '<button class="btn lg block' + (fresh ? '' : ' primary') + '" type="button" data-action="ex-done">Done</button></div>';
+  return h;
+}
+function exTrendSvg(hist) {
+  var pts = hist.slice(-12);
+  if (pts.length < 2) return '';
+  var W = 320, H = 72, L = 22, R = 6, T = 8, B = 8;
+  function x(i) { return L + (W - L - R) * i / (pts.length - 1); }
+  function y(p) { return T + (H - T - B) * (1 - Math.max(0, Math.min(100, p)) / 100); }
+  var d = pts.map(function (r, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(r.pct || 0).toFixed(1); }).join(' ');
+  var first = pts[0].pct || 0, last = pts[pts.length - 1].pct || 0;
+  return '<svg class="ex-trend" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" role="img" aria-label="Score trend over the last ' + pts.length + ' orals, from ' + first + ' percent to ' + last + ' percent">' +
+    '<line class="gd" x1="' + L + '" x2="' + (W - R) + '" y1="' + y(80) + '" y2="' + y(80) + '"/><text x="0" y="' + (y(80) + 3) + '">80%</text>' +
+    '<path class="ln" d="' + d + '"/>' + pts.map(function (r, i) { return '<circle cx="' + x(i).toFixed(1) + '" cy="' + y(r.pct || 0).toFixed(1) + '" r="3"/>'; }).join('') + '</svg>';
+}
+function viewExam() {
+  var es = exStore();
+  var h = '<h1>Practice examiner</h1><p class="muted small" style="margin-top:4px">A simulated oral. The examiner asks, you answer in your own words, weak answers get follow-up questions, and you finish with a debrief.</p>';
+  if (!EXLINES.length) return h + '<div class="card empty" style="margin-top:24px"><h2>No examiner questions loaded</h2><p>The file data-examiner.js is missing or empty. Put it next to index.html and reload.</p></div>';
+  var cur = es.current;
+  if (isObj(cur) && Array.isArray(cur.plan) && cur.plan.length) {
+    var done = Array.isArray(cur.lines) ? cur.lines.length : 0;
+    h += '<div class="card" style="margin-top:16px"><div class="lbl tiny" style="color:var(--cyan)">Paused exam</div><div style="font-family:var(--font-display);font-weight:600;font-size:1.05rem;margin-top:2px">' + esc(EX_EXAM_LABEL[cur.exam] || 'Oral') + '</div>' +
+      '<p class="tiny" style="margin-top:2px">' + done + ' of ' + cur.plan.length + ' questions answered</p>' +
+      '<div class="btn-row" style="margin-top:12px"><button class="btn primary" type="button" data-action="ex-resume">Resume</button><button class="btn" type="button" data-action="ex-abandon">Discard</button></div></div>';
+  }
+  h += '<div class="field"><span class="lbl" id="ex-exam-lbl">Which oral?</span><div class="ex-choices" role="radiogroup" aria-labelledby="ex-exam-lbl">';
+  EX_EXAMS.forEach(function (x) {
+    var n = exPool(x[0]).length;
+    h += '<button class="ex-choice" type="button" role="radio" data-action="ex-pick" data-v="' + x[0] + '" aria-checked="' + (exSetup.exam === x[0]) + '"' + (n ? '' : ' disabled') + '>' +
+      '<span class="ttl">' + esc(x[1]) + '</span><span class="dot" aria-hidden="true"></span><span class="meta">' + esc(x[2]) + ' · ' + n + ' lines of questioning</span></button>';
+  });
+  h += '</div></div>';
+  var avail = exPool(exSetup.exam).length;
+  h += '<div class="field"><span class="lbl">Length</span><div class="seg" role="group" aria-label="Exam length">';
+  EX_LENGTHS.forEach(function (l) {
+    h += '<button type="button" data-action="ex-len" data-v="' + l[0] + '" aria-pressed="' + (exSetup.len === l[0]) + '">' + l[1] + ' · ' + Math.min(l[2], avail) + '</button>';
+  });
+  h += '</div><p class="hint">Questions, before follow-ups. A weak answer can add one more question on the same area. Allow about two minutes a question.</p></div>';
+  if (exCanSpeak()) {
+    h += '<div class="field"><div class="toggle"><label for="ex-speak-on">Examiner reads each question aloud</label><input type="checkbox" id="ex-speak-on" data-action="ex-speak-on"' + (es.speak ? ' checked' : '') + '></div></div>';
+  }
+  h += '<p class="notice" style="margin-top:18px">Answer by typing, by dictation' + (exVoiceOk() ? ' (the Dictate button, or the microphone key on your keyboard)' : ' (the microphone key on your keyboard)') + ', or out loud and then mark what you covered. Aircraft numbers are typical POH values: confirm them in the POH for the airplane you fly.</p>';
+  var hist = es.history.filter(function (r) { return isObj(r) && r.id; });
+  if (hist.length) {
+    h += '<div class="section"><div class="section-head"><h2>Past debriefs</h2><span class="tiny">' + hist.length + ' oral' + (hist.length === 1 ? '' : 's') + '</span></div><div class="card">';
+    h += exTrendSvg(hist);
+    hist.slice().reverse().slice(0, 20).forEach(function (r) {
+      var res = EX_RESULT[r.result] ? r.result : 'review';
+      h += '<button class="ex-hist" type="button" data-action="ex-past" data-id="' + esc(r.id) + '"><span class="ttl">' + esc(EX_EXAM_LABEL[r.exam] || 'Oral') + '</span>' +
+        '<span class="res ' + res + '">' + (r.pct || 0) + '% · ' + (res === 'sat' ? 'Sat' : res === 'notes' ? 'Sat, review items' : 'Needs review') + '</span>' +
+        '<span class="meta">' + esc(exFmtDate(r.at)) + ' · ' + (r.n || 0) + ' questions</span></button>';
+    });
+    h += '</div></div>';
+  }
+  h += '<div class="sticky-start"><button class="btn primary lg block" type="button" data-action="ex-start"' + (avail ? '' : ' disabled') + '>Begin the oral</button></div>';
+  return h;
+}
+function exEntryCard() {
+  if (!EXLINES.length) return '';
+  var es = exStore(), hist = es.history, last = hist.length ? hist[hist.length - 1] : null;
+  var paused = isObj(es.current) && Array.isArray(es.current.plan) && es.current.plan.length;
+  var meta = paused ? 'Paused: ' + (EX_EXAM_LABEL[es.current.exam] || 'oral') + ' · tap to resume'
+    : last ? 'Last: ' + (EX_EXAM_LABEL[last.exam] || 'oral') + ' · ' + (EX_RESULT[last.result] || '') + ' · ' + (last.pct || 0) + '%'
+    : 'Flight review · IPC · PA-44 · C172S · full checkride';
+  return '<button class="card continue-card" type="button" data-action="nav" data-view="exam"><div>' +
+    '<div class="lbl">Practice examiner</div><div class="ttl">Sit an oral exam</div><div class="meta">' + esc(meta) + '</div></div>' +
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>';
+}
+
+/* =========================================================
    Export / import / reset
    ========================================================= */
 function exportProgress() {
@@ -1587,8 +2361,8 @@ function importProgress(file) {
     try { data = JSON.parse(reader.result); } catch (e) { toast('That file is not JSON.'); return; }
     if (!isObj(data) || !isObj(data.items)) { toast('That file is not a Recurrent export.'); return; }
     var inc = migrate(data);
-    var nItems = Object.keys(inc.items).length, nLessons = Object.keys(inc.lessonsRead).length;
-    confirmDialog('Import progress?', 'Scheduling for ' + nItems + ' items and ' + nLessons + ' read lessons will be merged into what is on this device. Nothing here is deleted; where both have an entry, the imported one wins.', 'Import').then(function (ok) {
+    var nItems = Object.keys(inc.items).length, nLessons = Object.keys(inc.lessonsRead).length, nEx = inc.examiner.history.length;
+    confirmDialog('Import progress?', 'Scheduling for ' + nItems + ' items, ' + nLessons + ' read lessons and ' + nEx + ' examiner debrief' + (nEx === 1 ? '' : 's') + ' will be merged into what is on this device. Nothing here is deleted; where both have an entry, the imported one wins.', 'Import').then(function (ok) {
       if (!ok) return;
       var merged = migrate(store);
       Object.keys(inc.items).forEach(function (id) { if (isObj(inc.items[id])) merged.items[id] = Object.assign(newState(), inc.items[id]); });
@@ -1599,6 +2373,12 @@ function importProgress(file) {
       if (inc.medical) merged.medical = inc.medical;
       if (inc.theme === 'light' || inc.theme === 'dark' || inc.theme === 'system') merged.theme = inc.theme;
       merged.sessions = Math.max(merged.sessions, inc.sessions);
+      /* Examiner debriefs: add the ones this device does not have; a paused exam stays local. */
+      var haveEx = {}; merged.examiner.history.forEach(function (r) { haveEx[r.id] = true; });
+      inc.examiner.history.forEach(function (r) { if (!haveEx[r.id]) { haveEx[r.id] = true; merged.examiner.history.push(r); } });
+      merged.examiner.history.sort(function (a, b) { return (a.at || 0) - (b.at || 0); });
+      merged.examiner.history = merged.examiner.history.slice(-60);
+      Object.keys(inc.examiner.seen).forEach(function (id) { merged.examiner.seen[id] = Math.max(merged.examiner.seen[id] || 0, Number(inc.examiner.seen[id]) || 0); });
       store = merged;
       save(); applyTheme(); render(); toast('Progress imported');
     });
@@ -1606,7 +2386,7 @@ function importProgress(file) {
   reader.readAsText(file);
 }
 function resetProgress() {
-  confirmDialog('Reset all progress?', 'Scheduling, checklist, and notes on this device will be cleared. Export first if you want a copy.', 'Reset').then(function (ok) {
+  confirmDialog('Reset all progress?', 'Scheduling, checklist, notes, and examiner history on this device will be cleared. Export first if you want a copy.', 'Reset').then(function (ok) {
     if (!ok) return;
     var theme = store.theme;
     store = defaultStore(); store.theme = theme;
@@ -1650,7 +2430,29 @@ document.addEventListener('click', function (e) {
     }
     case 'export': exportProgress(); break;
     case 'reset': resetProgress(); break;
-    case 'session-close': closeSession(false); break;
+    case 'session-close': if (exam) exClose(false); else closeSession(false); break;
+    case 'ex-pick': exSetup.exam = t.getAttribute('data-v'); render(); { var pk = document.querySelector('[data-action="ex-pick"][data-v="' + exSetup.exam + '"]'); if (pk) pk.focus({ preventScroll: true }); } break;
+    case 'ex-len': exSetup.len = t.getAttribute('data-v'); render(); break;
+    case 'ex-start': exStart(); break;
+    case 'ex-resume': exResume(); break;
+    case 'ex-abandon': exAbandon(); break;
+    case 'ex-past': exOpenPast(t.getAttribute('data-id')); break;
+    case 'ex-submit': exSubmit(false); break;
+    case 'ex-skip': exSubmit(true); break;
+    case 'ex-aloud': exAloud(); break;
+    case 'ex-cue': exCueToggle(Number(t.getAttribute('data-i'))); { var cb = document.querySelector('[data-action="ex-cue"][data-i="' + t.getAttribute('data-i') + '"]'); if (cb) cb.focus({ preventScroll: true }); } break;
+    case 'ex-cue-done': exCueDone(); break;
+    case 'ex-fsubmit': exFollowSubmit(false); break;
+    case 'ex-fskip': exFollowSubmit(true); break;
+    case 'ex-faloud': exFollowAloud(); break;
+    case 'ex-fgrade': exFollowGrade(t.getAttribute('data-v') === '1'); break;
+    case 'ex-toggle': exToggle(Number(t.getAttribute('data-i'))); break;
+    case 'ex-next': exNext(); break;
+    case 'ex-mic': exToggleMic(); break;
+    case 'ex-speak': { var qe = document.getElementById('ex-q'); if (qe) exSpeak(qe.textContent); break; }
+    case 'ex-study': exStudyArea(t.getAttribute('data-area')); break;
+    case 'ex-again': exClose(true); go('exam'); break;
+    case 'ex-done': exClose(true); break;
     case 's-pick': pick(Number(t.getAttribute('data-i'))); break;
     case 's-next': nextItem(); break;
     case 's-flip': flip(); break;
@@ -1676,6 +2478,9 @@ document.addEventListener('change', function (e) {
     save();
   } else if (a === 'med-select') {
     store.medical = t.value; save(); render();
+  } else if (a === 'ex-speak-on') {
+    exStore().speak = !!t.checked; save();
+    if (!t.checked) exStopSpeak();
   } else if (a === 'import') {
     importProgress(t.files && t.files[0]); t.value = '';
   }
@@ -1685,6 +2490,7 @@ document.addEventListener('input', function (e) {
   if (!t || !t.getAttribute) return;
   var a = t.getAttribute('data-action');
   if (a === 'notes') { store.notes = t.value; save(); }
+  else if (a === 'ex-draft') { if (exam && exam.cur) exam.cur.draft = t.value; }
   else if (a === 'learn-q') {
     learnQ = t.value;
     var list = document.getElementById('learn-list');
@@ -1695,6 +2501,16 @@ document.addEventListener('keydown', function (e) {
   var tag = (e.target && e.target.tagName) || '';
   if (e.target && e.target.getAttribute && e.target.getAttribute('data-action') === 'import-label' && (e.key === 'Enter' || e.key === ' ')) {
     e.preventDefault(); document.getElementById('import-file').click(); return;
+  }
+  if (exam) {
+    if (!document.getElementById('modal').hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); exClose(false); return; }
+    /* Ctrl/Cmd+Enter submits the answer being typed. */
+    if (e.key === 'Enter' && (e.metaKey || e.ctrlKey) && tag === 'TEXTAREA' && !exam.view) {
+      e.preventDefault();
+      if (exam.cur.phase === 'ask') exSubmit(false); else if (exam.cur.phase === 'follow' && !exam.cur.freveal) exFollowSubmit(false);
+    }
+    return;
   }
   if (!session) return;
   if (!document.getElementById('modal').hidden) return;
@@ -1737,10 +2553,11 @@ load();
 applyTheme();
 loadBank();
 loadLessons();
+loadExaminer();
 if (location.hash.indexOf('#learn') === 0) routeFromHash(); else render();
 
 /* expose a little for debugging / tests */
-window.Recurrent = { gradeState: gradeState, newState: newState, orderSmart: orderSmart, STORE_KEY: STORE_KEY, lessonQuizItems: lessonQuizItems, lessonForItem: lessonForItem, migrate: migrate, bank: function () { return BANK; }, lessons: function () { return LESSONS; } };
+window.Recurrent = { gradeState: gradeState, newState: newState, orderSmart: orderSmart, STORE_KEY: STORE_KEY, lessonQuizItems: lessonQuizItems, lessonForItem: lessonForItem, migrate: migrate, bank: function () { return BANK; }, lessons: function () { return LESSONS; }, examiner: function () { return EXLINES; }, exNorm: exNorm, exHit: exHit, exFollowHit: exFollowHit, exBuildPlan: exBuildPlan, exScore: exScore, exAreaItems: exAreaItems };
 })();
 </script>
 </body>
