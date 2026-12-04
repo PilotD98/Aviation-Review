@@ -213,11 +213,11 @@ window.BANK.push(
     choices: [
       "5.5 lb/gal avgas; 7.0 lb/gal oil",
       "6.0 lb/gal avgas; 7.5 lb/gal oil",
-      "6.7 lb/gal avgas; 8.0 lb/gal oil",
+      "6.8 lb/gal avgas; 8.0 lb/gal oil",
       "6.0 lb/gal avgas; 6.0 lb/gal oil"
     ],
     a: 1,
-    exp: "Avgas is 6 lb/gal and oil 7.5 lb/gal (1.875 lb per quart); Jet A is about 6.7 lb/gal. In a 172S, 53 gal usable is 318 lb and 8 qt of oil is 15 lb. Oil is usually included in basic empty weight, so you only account for it when the POH says so."
+    exp: "Avgas is 6 lb/gal and oil 7.5 lb/gal (1.875 lb per quart); the PHAK lists Jet A at 6.8 lb/gal. In a 172S, 53 gal usable is 318 lb and 8 qt of oil is 15 lb. Oil is usually included in basic empty weight, so you only account for it when the POH says so."
   },
   {
     id: "perf-mcq-019", type: "mcq", topic: "perf", ref: "PHAK Ch. 11", tags: ["kt","cax"],
@@ -277,7 +277,7 @@ window.BANK.push(
       "72 knots"
     ],
     a: 2,
-    exp: "√36 = 6, and 9 × 6 = 54 knots. Above that groundspeed on a wet runway with standing water the tire can ride on the water film and braking becomes ineffective. Light airplanes with low tire pressures hydroplane at low speeds, often right in the touchdown speed range, so land on the upwind edge of a flooded runway and avoid heavy braking until well below this speed."
+    exp: "√36 = 6, and 9 × 6 = 54 knots. Above that groundspeed on a wet runway with standing water the tire can ride on the water film and braking becomes ineffective. Light airplanes with low tire pressures hydroplane at low speeds, often right in the touchdown speed range, so touch down at the slowest safe speed, into the wind when possible, use aerodynamic braking, and avoid abrupt control inputs and heavy wheel braking until well below this speed."
   },
   {
     id: "perf-mcq-024", type: "mcq", topic: "perf", ref: "PHAK Ch. 11", tags: ["kt","cax"],
@@ -356,7 +356,7 @@ window.BANK.push(
   {
     id: "perf-card-006", type: "card", topic: "perf", ref: "PHAK Ch. 10", tags: ["kt","cax"],
     front: "Weight-and-balance formulas and standard weights",
-    back: "Moment = weight × arm; CG = total moment ÷ total weight.\nWeight shift: (weight moved ÷ total weight) = (ΔCG ÷ distance moved).\nAdd/remove weight: recompute total moment and weight, then divide.\nAvgas 6 lb/gal; Jet A ≈ 6.7 lb/gal; oil 7.5 lb/gal (1.875 lb/qt)."
+    back: "Moment = weight × arm; CG = total moment ÷ total weight.\nWeight shift: (weight moved ÷ total weight) = (ΔCG ÷ distance moved).\nAdd/remove weight: recompute total moment and weight, then divide.\nAvgas 6 lb/gal; Jet A 6.8 lb/gal (PHAK); oil 7.5 lb/gal (1.875 lb/qt)."
   },
   // ───────────── PERF scenarios ─────────────
   {
@@ -469,19 +469,19 @@ window.BANK.push(
       "Course, Route, Altitude, Fuel, Transponder"
     ],
     a: 1,
-    exp: "CRAFT follows the AIM 4-4-3 clearance sequence: Clearance limit (usually the destination airport), Route (including any DP and transition), Altitude (initial and expected, with a time or fix), Frequency for departure, and Transponder code. Writing the shorthand before you call means you only fill in blanks and can read back in the order given."
+    exp: "CRAFT follows the order in which ATC reads a clearance (AIM 4-4-3 lists the clearance limit, departure procedure, route, and altitude items; the departure frequency and transponder code follow): Clearance limit (usually the destination airport), Route (including any DP and transition), Altitude (initial and expected, with a time or fix), Frequency for departure, and Transponder code. Writing the shorthand before you call means you only fill in blanks and can read back in the order given."
   },
   {
     id: "comms-mcq-005", type: "mcq", topic: "comms", ref: "AIM 5-2-6", tags: ["kt","ira"],
-    q: "You receive 'Cleared to Springfield airport as filed, climb via the WRIGT TWO departure, HAVEN transition, departure frequency 125.1, squawk 4521.' What does 'as filed' include and NOT include?",
+    q: "You receive 'Cleared to Springfield airport, WRIGT TWO departure, HAVEN transition, then as filed, climb via SID, departure frequency 125.1, squawk 4521.' What does 'as filed' include and NOT include?",
     choices: [
       "It includes the route and the filed cruising altitude",
       "It includes only the destination; the route will be issued after departure",
-      "It includes the filed route and the DP; it does not include the filed altitude, which ATC must state separately",
+      "It includes the filed route beyond the DP that ATC states by name; it does not include the filed altitude, which ATC must state separately",
       "It includes the route, altitude, and departure frequency from the flight plan"
     ],
     a: 2,
-    exp: "AIM 5-2-6: 'cleared to (destination) airport as filed' means the route of flight is as filed, but it does NOT include the en route altitude from the flight plan. ATC states the DP name, number, and transition, and issues the altitude (here through the 'climb via' instruction, which assigns the SID's published altitudes and top altitude). Ask for clarification if any portion is unclear."
+    exp: "AIM 5-2-6: 'cleared to (destination) airport as filed' means the route of flight is as filed, but it does NOT include the en route altitude from the flight plan. ATC states the DP name, number, and transition before 'then as filed' whether or not the DP was filed, and issues the altitude (here through the 'climb via SID' instruction, which assigns the SID's published altitudes and top altitude). Ask for clarification if any portion is unclear."
   },
   {
     id: "comms-mcq-006", type: "mcq", topic: "comms", ref: "AIM 5-2-2", tags: ["kt","ira","atp"],
@@ -557,7 +557,7 @@ window.BANK.push(
   },
   {
     id: "comms-mcq-012", type: "mcq", topic: "comms", ref: "AIM 4-1-20; AIM 6-2-2", tags: ["kt"],
-    q: "When changing a transponder from 1200 to 7200 as instructed, the AIM recommends which practice?",
+    q: "When changing a transponder from code 2700 to code 7200 as instructed, the AIM recommends which practice?",
     choices: [
       "Select standby, dial the new code, then return to ALT",
       "Dial the code in a sequence that avoids momentarily passing through 7500, 7600, or 7700",
@@ -565,7 +565,7 @@ window.BANK.push(
       "Squawk ident immediately after setting the new code"
     ],
     a: 1,
-    exp: "AIM 4-1-20 cautions against inadvertent selection of 7500, 7600, or 7700 during routine changes because automated ground equipment may trigger a false alarm: change 1200 to 2200 and then 7200, not 7700 and then 7200. Switching to standby drops your target and is not recommended. Ident is used only when ATC requests it."
+    exp: "AIM 4-1-20 cautions against inadvertent selection of 7500, 7600, or 7700 during routine changes because automated ground equipment may trigger a false alarm: when switching from 2700 to 7200, switch first to 2200 and then to 7200, not to 7700 and then 7200. Switching to standby is not part of the AIM procedure and interrupts your reply to ATC radar. Ident is used only when ATC requests it."
   },
   {
     id: "comms-mcq-013", type: "mcq", topic: "comms", ref: "AIM 4-2-13; 14 CFR 91.125", tags: ["kt","cax"],
@@ -673,7 +673,7 @@ window.BANK.push(
       "The flight school's call sign plus the pilot's name"
     ],
     a: 2,
-    exp: "AIM 4-2-4: civil aircraft state the type or manufacturer and the registration characters, dropping the 'N' when a type is used, as in 'Cessna Three One Six Zero Foxtrot'. Never abbreviate on initial contact or when similar call signs are on frequency; once ATC abbreviates (prefix plus last three characters) the pilot may follow. Abbreviation protects against call-sign confusion, which is a leading cause of readback errors."
+    exp: "AIM 4-2-4: civil aircraft state the type or manufacturer and the registration characters, dropping the 'N' when a type is used, as in 'Cessna Three One Six Zero Foxtrot'. Never abbreviate on initial contact or when similar call signs are on frequency; once ATC abbreviates (prefix plus last three characters) the pilot may follow. Using the full call sign until ATC abbreviates it protects against call-sign confusion, which is a leading cause of readback errors."
   },
   // ───────────── COMMS card ─────────────
   {
@@ -741,7 +741,7 @@ window.BANK.push(
       "Circle outside the Class D until the tower closes, then land under Class E rules"
     ],
     a: 1,
-    exp: "AIM 4-2-13 covers exactly this: with the transmitter inoperative, remain outside or above the Class D surface area until the direction and flow of traffic are determined, then join the pattern and watch for light signals, acknowledging in daylight by rocking the wings. Squawk 7600 so the controller knows why you are not answering. 91.129 allows entry to Class D without two-way radio when the tower authorizes it, which the light signals accomplish; diverting is a reasonable backup but not required. Entering directly without observing the flow is how NORDO aircraft create conflicts."
+    exp: "AIM 4-2-13 covers exactly this: with the transmitter inoperative, remain outside or above the Class D surface area until the direction and flow of traffic are determined, then join the pattern and watch for light signals, acknowledging in daylight by rocking the wings. Squawk 7600 so the controller knows why you are not answering. 91.129(d) lets a VFR aircraft whose radio fails in flight operate in the Class D and land if the weather is at or above basic VFR minimums, visual contact with the tower is maintained, and a clearance to land is received, which the steady green light provides; diverting is a reasonable backup but not required. Entering directly without observing the flow is how NORDO aircraft create conflicts."
   },
   // ───────────── COMMS oral ─────────────
   {
@@ -829,19 +829,19 @@ window.BANK.push(
       "Switch to the standby alternator and continue normally"
     ],
     a: 0,
-    exp: "With the alternator offline everything runs on the battery, and the POH-based planning number is on the order of 30 minutes with load reduced; treat it as a budget, not a promise, and verify against your POH and the G1000 standby battery figures if equipped. Turn off everything not needed (second radio, lights, pitot heat only if clear of icing), tell ATC early so they can plan an expedited approach, and land at the nearest suitable airport. The 172S has no standby alternator. Turning the master off in IMC removes the attitude information you need in a G1000 airplane."
+    exp: "With the alternator offline everything runs on the battery, and the POH-based planning number is on the order of 30 minutes with load reduced; treat it as a budget, not a promise, and verify against your POH and the G1000 standby battery figures if equipped. Turn off everything not needed (second radio, lights, pitot heat only if clear of icing), tell ATC early so they can plan an expedited approach, and land at the nearest suitable airport. The 172S has no standby alternator. Turning the master off in IMC gives up the radios and navigation you need to reach an approach, and in a G1000 airplane leaves only the standby instruments."
   },
   {
     id: "emerg-mcq-006", type: "mcq", topic: "emerg", ref: "PA-44 POH Sec. 3 & 7", tags: ["cax","pa44"],
     q: "The landing gear in a PA-44 Seminole fails to extend normally. How does the emergency extension work?",
     choices: [
       "A hand pump pressurizes the hydraulic system to force the gear down",
-      "The emergency gear lever releases hydraulic pressure so the gear free-falls, assisted by springs and airload, after slowing to the POH speed",
+      "Pulling the emergency gear extension knob releases hydraulic pressure so the gear free-falls, assisted by springs, after slowing to the POH speed",
       "A CO2 bottle blows the gear down and locked",
       "An electric backup motor drives the gear through a screw jack"
     ],
     a: 1,
-    exp: "The Seminole gear is hydraulic, driven by an electric pump; the emergency extension lever releases pressure in the system so the gear falls by gravity, with springs assisting the nose gear and airloads helping the mains. The POH procedure also has you slow below the emergency extension speed, select gear down, and yaw if needed to help the locks engage, then confirm three green. Verify the exact speed and steps in your POH. There is no hand pump or CO2 blow-down in this airplane."
+    exp: "The Seminole gear is hydraulic, driven by an electric pump; hydraulic pressure also holds the gear up (there are no mechanical uplocks), so pulling the emergency gear extension knob releases that pressure and the gear falls by gravity, with springs assisting extension and locking the gear down. The POH procedure has you check the breakers, master, alternators, and the day/night dimmer, slow below the emergency extension speed (100 KIAS in the PA-44-180 POH), select gear down, pull the knob, confirm three green, and leave the knob out. Verify the exact speed and steps in your POH. There is no hand pump or CO2 blow-down in this airplane."
   },
   {
     id: "emerg-mcq-007", type: "mcq", topic: "emerg", ref: "AFH Ch. 18", tags: ["cax","c172"],
@@ -853,7 +853,7 @@ window.BANK.push(
       "Attempt a restart before lowering the nose"
     ],
     a: 2,
-    exp: "AFH Chapter 18 states that continuing straight ahead or making a slight turn gives the pilot time to establish a safe landing attitude, and that a pilot who attempts to turn back without due consideration and training needs considerable luck. Its worked example shows a standard-rate turn from 300 ft ends about 1,000 ft below runway elevation. The first action is pitch down to hold glide speed; a restart attempt comes only after the airplane is under control and only if altitude permits. Decide your personal turnback altitude on the ground, not in the air."
+    exp: "AFH Chapter 18 states that continuing straight ahead or making a slight turn gives the pilot time to establish a safe landing attitude, and that a pilot should not attempt a turnback unless a successful turnback will result; for untrained pilots it calls the turnback an unacceptable risk. Its worked example shows a standard-rate turnback from 300 ft AGL ends about 1,000 ft below runway elevation. The first action is pitch down to hold glide speed; a restart attempt comes only after the airplane is under control and only if altitude permits. Decide your personal turnback altitude on the ground, not in the air."
   },
   {
     id: "emerg-mcq-008", type: "mcq", topic: "emerg", ref: "AFH Ch. 18", tags: ["cax"],
@@ -916,7 +916,7 @@ window.BANK.push(
     exp: "AFH Chapter 18: the emergency descent is used for fire, smoke, or loss of pressurization and is flown at the highest practical speed without exceeding Vne, Vle, or Vfe, with power at idle and the prop at high rpm so it acts as a brake, and in a 30–45° bank to clear for traffic and look for a landing area. Configuration depends on the POH (the Seminole uses the gear; the 172S has fixed gear and a flap limit of 110 KIAS at 10°). Begin the recovery high enough to return to level flight safely."
   },
   {
-    id: "emerg-mcq-013", type: "mcq", topic: "emerg", ref: "AFH Ch. 18", tags: ["cax"],
+    id: "emerg-mcq-013", type: "mcq", topic: "emerg", ref: "AFH Ch. 18; AIM 6-3-3", tags: ["cax"],
     q: "When ditching a low-wing retractable, the AFH recommends:",
     choices: [
       "Gear up unless the POH says otherwise, no more than intermediate flaps, touchdown at minimum speed in a normal landing attitude, and drag it in rather than diving toward smooth water",
@@ -925,7 +925,7 @@ window.BANK.push(
       "Gear down, full flaps, and a full-stall landing parallel to the swells"
     ],
     a: 0,
-    exp: "AFH Chapter 18: a controlled touchdown at minimum speed in a normal landing attitude is less violent than a rough-terrain crash; keep retractable gear up unless the POH directs otherwise; on low-wing airplanes use no more than intermediate flaps because fully extended flaps can fail asymmetrically on contact; and because smooth water makes depth perception difficult, drag the airplane in rather than flying a steep descent. Land parallel to swells and into the wind when both can be managed. Intact wings and tanks can keep the airplane afloat for several minutes."
+    exp: "AFH Chapter 18: a controlled touchdown at minimum speed in a normal landing attitude is less violent than a rough-terrain crash; keep retractable gear up unless the POH directs otherwise; on low-wing airplanes use no more than intermediate flaps because fully extended flaps can fail asymmetrically on contact; and because smooth water makes depth perception difficult, drag the airplane in rather than flying a steep descent. AIM 6-3-3 adds: never land into the face of a swell; land parallel to the swells when possible. Intact wings and tanks can keep the airplane afloat for several minutes."
   },
   {
     id: "emerg-mcq-014", type: "mcq", topic: "emerg", ref: "AFH Ch. 18", tags: ["cax"],
@@ -973,7 +973,7 @@ window.BANK.push(
       "Power idle, Ailerons neutral, Rudder neutral, Elevator full aft until the nose rises"
     ],
     a: 0,
-    exp: "AFH Chapter 5: power to idle removes the pro-spin effects of thrust and slipstream; neutral ailerons avoid aggravating the spin (aileron into the spin can flatten it in some airplanes); full rudder opposite the rotation stops the yaw; elevator forward breaks the stall. Once rotation stops, neutralize the rudder promptly to avoid entering a spin the other way, then recover from the resulting dive smoothly without a secondary stall. The POH recovery takes precedence if it differs."
+    exp: "AFH Chapter 5: power to idle removes the pro-spin effects of thrust and slipstream; neutral ailerons avoid aggravating the spin (aileron with the spin can speed up the rotation, and aileron against it can flatten the spin and delay recovery); full rudder opposite the rotation stops the yaw; elevator forward breaks the stall. Once rotation stops, neutralize the rudder promptly to avoid entering a spin the other way, then recover from the resulting dive smoothly without a secondary stall. The POH recovery takes precedence if it differs."
   },
   {
     id: "emerg-mcq-018", type: "mcq", topic: "emerg", ref: "AFH Ch. 5; Commercial ACS", tags: ["cax","cfi"],
@@ -1000,7 +1000,7 @@ window.BANK.push(
     exp: "In a spiral the airplane is well above stall speed and accelerating; pulling first while banked only tightens the spiral and raises the load factor. Reduce power to stop the acceleration, roll wings level with coordinated controls, then apply back pressure smoothly to return to level flight, watching airspeed and avoiding an overstress. Flaps at high speed could be structurally damaging. Nose-high recoveries reverse the order: power, lower the nose, then level the wings."
   },
   {
-    id: "emerg-mcq-020", type: "mcq", topic: "emerg", ref: "AC 00-54; AIM 7-1-24", tags: ["cax","atp"],
+    id: "emerg-mcq-020", type: "mcq", topic: "emerg", ref: "AIM 7-1-24; FAA Windshear Training Aid (former AC 00-54)", tags: ["cax","atp"],
     q: "Encountering a microburst on final with a rapid airspeed loss and increasing sink rate, the standard windshear escape is:",
     choices: [
       "Maintain the glide path by lowering the nose and reducing power to regain airspeed",
@@ -1009,7 +1009,7 @@ window.BANK.push(
       "Apply maximum thrust, pitch to the recommended escape attitude, do not change configuration until clear, and accept airspeed below the reference until the shear ends"
     ],
     a: 3,
-    exp: "The FAA Windshear Training Aid (AC 00-54) escape maneuver: full thrust, pitch up to the target attitude (about 15° in transport airplanes; whatever gives a positive climb without stalling in a light airplane), leave gear and flaps where they are, and respect the stick shaker or stall warning rather than a target airspeed. Chasing the glide path with the nose down is what converts a windshear encounter into ground contact. The real defense is avoidance: delay the approach when microburst indicators are present."
+    exp: "The escape maneuver from the FAA Windshear Training Aid (published as AC 00-54, Pilot Windshear Guide, until that AC was cancelled in 2022 and folded into the Aviation Weather Handbook): full thrust, pitch up to the target attitude (about 15° in transport airplanes; whatever gives a positive climb without stalling in a light airplane), leave gear and flaps where they are, and respect the stick shaker or stall warning rather than a target airspeed. Chasing the glide path with the nose down is what converts a windshear encounter into ground contact. The real defense is avoidance: delay the approach when microburst indicators are present."
   },
   // ───────────── EMERG card ─────────────
   {
@@ -1053,23 +1053,23 @@ window.BANK.push(
       "Descend at Vne toward the airport to minimize time in the air"
     ],
     a: 0,
-    exp: "The no-wind glide of roughly 8 NM becomes much less into a 15-knot headwind at 68 KIAS (a groundspeed in the low 60s cuts the reach by roughly 20 percent), so the airport is marginal at best and arriving low over it with no options is the classic fatal outcome. The field is comfortably within reach, giving time to fly the restart flow, declare on 121.5 or the frequency in use, and brief the passengers while circling at a high key position. Choosing the field first and troubleshooting second is the ABCDE order; choosing to troubleshoot first wastes the altitude that makes the field easy."
+    exp: "The no-wind glide of roughly 8 NM becomes much less into a 15-knot headwind at 68 KIAS (a groundspeed in the high 50s cuts the reach by roughly 20 percent), so the airport is marginal at best and arriving low over it with no options is the classic fatal outcome. The field is comfortably within reach, giving time to fly the restart flow, declare on 121.5 or the frequency in use, and brief the passengers while circling at a high key position. Choosing the field first and troubleshooting second is the ABCDE order; choosing to troubleshoot first wastes the altitude that makes the field easy."
   },
   {
     id: "emerg-scn-002", type: "scenario", topic: "emerg", ref: "PA-44 POH Sec. 3; AFH Ch. 13", tags: ["cax","pa44"],
     q: "In a PA-44 Seminole on downwind, you select gear down and get two green lights; the nose gear light stays out and the gear unsafe light is on. Recycling does not help. The fuel state is 20 gallons per side. What is the best sequence?",
     choices: [
       "Land immediately on the main gear and hold the nose off; the fuel is adequate and delaying only adds risk",
-      "Leave the pattern, check the bulb and the circuit breaker, slow to the POH emergency-extension speed, perform the emergency (free-fall) extension and yaw to help the lock engage, have the tower confirm visually, and if still unsafe, burn fuel and prepare for a nose-gear-up landing",
+      "Leave the pattern, check the bulb and the circuit breaker, slow to the POH emergency-extension speed, perform the emergency (free-fall) extension, have the tower confirm visually, and if still unsafe, burn fuel and prepare for a nose-gear-up landing",
       "Raise the gear and land gear-up on the grass to minimize damage",
       "Declare an emergency and request a tower fly-by without attempting the emergency extension"
     ],
     a: 1,
-    exp: "The POH sequence is to first rule out an indication problem (bulb and breaker), then use the emergency extension: slow to the POH speed, release hydraulic pressure so the gear free-falls, and yaw the airplane to help the nose gear lock; a tower fly-by or a check with a mirror or ground observer confirms the gear position. With 40 gallons aboard there is time to do this methodically, and burning fuel down before any gear-compromised landing reduces fire risk and landing speed, as the AFH recommends. Landing immediately or choosing a gear-up landing skips the steps most likely to solve the problem. Verify speeds and steps in your POH."
+    exp: "The POH sequence is to first rule out an indication problem (bulb, day/night dimmer, and breakers), then use the emergency extension: slow to the POH speed (100 KIAS maximum in the PA-44-180 POH), select gear down, and pull the emergency extension knob to release hydraulic pressure so the gear free-falls; a tower fly-by or a ground observer can then report the gear position. With 40 gallons aboard there is time to do this methodically, and burning fuel down before any gear-compromised landing reduces fire risk and landing speed, as the AFH recommends. Landing immediately or choosing a gear-up landing skips the steps most likely to solve the problem. Verify speeds and steps in your POH."
   },
   {
     id: "emerg-scn-003", type: "scenario", topic: "emerg", ref: "C172S POH Sec. 3; AIM 5-5-15; 14 CFR 91.3", tags: ["ira","c172"],
-    q: "Night IFR in a G1000 C172S, 45 minutes from destination in solid IMC with a 600-ft ceiling there. The ALT light illuminates and the main bus shows a discharge. The nearest airport with an ILS is 15 minutes away with a 1,200-ft ceiling; the destination has an RNAV approach to minimums close to its ceiling. You have reduced load. What is the best plan?",
+    q: "Night IFR in a G1000 C172S, 45 minutes from destination in solid IMC with a 600-ft ceiling there. The LOW VOLTS annunciation appears and the main battery ammeter shows a discharge. The nearest airport with an ILS is 15 minutes away with a 1,200-ft ceiling; the destination has an RNAV approach to minimums close to its ceiling. You have reduced load. What is the best plan?",
     choices: [
       "Continue to destination; 45 minutes is within the battery's expected endurance",
       "Turn off the avionics master to conserve the battery and fly the remaining 45 minutes on the standby instruments, restoring power for the approach",
@@ -1077,7 +1077,7 @@ window.BANK.push(
       "Climb to VMC on top and proceed VFR to the destination"
     ],
     a: 2,
-    exp: "The battery budget is roughly 30 minutes with load shed (verify in the POH and G1000 supplements), so 45 minutes to an approach near minimums leaves no margin for a miss. The alternative is 15 minutes away, has a precision approach, and has a ceiling 600 ft higher. Declaring an emergency, not just advising, buys vectors, priority, and an expedited approach without a drawn-out clearance, and the written report under 91.3(c) is only on request. Turning the avionics off in IMC removes your attitude reference and ATC's ability to track you; climbing to VMC on top at night with an unknown layer thickness gambles the battery on an unknown."
+    exp: "The battery budget is roughly 30 minutes with load shed (verify in the POH and G1000 supplements), so 45 minutes to an approach near minimums leaves no margin for a miss. The alternative is 15 minutes away, has a precision approach, and has a ceiling 600 ft higher. Declaring an emergency, not just advising, buys vectors, priority, and an expedited approach without a drawn-out clearance, and the written report under 91.3(c) is only on request. Turning the avionics off in IMC leaves you on the standby instruments alone with no navigation or communication and no transponder for ATC to track; climbing to VMC on top at night with an unknown layer thickness gambles the battery on an unknown."
   },
   {
     id: "emerg-scn-004", type: "scenario", topic: "emerg", ref: "AFH Ch. 18", tags: ["cax","c172"],
@@ -1240,16 +1240,16 @@ window.BANK.push(
     exp: "RVSM reduces vertical separation from 2,000 ft to 1,000 ft between FL290 and FL410 inclusive. Above FL410 and below FL290, 2,000-ft and 1,000-ft conventional separation respectively apply. Operating in RVSM airspace requires an aircraft that meets Appendix G's altimetry and altitude-keeping standards and either an operator authorization or, since 2019, qualifying ADS-B Out equipment with demonstrated altitude-keeping performance."
   },
   {
-    id: "hialt-mcq-010", type: "mcq", topic: "hialt", ref: "Part 91 Appendix G Sec. 2 & 9", tags: ["atp","kt"],
-    q: "Which equipment is required for an aircraft to be RVSM-compliant under Appendix G?",
+    id: "hialt-mcq-010", type: "mcq", topic: "hialt", ref: "Part 91 Appendix G Sec. 2 & 9; AC 91-85B App. A", tags: ["atp","kt"],
+    q: "Which equipment makes up the minimum RVSM fit under Appendix G Section 2 and AC 91-85B?",
     choices: [
       "A single air data computer and a Mode C transponder",
-      "Two independent altitude measurement systems, an altitude alerting system, an automatic altitude-control system, and a transponder with altitude reporting",
+      "Two independent altitude measurement systems, an altitude alert system, at least one automatic altitude-control system, and an altitude-reporting transponder",
       "GPS with WAAS, TCAS II, and a radio altimeter",
       "Dual FMS and an autothrottle"
     ],
     a: 1,
-    exp: "Appendix G requires two independent altitude measurement systems, an altitude alerting system, an automatic altitude-control (autopilot altitude hold) system, and an SSR transponder with altitude reporting that can be connected to the operating altimetry source. TCAS is required by other rules for transport aircraft but is not an RVSM item. Section 9 allows operation without a specific authorization when the aircraft has qualifying ADS-B Out and meets altitude-keeping performance."
+    exp: "Appendix G Section 2 requires two operational independent altitude measurement systems, at least one automatic altitude-control (autopilot altitude hold) system, and an altitude alert system; AC 91-85B's minimum equipment list adds one SSR altitude-reporting transponder (also required in Class A airspace by 91.215). TCAS is not a required RVSM item, although Appendix G says a TCAS II, if installed, must be Version 7.0 or later. Section 9 allows operation without a specific authorization when the aircraft has qualifying ADS-B Out and meets altitude-keeping performance."
   },
   {
     id: "hialt-mcq-011", type: "mcq", topic: "hialt", ref: "PHAK Ch. 5; AC 61-107B", tags: ["atp","kt"],
@@ -1381,7 +1381,7 @@ window.BANK.push(
       "The guaranteed time until takeoff is no longer permitted"
     ],
     a: 0,
-    exp: "Holdover tables (published by the FAA each winter) give estimated protection times by fluid type, concentration, precipitation type and intensity, and OAT; Type I fluids give short times and Type II/IV thickened fluids much longer. The time is an estimate that starts at the beginning of the final application; heavy precipitation, high winds, or jet blast shorten it. Regardless of the table, 121.629 requires a pretakeoff contamination check when the holdover time is exceeded or conditions are in doubt."
+    exp: "Holdover tables (published by the FAA each winter) give estimated protection times by fluid type, concentration, precipitation type and intensity, and OAT; Type I fluids give short times and Type II/IV thickened fluids much longer. The time is an estimate that starts at the beginning of the final application; heavy precipitation, high winds, or jet blast shorten it. Once the holdover time is exceeded, 121.629(c)(3) allows takeoff only if a pretakeoff contamination check (or an approved alternate procedure) finds the critical surfaces clean, or the airplane is deiced again and a new holdover time is established."
   },
   {
     id: "hialt-mcq-022", type: "mcq", topic: "hialt", ref: "AC 120-60B; AC 91-74B", tags: ["atp"],
@@ -1396,7 +1396,7 @@ window.BANK.push(
     exp: "Fuel that has been at −30 °C or colder for hours keeps the wing skin above the tanks below 0 °C long after landing, so moisture condenses and freezes even in above-freezing air. Depending on the airplane's AFM, a thin layer of cold-soaked fuel frost may be allowed on the upper wing within defined limits; otherwise it must be removed before takeoff, because even sandpaper-texture frost can reduce lift substantially. It can also form in flight during descent into humid air."
   },
   {
-    id: "hialt-mcq-023", type: "mcq", topic: "hialt", ref: "AC 00-6B Ch. 1", tags: ["atp","kt"],
+    id: "hialt-mcq-023", type: "mcq", topic: "hialt", ref: "Aviation Weather Handbook (FAA-H-8083-28) Ch. 4", tags: ["atp","kt"],
     q: "In the standard atmosphere the tropopause is at approximately what altitude and temperature, and what happens to temperature above it?",
     choices: [
       "About 50,000 ft and −70 °C; temperature increases immediately above it",
@@ -1408,7 +1408,7 @@ window.BANK.push(
     exp: "ISA puts the tropopause at 36,089 ft (11 km) and −56.5 °C, with the troposphere's 2 °C per 1,000 ft lapse rate ending there and an isothermal layer above. The real tropopause is higher and colder over the tropics, lower and warmer over the poles, and shows a break near the jet stream, which sits just below it. Flying at or above the tropopause usually means less convective weather, but clear-air turbulence and the coldest fuel temperatures live there too."
   },
   {
-    id: "hialt-mcq-024", type: "mcq", topic: "hialt", ref: "AC 00-6B Ch. 8 & 17; AIM 7-1-23", tags: ["atp","kt"],
+    id: "hialt-mcq-024", type: "mcq", topic: "hialt", ref: "Aviation Weather Handbook (FAA-H-8083-28) Ch. 9 & 19; AIM 7-1-23", tags: ["atp","kt"],
     q: "Clear air turbulence associated with the jet stream is most often found:",
     choices: [
       "Directly in the core of the jet, where winds are strongest",
@@ -1433,7 +1433,7 @@ window.BANK.push(
   {
     id: "hialt-card-003", type: "card", topic: "hialt", ref: "14 CFR 91.180; Part 91 Appendix G", tags: ["atp","kt"],
     front: "RVSM essentials",
-    back: "FL290–FL410 inclusive; 1,000-ft separation (2,000 ft above FL410).\nAircraft: two independent altimetry systems, altitude alerter, automatic altitude control, altitude-reporting transponder.\nOperator authorization (LOA/OpSpec) OR, since 2019, qualifying ADS-B Out with demonstrated altitude-keeping (App. G Sec. 9).\nNon-RVSM aircraft: climb/descend through only with ATC approval."
+    back: "FL290–FL410 inclusive; 1,000-ft separation (2,000 ft above FL410).\nAircraft (App. G Sec. 2): two independent altimetry systems, altitude alerter, automatic altitude control; AC 91-85B adds an altitude-reporting transponder.\nOperator authorization (LOA/OpSpec) OR, since 2019, qualifying ADS-B Out with demonstrated altitude-keeping (App. G Sec. 9).\nNon-RVSM aircraft: climb/descend through only with ATC approval."
   },
   {
     id: "hialt-card-004", type: "card", topic: "hialt", ref: "PHAK Ch. 5", tags: ["atp","kt"],
@@ -1485,8 +1485,8 @@ window.BANK.push(
   {
     id: "hialt-oral-002", type: "oral", topic: "hialt", ref: "14 CFR 91.180; Part 91 Appendix G", tags: ["atp"],
     q: "What is RVSM, what do the aircraft and operator need, and what happens if your autopilot altitude hold fails at FL350?",
-    answer: "RVSM is Reduced Vertical Separation Minimum: 1,000 ft instead of 2,000 ft between FL290 and FL410 inclusive, which doubles the usable flight levels and lets jets fly closer to optimum altitude. Appendix G requires the aircraft to have two independent altitude measurement systems, an altitude alerting system, an automatic altitude-control system, and an altitude-reporting transponder, with altimetry system error within tight limits, plus either an operator authorization or, since 2019, qualifying ADS-B Out with demonstrated altitude-keeping performance. In flight, the crew cross-checks the two primary altimeters, typically within 200 ft of each other, and flies with the autopilot engaged in altitude hold. If the autopilot altitude-hold capability, an altimeter, or the transponder fails, the airplane no longer meets RVSM requirements; I advise ATC immediately using the phrase 'unable RVSM due equipment', and expect to be cleared out of RVSM airspace or given 2,000-ft separation. Severe turbulence that prevents holding altitude is reported the same way.",
-    points: ["FL290–FL410 inclusive, 1,000-ft separation","Aircraft: two altimetry systems, alerter, auto altitude control, altitude-reporting transponder","Authorization or qualifying ADS-B Out (Appendix G Sec. 9)","Cross-check altimeters; autopilot altitude hold in cruise","Equipment failure: 'unable RVSM due equipment', expect exit or 2,000-ft separation"]
+    answer: "RVSM is Reduced Vertical Separation Minimum: 1,000 ft instead of 2,000 ft between FL290 and FL410 inclusive, which doubles the usable flight levels and lets jets fly closer to optimum altitude. Appendix G requires the aircraft to have two independent altitude measurement systems, an altitude alert system, and an automatic altitude-control system (AC 91-85B adds an altitude-reporting transponder to the minimum equipment), with altimetry system error within tight limits, plus either an operator authorization or, since 2019, qualifying ADS-B Out with demonstrated altitude-keeping performance. In flight, the crew cross-checks the two primary altimeters, typically within 200 ft of each other, and flies with the autopilot engaged in altitude hold. If the automatic altitude-control system, the altitude alerter, or all primary altimeters fail, the airplane no longer meets RVSM requirements; I advise ATC immediately using the phrase 'unable RVSM due equipment', request a clearance out of RVSM airspace, and expect 2,000-ft separation. With one primary altimeter left I cross-check the standby and notify ATC, and a transponder failure is reported with a request to continue at the cleared level. Turbulence or mountain wave that prevents holding altitude is reported as 'unable RVSM due turbulence' (or mountain wave).",
+    points: ["FL290–FL410 inclusive, 1,000-ft separation","Aircraft: two altimetry systems, alerter, auto altitude control, altitude-reporting transponder","Authorization or qualifying ADS-B Out (Appendix G Sec. 9)","Cross-check altimeters; autopilot altitude hold in cruise","Autopilot altitude hold, alerter, or all primary altimeters failed: 'unable RVSM due equipment', expect exit or 2,000-ft separation"]
   },
   {
     id: "hialt-oral-003", type: "oral", topic: "hialt", ref: "PHAK Ch. 5; AC 61-107B", tags: ["atp"],
@@ -1573,7 +1573,7 @@ window.BANK.push(
       "Teardrop entry; turn to 300"
     ],
     a: 0,
-    exp: "Right turns with inbound 090 put the pattern on the south side of the course with an outbound heading of 270. The teardrop sector is the 70° wedge on the holding side adjacent to the outbound heading, headings 200° through 270°; 230° falls inside it. For a teardrop you fly outbound at 30° toward the holding side of the outbound course, 270 − 30 = 240, for one minute, then turn right to intercept the inbound course. Parallel would apply to arrival headings between 270 and 020 via north; direct to the remaining 180°."
+    exp: "Right turns with inbound 090 put the pattern on the south side of the course with an outbound heading of 270. The teardrop sector is the 70° wedge of arrival headings from 200° through 270° (the outbound heading and the 70° to its left, for right turns); 230° falls inside it. For a teardrop you fly outbound at 30° toward the holding side of the outbound course, 270 − 30 = 240, for one minute, then turn right to intercept the inbound course. Parallel would apply to arrival headings between 270 and 020 via north; direct to the remaining 180°."
   },
   {
     id: "ifr-mcq-102", type: "mcq", topic: "ifr", ref: "AIM 5-3-8", tags: ["kt","ira"],
@@ -1609,10 +1609,10 @@ window.BANK.push(
       "91 to 120 knots"
     ],
     a: 3,
-    exp: "Category A is less than 91 knots, B is 91–120, C is 121–140, D is 141–165, and E is above 165. A 172S (1.3 × Vso 40 ≈ 52 knots) and a Seminole (1.3 × 55 ≈ 72 knots) are both Category A by certification, but AIM 5-4-7 says that if you fly the approach faster than the category's upper limit, for example circling at 95 knots, you must use the minimums for the higher category because the circling radius grows with speed."
+    exp: "Category A is less than 91 knots, B is 91–120, C is 121–140, D is 141–165, and E is above 165. A 172S (1.3 × Vso 40 ≈ 52 knots) and a Seminole (1.3 × 55 ≈ 72 knots) are both Category A by certification, but AIM 5-4-7 says that if you need to fly the approach faster than the category's upper limit, for example circling at 95 knots, the minimums for the higher category should be used because the circling radius grows with speed."
   },
   {
-    id: "weather-mcq-101", type: "mcq", topic: "weather", ref: "AC 00-45H; AIM 7-1-28", tags: ["kt","ira"],
+    id: "weather-mcq-101", type: "mcq", topic: "weather", ref: "Aviation Weather Handbook (FAA-H-8083-28) Ch. 24; AIM 7-1-28", tags: ["kt","ira"],
     q: "Decode: METAR KSGF 181953Z 24012G20KT 3SM -RA BR BKN008 OVC015 12/11 A2968 RMK AO2 SLP052 P0004. Which statement is correct?",
     choices: [
       "Ceiling 1,500 ft, visibility 3 miles, conditions are MVFR",
@@ -1624,7 +1624,7 @@ window.BANK.push(
     exp: "Wind 240° true at 12 gusting 20 knots; visibility 3 statute miles; light rain (-RA) and mist (BR); broken at 800 ft AGL and overcast at 1,500, so the ceiling is the lowest broken or overcast layer, 800 ft; temperature 12 °C, dew point 11 °C; altimeter 29.68; automated station with a precipitation sensor; sea-level pressure 1005.2 hPa; 0.04 inch of precipitation in the past hour. A ceiling of 500 to below 1,000 ft is IFR even though 3 SM visibility alone would be MVFR; the worse category governs."
   },
   {
-    id: "weather-mcq-102", type: "mcq", topic: "weather", ref: "AC 00-45H; AIM 7-1-28", tags: ["kt","ira"],
+    id: "weather-mcq-102", type: "mcq", topic: "weather", ref: "Aviation Weather Handbook (FAA-H-8083-28) Ch. 27; AIM 7-1-28", tags: ["kt","ira"],
     q: "TAF KSGF 181720Z 1818/1918 20010KT P6SM SCT040 FM190000 17015G25KT 4SM TSRA BKN025CB TEMPO 1902/1905 1SM +TSRA OVC010 FM190600 27008KT P6SM SKC. What is forecast at 0330Z on the 19th?",
     choices: [
       "A steady 1 SM in heavy thunderstorms for the full period from 0200Z to 0500Z",
@@ -1636,7 +1636,7 @@ window.BANK.push(
     exp: "The FM190000 group sets the prevailing conditions from 0000Z on the 19th until the next FM group at 0600Z: wind 170° at 15 gusting 25, 4 SM, thunderstorms with rain, ceiling broken 2,500 ft with cumulonimbus. TEMPO 1902/1905 means temporary fluctuations between 0200Z and 0500Z, each lasting less than an hour and in total less than half the period: 1 SM, heavy thunderstorms and rain, overcast 1,000. At 0330Z you plan for the prevailing conditions and must be ready for the TEMPO conditions. P6SM means more than 6 SM; SKC means clear."
   },
   {
-    id: "weather-mcq-103", type: "mcq", topic: "weather", ref: "AC 00-45H", tags: ["kt","ira"],
+    id: "weather-mcq-103", type: "mcq", topic: "weather", ref: "Aviation Weather Handbook (FAA-H-8083-28) Ch. 24; AIM 7-1-29", tags: ["kt","ira"],
     q: "In a METAR, the group 'RMK AO2 PK WND 24035/1912 WSHFT 1905 FRQ LTGICCG OHD TS OHD MOV NE' tells you:",
     choices: [
       "Automated station with a precipitation discriminator; peak wind 240° at 35 knots at 1912Z; wind shift at 1905Z; frequent in-cloud and cloud-to-ground lightning overhead; thunderstorm overhead moving northeast",
@@ -1657,7 +1657,7 @@ window.BANK.push(
       "A 5-NM-radius core from the surface to 4,000 ft above the airport, and a 10-NM-radius shelf from 1,200 ft to 4,000 ft above the airport"
     ],
     a: 3,
-    exp: "AIM 3-2-4: Class C usually consists of a 5-NM-radius core from the surface to 4,000 ft above the airport elevation and a 10-NM-radius shelf area from 1,200 ft to 4,000 ft above the airport elevation, with an outer area of about 20 NM where radar service is provided on request. Two-way radio communication must be established before entry and a Mode C transponder and ADS-B Out are required in and above it. The 4-NM/2,500-ft figure describes a typical Class D."
+    exp: "AIM 3-2-4: Class C usually consists of a 5-NM-radius core from the surface to 4,000 ft above the airport elevation and a 10-NM-radius shelf area from 1,200 ft to 4,000 ft above the airport elevation, with an outer area of about 20 NM where radar service is provided on request. Two-way radio communication must be established before entry and a Mode C transponder and ADS-B Out are required in and above it. Surface to 2,500 ft above the airport is typical of Class D, which is individually tailored (the AIM gives no standard radius; about 4 NM is common)."
   },
   {
     id: "airspace-mcq-102", type: "mcq", topic: "airspace", ref: "14 CFR 91.125; AIM 4-3-13", tags: ["kt","cax"],
@@ -1696,7 +1696,7 @@ window.BANK.push(
     exp: "Load factor in a level turn is 1 ÷ cos(bank); at 60° that is 2.0 G. Stall speed increases with the square root of the load factor: 48 × √2 = 48 × 1.414 ≈ 68 KIAS. At 45° the load factor is 1.41 and stall speed rises to about 57 KIAS. Stall speed does not double at 2 G; the 96-knot answer forgets the square root."
   },
   {
-    id: "aero-mcq-102", type: "mcq", topic: "aero", ref: "PHAK Ch. 11; AFH Ch. 5", tags: ["kt","cax"],
+    id: "aero-mcq-102", type: "mcq", topic: "aero", ref: "PHAK Ch. 11", tags: ["kt","cax"],
     q: "As a normally aspirated airplane climbs, how do Vx and Vy change in indicated airspeed, and where do they meet?",
     choices: [
       "Vx increases and Vy decreases; they converge at the absolute ceiling",
@@ -1705,7 +1705,7 @@ window.BANK.push(
       "Both decrease; they converge at the service ceiling"
     ],
     a: 0,
-    exp: "Indicated Vx rises slowly with altitude while indicated Vy falls, and they become equal at the absolute ceiling, where the only possible climb rate is zero, so the best angle and best rate are the same speed. The service ceiling is where the rate of climb falls to 100 fpm (50 fpm single-engine in a twin) and the two speeds are still slightly apart. Practically, POHs publish Vy decreasing roughly 1 knot per 1,000 ft."
+    exp: "Indicated Vx rises slowly with altitude while indicated Vy falls, and they become equal at the absolute ceiling, where the only possible climb rate is zero, so the best angle and best rate are the same speed. The service ceiling is where the rate of climb falls to 100 fpm (50 fpm single-engine in a twin) and the two speeds are still slightly apart. Practically, the changes are small (the PHAK says Vy normally decreases slightly and Vx increases slightly with altitude); use the climb-speed schedule in your POH."
   },
   {
     id: "nav-mcq-101", type: "mcq", topic: "nav", ref: "IFH Ch. 9; AIM 1-1-3", tags: ["kt","ira"],
@@ -1733,7 +1733,7 @@ window.BANK.push(
   },
   {
     id: "aeromed-mcq-101", type: "mcq", topic: "aeromed", ref: "AIM 8-1-2(d)", tags: ["kt","cax"],
-    q: "After a recreational SCUBA dive that did not require a controlled (decompression-stop) ascent, how long should you wait before flying at cabin altitudes up to 8,000 ft, and before flying above 8,000 ft?",
+    q: "After a recreational SCUBA dive that did not require a controlled (decompression-stop) ascent, how long should you wait before flying at flight altitudes up to 8,000 ft MSL, and before flying above 8,000 ft?",
     choices: [
       "4 hours; 12 hours",
       "24 hours; 48 hours",
@@ -1741,7 +1741,7 @@ window.BANK.push(
       "8 hours; 24 hours"
     ],
     a: 2,
-    exp: "AIM 8-1-2: wait at least 12 hours after a dive that did not require a controlled ascent before flying up to 8,000 ft, and at least 24 hours before flying above 8,000 ft. After any dive requiring a controlled ascent the wait is 24 hours regardless of altitude. The reduced pressure at altitude lets dissolved nitrogen come out of solution, producing decompression sickness even at altitudes that are otherwise benign."
+    exp: "AIM 8-1-2: wait at least 12 hours after a dive that did not require a controlled ascent before flying up to 8,000 ft, and at least 24 hours before flying above 8,000 ft. After any dive requiring a controlled ascent the wait is 24 hours regardless of altitude. These are actual flight altitudes above mean sea level, not pressurized cabin altitudes, because the cabin can depressurize. The reduced pressure at altitude lets dissolved nitrogen come out of solution, producing decompression sickness even at altitudes that are otherwise benign."
   },
   {
     id: "aeromed-mcq-102", type: "mcq", topic: "aeromed", ref: "AC 61-107B; PHAK Ch. 17", tags: ["kt","cax"],
@@ -1763,10 +1763,10 @@ window.BANK.push(
   {
     id: "ifr-card-101", type: "card", topic: "ifr", ref: "AIM 5-3-8", tags: ["kt","ira"],
     front: "Holding numbers: speeds, timing, entry sectors",
-    back: "Max speeds: ≤6,000 ft 200 KIAS; 6,001–14,000 ft 230 KIAS; >14,000 ft 265 KIAS.\nInbound leg: 1 min ≤14,000 ft; 1.5 min above.\nEntries (standard, right turns): teardrop = 70° sector on holding side next to outbound heading (fly outbound heading ±30° toward holding side); parallel = 110° sector on non-holding side; direct = the other 180°.\nStart timing outbound abeam the fix or wings level."
+    back: "Max speeds: ≤6,000 ft 200 KIAS; 6,001–14,000 ft 230 KIAS; >14,000 ft 265 KIAS.\nInbound leg: 1 min ≤14,000 ft; 1.5 min above.\nEntries (standard, right turns) by your heading at the fix: teardrop = heading within 70° left of the outbound heading (then fly 30° off the outbound heading, into the holding side, 1 min); parallel = heading within 110° right of the outbound heading (then parallel the outbound course on the non-holding side, 1 min); direct = the other 180°. Mirror for left turns.\nStart outbound timing over or abeam the fix, whichever is later (wings level outbound if abeam cannot be determined)."
   },
   {
-    id: "weather-card-101", type: "card", topic: "weather", ref: "AC 00-45H; AIM 7-1-7", tags: ["kt","ira"],
+    id: "weather-card-101", type: "card", topic: "weather", ref: "AIM 7-1-7", tags: ["kt","ira"],
     front: "Flight categories from ceiling and visibility",
     back: "LIFR: ceiling < 500 ft and/or visibility < 1 SM.\nIFR: ceiling 500 to < 1,000 ft and/or vis 1 to < 3 SM.\nMVFR: ceiling 1,000–3,000 ft and/or vis 3–5 SM.\nVFR: ceiling > 3,000 ft and vis > 5 SM.\nCeiling = lowest BKN or OVC layer (or VV). The lower category of the two governs."
   },
@@ -1789,11 +1789,11 @@ window.BANK.push(
     choices: [
       "Set 1200 and squawk ident to confirm the change",
       "Keep the discrete code so the next facility can identify you, and switch to the next approach frequency",
-      "Set 1200, continue to monitor the frequency until you leave the area, and self-navigate; traffic advisories have ended",
+      "Set 1200 and continue on your own navigation; radar traffic advisories have ended and you may leave the frequency",
       "Set 7600, since you are no longer in contact with ATC"
     ],
     a: 2,
-    exp: "Radar service terminated means traffic advisories and any other radar services have ended; 'squawk VFR' means set 1200 (AIM 4-1-20). Ident is activated only when ATC requests it, and 7600 is the lost-communications code. If you want advisories from the next facility you call them and they assign a new code; keeping the old discrete code can confuse automation. Many pilots remain on the frequency briefly to hear traffic calls until clear of the terminal area."
+    exp: "Radar service terminated means traffic advisories and any other radar services have ended; 'squawk VFR' means set 1200 (AIM 4-1-20). Ident is activated only when ATC requests it, and 7600 is the lost-communications code. If you want advisories from the next facility you call them and they assign a new code; keeping the old discrete code can confuse automation. 'Frequency change approved' releases you from the frequency, although many pilots keep listening briefly to hear traffic calls until clear of the terminal area."
   },
   {
     id: "comms-mcq-023", type: "mcq", topic: "comms", ref: "P/CG; AIM 5-5-6", tags: ["kt","ira"],
@@ -1883,7 +1883,7 @@ window.BANK.push(
     exp: "The MDA is an altitude, not a point; you fly level at it until the missed approach point, because the runway environment may come into view anywhere before the MAP. 91.175(e) requires the missed approach when the references of 91.175(c) are not visible at the MAP (or, for a DA, at the DA). Starting the missed early is acceptable only in the sense that you may climb early, but you must still fly to the MAP before turning, because obstacle protection on the missed is built from the MAP. Descending below MDA without the references is a violation."
   },
   {
-    id: "weather-mcq-104", type: "mcq", topic: "weather", ref: "AC 00-45H; AIM 7-1-6", tags: ["kt","ira"],
+    id: "weather-mcq-104", type: "mcq", topic: "weather", ref: "AIM 7-1-6; Aviation Weather Handbook (FAA-H-8083-28) Ch. 26", tags: ["kt","ira"],
     q: "An AIRMET Zulu, SIGMET, and Convective SIGMET respectively warn of:",
     choices: [
       "Turbulence; thunderstorms; volcanic ash",
@@ -1892,10 +1892,10 @@ window.BANK.push(
       "Freezing level only; all turbulence; embedded thunderstorms only"
     ],
     a: 1,
-    exp: "AIRMET Sierra covers IFR conditions and mountain obscuration, Tango moderate turbulence and sustained surface winds of 30 knots or more and low-level wind shear, Zulu moderate icing and freezing levels. A SIGMET covers non-convective hazards severe enough for all aircraft: severe icing, severe or extreme turbulence, dust or sand storms reducing visibility below 3 SM, and volcanic ash. A Convective SIGMET covers severe thunderstorms, embedded thunderstorms, lines of thunderstorms, and areas of thunderstorms affecting 40 percent or more of a 3,000-square-mile area, and implies severe turbulence, severe icing, and low-level wind shear."
+    exp: "AIRMET Sierra covers IFR conditions and mountain obscuration, Tango moderate turbulence, sustained surface winds greater than 30 knots, and non-convective low-level wind shear, Zulu moderate icing and freezing levels. Over the contiguous U.S. the text AIRMET was retired in January 2025 and these hazards are now issued as graphical AIRMETs (G-AIRMET); text AIRMETs continue for Alaska and Hawaii. A SIGMET covers non-convective hazards severe enough for all aircraft: severe icing, severe or extreme turbulence, dust or sand storms reducing visibility below 3 SM, and volcanic ash. A Convective SIGMET covers severe thunderstorms, embedded thunderstorms, lines of thunderstorms, and areas of thunderstorms affecting 40 percent or more of a 3,000-square-mile area, and implies severe turbulence, severe icing, and low-level wind shear."
   },
   {
-    id: "weather-mcq-105", type: "mcq", topic: "weather", ref: "AC 00-45H", tags: ["kt","ira"],
+    id: "weather-mcq-105", type: "mcq", topic: "weather", ref: "Aviation Weather Handbook (FAA-H-8083-28) Ch. 27", tags: ["kt","ira"],
     q: "A winds aloft forecast (FB) shows '9900' at 3,000 ft and '731960' at 30,000 ft. These decode as:",
     choices: [
       "Wind 990° at 0 knots; wind 730° at 19 knots, temperature +60",
@@ -1916,7 +1916,7 @@ window.BANK.push(
       "File a VFR flight plan"
     ],
     a: 2,
-    exp: "91.129(c): two-way radio communications must be established with the ATC facility providing services before entering Class D (and 91.130 says the same for Class C). AIM 3-2-1 explains that if the controller responds with your call sign, communications are established even if the reply is 'standby'; if the controller says 'aircraft calling, standby' without your call sign, they are not. A clearance is required for Class B only. Transponder and ADS-B are required for Class C and B, not plain Class D."
+    exp: "91.129(c): two-way radio communications must be established with the ATC facility providing services before entering Class D (and 91.130 says the same for Class C). AIM 3-2-5 explains that if the controller responds with your call sign, communications are established even if the reply is 'standby'; if the controller says 'aircraft calling, standby' without your call sign, they are not. A clearance is required for Class B only. Transponder and ADS-B are required for Class C and B, not plain Class D."
   },
   {
     id: "aero-mcq-103", type: "mcq", topic: "aero", ref: "PHAK Ch. 5", tags: ["kt","cax"],
@@ -1969,11 +1969,11 @@ window.BANK.push(
   {
     id: "airspace-card-101", type: "card", topic: "airspace", ref: "AIM 3-2-3; 3-2-4; 3-2-5", tags: ["kt","cax"],
     front: "Class B, C, D dimensions and entry requirements",
-    back: "B: individually tailored, usually to 10,000 ft MSL; clearance required; 3 SM clear of clouds; Mode C + ADS-B within 30-NM veil.\nC: 5-NM core to 4,000 ft AGL, 10-NM shelf 1,200–4,000 ft AGL, 20-NM outer area; two-way comms established; Mode C + ADS-B in and above.\nD: usually 4 NM to 2,500 ft AGL; two-way comms established (reply with call sign, even 'standby').\nE at/above 10,000 MSL: Mode C + ADS-B."
+    back: "B: individually tailored, usually to 10,000 ft MSL; clearance required; 3 SM clear of clouds; Mode C + ADS-B within 30-NM veil.\nC: 5-NM core to 4,000 ft AGL, 10-NM shelf 1,200–4,000 ft AGL, 20-NM outer area; two-way comms established; Mode C + ADS-B in and above.\nD: individually tailored, generally surface to 2,500 ft AGL (often about 4 NM radius); two-way comms established (reply with call sign, even 'standby').\nE at/above 10,000 MSL: Mode C + ADS-B."
   },
   {
     id: "aeromed-card-101", type: "card", topic: "aeromed", ref: "AIM 8-1-2", tags: ["kt","cax"],
     front: "SCUBA and flying: wait times",
-    back: "Dive without controlled ascent (no decompression stops): wait 12 hours before flying up to 8,000 ft; 24 hours before flying above 8,000 ft.\nDive requiring a controlled ascent (decompression stops): wait 24 hours before any flight.\nAltitudes are actual flight or cabin altitude; reason is nitrogen coming out of solution (decompression sickness)."
+    back: "Dive without controlled ascent (no decompression stops): wait 12 hours before flying up to 8,000 ft; 24 hours before flying above 8,000 ft.\nDive requiring a controlled ascent (decompression stops): wait 24 hours before any flight.\nAltitudes are actual flight altitudes MSL, NOT pressurized cabin altitudes (the cabin could depressurize); reason is nitrogen coming out of solution (decompression sickness)."
   }
 );

@@ -74,16 +74,16 @@ window.BANK.push(
     exp: "A second-class medical supports commercial privileges for 12 calendar months regardless of age, so it runs through the last day of June 2027. The 6-month figure applies only to first-class privileges at age 40 and over. After June 2027 the certificate continues to support third-class (private) privileges for 24 calendar months total for a pilot 40 or older."
   },
   {
-    id: "regs-mcq-007", type: "mcq", topic: "regs", ref: "14 CFR 61.23(d); 61.113(i); 14 CFR Part 68",
+    id: "regs-mcq-007", type: "mcq", topic: "regs", ref: "14 CFR 61.23(c)(3); 61.113(i); 14 CFR Part 68",
     q: "Under BasicMed as amended in 2024, which operation is permitted?",
     choices: [
       "Flying a PA-44 Seminole with 3 passengers on a Part 135 charter",
-      "Acting as PIC of a Pilatus PC-12 (MTOW 10,450 lb) with 6 passengers on a personal flight at 17,000 ft MSL",
+      "Acting as PIC of a turboprop single type-certificated for 7 occupants (MTOW 10,000 lb) with 6 passengers on a personal flight at 17,000 ft MSL",
       "Acting as PIC of a King Air 350 (MTOW 15,000 lb) with 4 passengers on a personal flight",
       "Flying a C172S above 18,000 ft MSL on a personal flight"
     ],
     a: 1,
-    exp: "The 2024 FAA Reauthorization Act raised BasicMed limits to aircraft with a maximum certificated takeoff weight of 12,500 lb or less, carrying no more than 6 passengers (7 occupants), not above 18,000 ft MSL, and not above 250 KIAS. The PC-12 flight fits. The King Air 350 exceeds 12,500 lb, 18,000 ft is exceeded in the C172 example, and BasicMed cannot be used for Part 135 or other compensation-or-hire operations (the exception being a CFI giving instruction)."
+    exp: "The 2024 FAA Reauthorization Act (implemented in 61.113(i) effective 18 November 2024) raised BasicMed limits to aircraft authorized to carry not more than 7 occupants with a maximum certificated takeoff weight of 12,500 lb or less, operated with no more than 6 passengers, not above 18,000 ft MSL, and not above 250 KIAS. The 7-occupant turboprop flight fits. Note the occupant limit is what the aircraft is authorized (type-certificated) to carry, not how many seats are filled, so an airplane certificated for more than 7 occupants does not qualify just because seats are empty. The King Air 350 exceeds 12,500 lb, 18,000 ft is exceeded in the C172 example, and BasicMed cannot be used for Part 135 or other compensation-or-hire operations (the exceptions being a CFI giving instruction and an examiner giving a test)."
   },
   {
     id: "regs-mcq-008", type: "mcq", topic: "regs", ref: "14 CFR 61.3(a),(c)",
@@ -179,7 +179,7 @@ window.BANK.push(
       "Any pilot certificate, provided the safety pilot has a current flight review"
     ],
     a: 1,
-    exp: "91.109(c) requires the safety pilot to hold at least a private pilot certificate with category and class ratings appropriate to the aircraft (AMEL for a Seminole), the aircraft must have fully functioning dual controls, and the safety pilot must have adequate vision forward and to each side. Because the safety pilot is a required crewmember, 61.3(c) requires an appropriate medical. An instrument rating is not required for the safety pilot in VMC."
+    exp: "91.109(c) requires the safety pilot to hold at least a private pilot certificate with category and class ratings appropriate to the aircraft (AMEL for a Seminole), the aircraft must have fully functioning dual controls, and the safety pilot must have adequate vision forward and to each side. Because the safety pilot is a required crewmember, 61.3(c) requires an appropriate medical; since the 2022 rule change BasicMed is acceptable for a required flightcrew member such as a safety pilot, within the 61.113(i) limits. An instrument rating is not required for the safety pilot in VMC."
   },
   {
     id: "regs-mcq-016", type: "mcq", topic: "regs", ref: "14 CFR 91.113",
@@ -323,7 +323,7 @@ window.BANK.push(
       "The radio station license is required for all domestic flights"
     ],
     a: 1,
-    exp: "91.203(a) requires an appropriate and current airworthiness certificate and registration certificate aboard; 91.203(b) requires the airworthiness certificate be displayed at the cabin or cockpit entrance legible to passengers or crew. Registration certificates issued since January 2023 are valid for 7 years (14 CFR 47.40). The operating limitations (AFM/POH and placards) and weight and balance come from 91.9 and the type certificate, not 91.203, and the radio station license is only required internationally. ARROW remains a good memory aid."
+    exp: "91.203(a) requires an appropriate and current airworthiness certificate and registration certificate aboard; 91.203(b) requires the airworthiness certificate be displayed at the cabin or cockpit entrance legible to passengers or crew. Since January 2023 a registration certificate is valid for 7 years, expiring 7 years after the last day of the month of issue (14 CFR 47.40). The operating limitations (AFM/POH and placards) and weight and balance come from 91.9 and the type certificate, not 91.203, and the radio station license is only required internationally. ARROW remains a good memory aid."
   },
   {
     id: "regs-mcq-028", type: "mcq", topic: "regs", ref: "14 CFR 91.205(d)",
@@ -335,7 +335,7 @@ window.BANK.push(
       "Oil pressure gauge for each engine using a pressure system"
     ],
     a: 2,
-    exp: "91.205(d) adds to the VFR day and night lists: two-way radio and navigation equipment suitable for the route, a gyroscopic rate-of-turn indicator, slip-skid indicator, sensitive altimeter adjustable for barometric pressure, a clock with hours/minutes/seconds (sweep second hand or digital), a generator or alternator of adequate capacity, a gyroscopic attitude indicator, and a gyroscopic direction indicator (GRABCARD). At and above FL240, DME or suitable RNAV is also required under 91.205(e). The plain altimeter, magnetic compass, and oil pressure gauge are day-VFR items."
+    exp: "91.205(d) adds to the VFR day and night lists: two-way radio and navigation equipment suitable for the route, a gyroscopic rate-of-turn indicator, slip-skid indicator, sensitive altimeter adjustable for barometric pressure, a clock with hours/minutes/seconds (sweep second hand or digital), a generator or alternator of adequate capacity, a gyroscopic attitude indicator, and a gyroscopic direction indicator (GRABCARD). At and above FL240, DME or suitable RNAV is also required under 91.205(e) when VOR navigation equipment is required. The plain altimeter, magnetic compass, and oil pressure gauge are day-VFR items."
   },
   {
     id: "regs-mcq-029", type: "mcq", topic: "regs", ref: "14 CFR 91.207(c),(d)",
@@ -347,7 +347,7 @@ window.BANK.push(
       "Every 24 calendar months, concurrent with the transponder check"
     ],
     a: 0,
-    exp: "91.207(c): replace or recharge when the transmitter has been in use for more than 1 cumulative hour, or when 50 percent of the useful life (or useful life of charge) has expired. The 12-calendar-month inspection in 91.207(d) covers proper installation, battery corrosion, operation of the controls and crash sensor, and sufficient radiated signal. Exceptions in 91.207(e) and (f) allow flight up to 90 days with the ELT removed for maintenance (with placard) and training flights within 50 nm of the departure airport."
+    exp: "91.207(c): replace or recharge when the transmitter has been in use for more than 1 cumulative hour, or when 50 percent of the useful life (or useful life of charge) has expired. The 12-calendar-month inspection in 91.207(d) covers proper installation, battery corrosion, operation of the controls and crash sensor, and sufficient radiated signal. Exceptions in 91.207(f) allow flight for up to 90 days with the ELT temporarily removed for inspection or repair (with a logbook entry and an 'ELT not installed' placard) and training flights conducted entirely within 50 nm of the departure airport; 91.207(e) covers ferry flights."
   },
   {
     id: "regs-mcq-030", type: "mcq", topic: "regs", ref: "14 CFR 91.211(a)",
@@ -371,7 +371,7 @@ window.BANK.push(
       "Nothing; a non-flight-critical fan is never subject to 91.213"
     ],
     a: 1,
-    exp: "91.213(d) lets small, non-turbine aircraft without an MEL fly with inoperative equipment if four conditions are met: (1) the item is not part of the VFR-day type certification instruments and equipment, not required by the equipment list or KOEL for that kind of operation, not required by 91.205 or other rules for the flight, and not required operational by an AD; (2) it is removed with the cockpit control placarded and recorded under Part 43, or deactivated and placarded Inoperative (deactivation involving maintenance must be done under Part 43); and (3) a Part 61 pilot or Part 65 mechanic determines it does not constitute a hazard. Otherwise a special flight permit under 21.197 is needed."
+    exp: "91.213(d) lets small, non-turbine aircraft without an MEL fly with inoperative equipment if these conditions are met: (1) the item is not part of the VFR-day type certification instruments and equipment, not required by the equipment list or KOEL for that kind of operation, not required by 91.205 or other rules for the flight, and not required operational by an AD; (2) it is removed with the cockpit control placarded and recorded under Part 43, or deactivated and placarded Inoperative (deactivation involving maintenance must be done under Part 43); and (3) an appropriately rated Part 61 pilot or a person certificated and appropriately rated to perform maintenance on the aircraft determines it does not constitute a hazard. Otherwise a special flight permit under 21.197 is needed."
   },
   {
     id: "regs-mcq-032", type: "mcq", topic: "regs", ref: "14 CFR 91.215(b); 91.225(d)",
@@ -383,7 +383,7 @@ window.BANK.push(
       "Class G airspace above 3,000 ft AGL"
     ],
     a: 1,
-    exp: "91.215(b) and 91.225(d) share most airspace: Class A, B, and C; within the 30-nm Mode C veil of a Class B primary airport from the surface up to 10,000 ft MSL; above the ceiling and within the lateral limits of Class B or C up to 10,000 ft; and at and above 10,000 ft MSL excluding airspace at and below 2,500 ft AGL. ADS-B adds Class E over the Gulf of Mexico at and above 3,000 ft MSL within 12 nm of the coast. Class D and ordinary Class E below 10,000 ft require neither."
+    exp: "91.215(b) and 91.225(d) share most airspace: Class A, B, and C; within the 30-nm Mode C veil of a Class B primary airport from the surface up to 10,000 ft MSL; above the ceiling and within the lateral limits of Class B or C up to 10,000 ft; and at and above 10,000 ft MSL excluding airspace at and below 2,500 ft AGL. ADS-B adds Class E over the Gulf of America (the name 91.225(d)(5) now uses for the Gulf of Mexico) at and above 3,000 ft MSL within 12 nm of the U.S. coast. Class D and ordinary Class E below 10,000 ft require neither."
   },
   {
     id: "regs-mcq-033", type: "mcq", topic: "regs", ref: "14 CFR 91.409(b)",
@@ -475,7 +475,7 @@ window.BANK.push(
   {
     id: "regs-card-006", type: "card", topic: "regs", ref: "14 CFR 91.205(b),(c),(d)",
     front: "Required equipment: day VFR, night VFR, IFR (91.205)",
-    back: "Day VFR (b): airspeed, altimeter, magnetic direction indicator, tachometer (each engine), oil pressure gauge (each pressure-lubricated engine), oil temp (each air-cooled engine), coolant temp (liquid-cooled), manifold pressure (each altitude engine), fuel gauge (each tank), gear position indicator (if retractable), anticollision lights (aircraft certificated after 11 March 1996), flotation gear (for hire beyond gliding distance from shore), safety belts, shoulder harnesses (front seats, aircraft manufactured after 18 July 1978), ELT (91.207).\nNight (c) adds: position lights, anticollision light system, adequate electrical source, spare fuses (one set or 3 of each kind), electric landing light if for hire.\nIFR (d) adds: two-way radio and nav equipment for the route, rate-of-turn indicator, slip-skid indicator, sensitive altimeter, clock with seconds, generator/alternator, attitude indicator, directional gyro. (e): DME or suitable RNAV at and above FL240."
+    back: "Day VFR (b): airspeed, altimeter, magnetic direction indicator, tachometer (each engine), oil pressure gauge (each pressure-lubricated engine), oil temp (each air-cooled engine), coolant temp (liquid-cooled), manifold pressure (each altitude engine), fuel gauge (each tank), gear position indicator (if retractable), anticollision lights (small airplanes certificated under Part 23 after 11 March 1996), flotation gear (for hire beyond gliding distance from shore), safety belts, shoulder harnesses (front seats, aircraft manufactured after 18 July 1978), ELT (91.207).\nNight (c) adds: position lights, anticollision light system, adequate electrical source, spare fuses (one set or 3 of each kind), electric landing light if for hire.\nIFR (d) adds: two-way radio and nav equipment for the route, rate-of-turn indicator, slip-skid indicator, sensitive altimeter, clock with seconds, generator/alternator, attitude indicator, directional gyro. (e): DME or suitable RNAV at and above FL240 when VOR equipment is required."
   },
   {
     id: "regs-card-007", type: "card", topic: "regs", ref: "14 CFR 91.207; 91.409; 91.411; 91.413; 91.171",
@@ -495,7 +495,7 @@ window.BANK.push(
   {
     id: "regs-card-010", type: "card", topic: "regs", ref: "14 CFR 91.215; 91.225",
     front: "Transponder (91.215) and ADS-B Out (91.225) required airspace",
-    back: "Both: Class A, B, C; within 30 nm of a Class B primary airport (Mode C veil) from the surface to 10,000 ft MSL; above the ceiling and within the lateral boundaries of Class B or C up to 10,000 ft MSL; at and above 10,000 ft MSL except at and below 2,500 ft AGL.\nADS-B only: Class E over the Gulf of Mexico at and above 3,000 ft MSL within 12 nm of the U.S. coast.\nAircraft not originally certificated with an engine-driven electrical system are exempt in the veil, above B/C ceilings, and at/above 10,000 ft MSL, but must stay outside Class A, B, and C.\nATC may authorize deviations; ADS-B deviation requests go through the ADAPT tool, ideally at least 1 hour before the flight."
+    back: "Both: Class A, B, C; within 30 nm of a Class B primary airport (Mode C veil) from the surface to 10,000 ft MSL; above the ceiling and within the lateral boundaries of Class B or C up to 10,000 ft MSL; at and above 10,000 ft MSL except at and below 2,500 ft AGL.\nADS-B only: Class E over the Gulf of America (formerly Gulf of Mexico) at and above 3,000 ft MSL within 12 nm of the U.S. coast.\nAircraft not originally certificated with an engine-driven electrical system (and balloons and gliders) may operate without them at/above 10,000 ft MSL, and inside the veil only if outside Class A, B, and C and below the Class B/C ceiling or 10,000 ft MSL, whichever is lower; there is no exemption above a Class B/C ceiling.\nATC may authorize deviations; requests for an aircraft without ADS-B Out go through the ADAPT tool, no more than 24 hours and no less than 1 hour before the flight."
   },
 
   // ───────────────────────── SCENARIOS ─────────────────────────
@@ -537,7 +537,7 @@ window.BANK.push(
   },
   {
     id: "regs-scenario-004", type: "scenario", topic: "regs", ref: "14 CFR 91.123(c),(d); 91.3",
-    q: "In IMC at 7,000 ft in a C172S you lose the alternator and the G1000 battery annunciations begin. You are 20 minutes from an airport with an ILS. You tell Center you are declaring an emergency and need to descend and proceed direct. Center clears you, gives you priority, and asks you to call the facility after landing. What are your regulatory obligations?",
+    q: "In IMC at 7,000 ft in a C172S you lose the alternator and the G1000 battery annunciations begin. You are 20 minutes from an airport with an ILS. You tell Center you are declaring an emergency and need to descend and proceed direct. Center clears you, gives you priority, and asks you to submit a report on the emergency to the facility manager after landing. What are your regulatory obligations?",
     choices: [
       "Notify ATC of the deviation (done), and submit a detailed report within 48 hours to the ATC facility manager because ATC requested it; a written report to the Administrator is due only if the FAA requests one under 91.3(c)",
       "File a written report with the FSDO within 10 days as required for all emergencies",
@@ -606,7 +606,7 @@ window.BANK.push(
   {
     id: "regs-oral-008", type: "oral", topic: "regs", ref: "14 CFR 61.57(c),(d); 61.51(g)", tags: ["ipc"],
     q: "Can you log an instrument approach toward currency if you break out at 1,500 ft AGL in VMC? How does the FAA want approaches logged, and what counts in a simulator?",
-    answer: "The FAA's position in its 2015 legal interpretation and in Information for Operators InFO 15012 is that to log an approach for 61.57(c) currency the aircraft must be operated solely by reference to instruments, either in actual IMC or under simulated conditions with a view-limiting device, and the approach must be flown to minimums, meaning the MDA or DA, unless you break out of actual IMC before that point, in which case the approach counts as long as it was flown in IMC to at least the final approach fix. Breaking out at 1,500 AGL in actual conditions therefore counts if the approach was in IMC from the FAF. Under simulated conditions the view-limiting device stays on until minimums. 61.51(g) requires logging the location and type of each approach and, for simulated conditions, the name of the safety pilot. For simulators, 61.57(c) allows the full set of six approaches, holding, and intercepting and tracking in a full flight simulator, FTD, or ATD representing the category of aircraft; approaches done in an ATD count for currency when accomplished under those rules; since the June 2018 rule change an authorized instructor no longer needs to be present for ATD currency, and the device must be FAA-approved with a letter of authorization.",
-    points: ["Solely by reference to instruments: actual IMC or view-limiting device", "Flown to MDA/DA unless breaking out of actual IMC after the FAF", "Log location, type of approach, and safety pilot name (61.51(g))", "FFS, FTD, or ATD may be used for all 61.57(c) tasks under the applicable conditions", "InFO 15012 and the 2015 interpretation are the references DPEs expect"]
+    answer: "The FAA's position in Information for Operators InFO 15012 (September 2015) is that to log an approach for 61.57(c) currency the aircraft must be operated solely by reference to instruments, either in actual IMC or under simulated conditions with a view-limiting device, be established on each required segment of the procedure, and be flown to minimums, meaning the MDA or DA, unless in actual IMC you transition to visual conditions on the final approach segment before reaching the MDA or DA, in which case the approach still counts. Breaking out at 1,500 AGL in actual conditions therefore counts only if you were already on the final approach segment (inside the FAF) when you broke out. Under simulated conditions the view-limiting device stays on until minimums. 61.51(g) requires logging the location and type of each approach and, for simulated conditions, the name of the safety pilot. For simulators, 61.57(c) allows the full set of six approaches, holding, and intercepting and tracking in a full flight simulator, FTD, or ATD representing the category of aircraft; approaches done in an ATD count for currency when accomplished under those rules; since the 2018 rule change (61.51(g)(5), effective 27 July 2018) an authorized instructor no longer needs to be present for currency in an FFS, FTD, or ATD, provided the logbook or training record shows the device, time, and content; an ATD must be FAA-approved with a letter of authorization.",
+    points: ["Solely by reference to instruments: actual IMC or view-limiting device", "Flown to MDA/DA unless breaking out of actual IMC on the final approach segment", "Log location, type of approach, and safety pilot name (61.51(g))", "FFS, FTD, or ATD may be used for all 61.57(c) tasks under the applicable conditions", "InFO 15012 (September 2015) is the reference DPEs expect"]
   }
 );

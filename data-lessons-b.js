@@ -2,7 +2,7 @@ window.LESSONS = window.LESSONS || [];
 window.LESSONS.push(
   {
     id: "weather-stability", topic: "weather", title: "Stability, lapse rates and what the sky tells you", minutes: 6,
-    refs: ["PHAK Ch. 12", "AC 00-6B"], tags: ["flight-review", "ipc", "cfi"],
+    refs: ["PHAK Ch. 12", "Aviation Weather Handbook (FAA-H-8083-28B; replaced AC 00-6B)"], tags: ["flight-review", "ipc", "cfi"],
     quiz: ["weather-mcq-001", "weather-mcq-002", "weather-mcq-003", "weather-mcq-004", "weather-mcq-006", "weather-card-001", "weather-oral-001"],
     keywords: ["stability", "lapse rate", "adiabatic", "inversion", "dew point", "cumulus", "stratus"],
     body: [
@@ -12,7 +12,7 @@ window.LESSONS.push(
       { table: { head: ["Lapse rate", "Value", "What it describes"], rows: [
         ["Standard (ISA)", "2°C (3.5°F) per 1,000 ft", "The model atmosphere used for altimetry and performance charts; 15°C and 29.92 in Hg at sea level"],
         ["Dry adiabatic (DALR)", "3°C (5.4°F) per 1,000 ft", "How fast an unsaturated parcel cools as it rises (expansion only, no heat exchange)"],
-        ["Moist adiabatic (MALR)", "about 1.1–2.8°C per 1,000 ft (varies with temperature; roughly 1.5°C is a common working figure)", "A saturated parcel cools more slowly because condensation releases latent heat"]
+        ["Moist adiabatic (MALR)", "about 1.2–3°C per 1,000 ft (varies with temperature and moisture; the Aviation Weather Handbook uses 2°C in its examples)", "A saturated parcel cools more slowly because condensation releases latent heat"]
       ] } },
       { p: "The environmental lapse rate (ELR) is whatever the real atmosphere is doing that day, measured by the sounding. Stability is simply the comparison: lift a parcel, let it cool at the adiabatic rate, and ask whether it ends up warmer (keeps rising, unstable) or colder (sinks back, stable) than the air around it." },
       { ul: [
@@ -51,7 +51,7 @@ window.LESSONS.push(
   },
   {
     id: "weather-fronts", topic: "weather", title: "Fronts and pressure systems", minutes: 7,
-    refs: ["PHAK Ch. 12", "AC 00-6B"], tags: ["flight-review", "ipc"],
+    refs: ["PHAK Ch. 12", "Aviation Weather Handbook (FAA-H-8083-28B; replaced AC 00-6B)"], tags: ["flight-review", "ipc"],
     quiz: ["weather-mcq-007", "weather-mcq-008", "weather-mcq-009", "weather-mcq-010", "weather-card-003", "weather-scen-004"],
     keywords: ["front", "cold front", "warm front", "occluded", "stationary", "low pressure", "high pressure", "squall line", "isobar"],
     body: [
@@ -70,7 +70,7 @@ window.LESSONS.push(
         ["Cold", "Steep; fast, 25–30 mph or more", "Narrow band of cumuliform clouds, showers or thunderstorms along and just ahead of the front, brief passage, then rapid clearing with gusty wind and good visibility. Squall lines may form 50–300 mi ahead of a fast cold front and can be more violent than the front itself."],
         ["Warm", "Shallow, on the order of 1:200; slow, 10–25 mph", "Long, orderly cloud sequence hundreds of miles ahead: cirrus, cirrostratus, altostratus, nimbostratus. Steady precipitation, low ceilings, widespread IFR, fog, and freezing rain where rain falls through a sub-freezing layer. Embedded thunderstorms if the warm air is unstable."],
         ["Stationary", "Little movement", "Weather like a warm front but persistent for days along the boundary."],
-        ["Occluded", "Cold front overtakes the warm front", "Combines both: warm-front cloud sequence with cold-front convection along the occlusion; the worst combination of ceilings, icing and turbulence. Cold-type occlusions are most common in the U.S."]
+        ["Occluded", "Cold front overtakes the warm front", "Combines both: warm-front cloud sequence with cold-front convection along the occlusion; the worst combination of ceilings, icing and turbulence."]
       ] } },
       { callout: "Freezing rain means warmer air above. The classic warm-front winter trap: rain falling from the warm air aloft freezes on contact in the cold layer below. Climbing into the warm layer is often the escape, descending is not.", kind: "warn" },
       { h: "Flying a cold front" },
@@ -79,7 +79,7 @@ window.LESSONS.push(
       { p: "Weather is widespread and arrives slowly, so the problem is duration, not intensity: long stretches of IMC with low ceilings, poor visibility in rain and fog, and icing throughout the nimbostratus. Alternate planning matters because the whole region may be below minimums at the same time. The wind shear and turbulence at the frontal surface aloft can be sharp even in smooth-looking stratus." },
       { h: "Dry lines, troughs and the jet" },
       { ul: [
-        "A **dry line** separates moist Gulf air from dry desert air (Plains, spring): dew point drops sharply, and it is a thunderstorm trigger with no temperature change.",
+        "A **dry line** separates moist Gulf air from dry desert air (Plains, spring): dew point drops sharply, and it is a thunderstorm trigger defined by the moisture change rather than a temperature contrast.",
         "A **trough** is an elongated area of low pressure; a **ridge** is elongated high pressure. Weather on a chart generally lives in the troughs.",
         "The **polar front jet** sits above the surface polar front; clear air turbulence is most likely on the polar (cold) side of the jet and near the sharp upper trough."
       ] },
@@ -95,7 +95,7 @@ window.LESSONS.push(
   },
   {
     id: "weather-thunderstorms", topic: "weather", title: "Thunderstorms, wind shear and microbursts", minutes: 7,
-    refs: ["AIM 7-1-24", "AIM 7-1-27", "AC 00-54", "AC 00-6B"], tags: ["flight-review", "ipc", "atp", "part135"],
+    refs: ["AIM 7-1-24", "AIM 7-1-27", "AC 00-54 (Pilot Windshear Guide; cancelled 2022, historical source of the recognition criteria)", "Aviation Weather Handbook (FAA-H-8083-28B; replaced AC 00-6B)"], tags: ["flight-review", "ipc", "atp", "part135"],
     quiz: ["weather-mcq-011", "weather-mcq-012", "weather-mcq-013", "weather-mcq-014", "weather-mcq-015", "weather-card-004", "weather-card-005", "weather-oral-005"],
     keywords: ["thunderstorm", "microburst", "wind shear", "squall line", "downdraft", "gust front", "hail", "LLWS"],
     body: [
@@ -158,7 +158,7 @@ window.LESSONS.push(
       { p: "Two conditions are required: **visible moisture** (cloud, rain, drizzle) and an **aircraft surface temperature at or below 0°C**. Supercooled liquid water exists down to about −40°C, but most icing occurs between 0 and −20°C, and the heaviest clear ice sits in the 0 to −10°C band." },
       { table: { head: ["Type", "Where", "Character"], rows: [
         ["Clear", "0 to −10°C, large droplets, cumulus and freezing rain", "Glossy, dense, runs aft before freezing, hard to see and hard to shed; the heaviest and most dangerous"],
-        ["Rime", "−15 to −20°C, small droplets, stratus", "Opaque, brittle, builds forward on the leading edge; distorts the airfoil more than its weight suggests"],
+        ["Rime", "Colder than about −15°C, small droplets, stratus", "Opaque, brittle, builds forward on the leading edge; distorts the airfoil more than its weight suggests"],
         ["Mixed", "−10 to −15°C", "Both at once; common in layered clouds with embedded convection"]
       ] } },
       { p: "Freezing rain and freezing drizzle (SLD, supercooled large droplets) are the deadly cases: droplets run back beyond the protected area and build ice where boots and heated surfaces cannot reach. Freezing rain beneath a warm front means warmer air above, so a climb may be the way out." },
@@ -170,13 +170,13 @@ window.LESSONS.push(
         "Induction or carburetor ice: a fixed-pitch prop shows it as an rpm drop; a constant-speed prop hides it as a manifold pressure drop until the governor hits its limit."
       ] },
       { h: "Induction and carburetor ice" },
-      { p: "Carburetor ice needs no visible moisture. Fuel vaporization and venturi expansion can drop the carburetor temperature by as much as 60°F (about 33°C), so ice forms at outside temperatures as high as 21°C (70°F) with high humidity; the most likely band is roughly −7 to 21°C. In the carbureted Seminole, with its constant-speed props, the first sign is a drop in manifold pressure with no rpm change; in a fixed-pitch airplane, an rpm drop. Apply full carb heat and expect it to get worse first as the ice melts and the water goes through the engine. The fuel-injected 172S cannot get carburetor ice but can suffer impact icing of the air filter; the alternate air source (automatic on the 172S) bypasses it at a cost in power." },
+      { p: "Carburetor ice needs no visible moisture. Fuel vaporization and venturi expansion can drop the carburetor temperature by as much as 60°F (about 33°C), so ice is most likely below 21°C (70°F) with relative humidity above 80 percent (the usual band is roughly −7 to 21°C), and it can form at outside temperatures as high as 38°C (100°F) with humidity as low as 50 percent. In the carbureted Seminole, with its constant-speed props, the first sign is a drop in manifold pressure with no rpm change; in a fixed-pitch airplane, an rpm drop. Apply full carb heat and expect it to get worse first as the ice melts and the water goes through the engine. The fuel-injected 172S cannot get carburetor ice but can suffer impact icing of the air filter; the alternate air source (automatic on the 172S) bypasses it at a cost in power." },
       { h: "The legal picture" },
       { ul: [
         "The POH limitation for both airplanes: flight into known icing conditions is prohibited. Violating a limitation is 91.9; continuing into icing is a 91.13 careless-or-reckless case.",
         "**Known icing conditions** (FAA 2009 Bell interpretation, AC 91-74B): conditions in which a reasonable and prudent pilot would expect a substantial likelihood of ice forming on the aircraft along the route, altitude and time of flight. It is the forecast picture available to you, not just ice you can see.",
         "AIM 7-1-20: **known or observed or detected ice accretion** is ice actually seen on the aircraft or detected by onboard sensors; **forecast icing conditions** are conditions expected by the NWS or an FAA-approved provider to be conducive to inflight icing.",
-        "**91.527** (large and turbine-powered multiengine airplanes): no takeoff with **any** frost, ice or snow adhering to the wings, propellers, windshield, stabilizing or control surfaces, powerplant installation or pitot-static instrument systems (the old \"polished frost\" allowance was deleted from 91.527, 125.221 and 135.227 effective February 2010; the only exception is frost under the wing in the fuel-tank area if authorized by the FAA); no IFR into known or forecast **light or moderate** icing and no VFR into known **light or moderate** icing unless the airplane has functioning deice/anti-ice on the listed surfaces or is certified for icing; no flight into known or forecast **severe** icing.",
+        "**91.527** (large and turbine-powered multiengine airplanes): no takeoff with **any** frost, ice or snow adhering to the wings, propellers, windshield, stabilizing or control surfaces, powerplant installation or pitot-static instrument systems (the old \"polished frost\" allowance was deleted from 91.527, 125.221 and 135.227 effective February 2010; the only exception is frost under the wing in the fuel-tank area if authorized by the FAA); no IFR into known or forecast **light or moderate** icing and no VFR into known **light or moderate** icing unless the airplane has functioning deice/anti-ice on the listed surfaces or is certified for icing; no flight into known or forecast **severe** icing unless the airplane meets SFAR 23 section 34 or transport-category icing certification (91.527(c)).",
         "Frost: even a thin, rough layer can reduce lift enough to prevent takeoff. Remove it."
       ] },
       { h: "PIREP intensities (AIM 7-1-19)" },
@@ -200,7 +200,7 @@ window.LESSONS.push(
   },
   {
     id: "weather-metar-taf", topic: "weather", title: "Decoding METAR, TAF and PIREPs", minutes: 7,
-    refs: ["AC 00-45H", "AIM 7-1-18", "AIM 7-1-6", "14 CFR 91.169"], tags: ["ipc", "flight-review", "kt"],
+    refs: ["Aviation Weather Handbook (FAA-H-8083-28B; replaced AC 00-45H)", "AIM 7-1-18", "AIM 7-1-6", "14 CFR 91.169"], tags: ["ipc", "flight-review", "kt"],
     quiz: ["weather-mcq-023", "weather-mcq-024", "weather-mcq-025", "weather-mcq-026", "weather-mcq-028", "weather-card-007", "weather-card-008", "weather-card-010", "weather-scen-001"],
     keywords: ["METAR", "TAF", "PIREP", "RVR", "TEMPO", "PROB30", "FM", "ceiling", "vertical visibility", "AIRMET", "SIGMET"],
     body: [
@@ -241,9 +241,9 @@ window.LESSONS.push(
       { p: "UA = routine, UUA = urgent (severe or extreme turbulence, severe icing, hail, tornadoes or funnel clouds, LLWS, volcanic ash). Elements in order: /OV location, /TM time, /FL altitude, /TP aircraft type (required for turbulence and icing reports to mean anything), /SK sky, /WX weather and visibility, /TA temperature, /WV wind, /TB turbulence, /IC icing, /RM remarks. Heights in a PIREP are MSL; in a METAR they are AGL. Turbulence is reported as light, moderate, severe or extreme, with duration (occasional, intermittent, continuous) and whether it was in cloud. Icing as trace, light, moderate or severe plus type." },
       { h: "The advisories" },
       { ul: [
-        "**AIRMET** (G-AIRMET graphics, 3-hour snapshots over a 12-hour period): Sierra for IFR and mountain obscuration, Tango for moderate turbulence, surface winds of 30 kt or more and non-convective LLWS, Zulu for moderate icing and freezing level.",
+        "**AIRMET**: over the contiguous U.S. the product is now the graphical G-AIRMET only (issued every 6 hours at 0245, 0845, 1445 and 2045Z, snapshots no more than 3 hours apart out to 12 hours); the CONUS text AIRMET was retired in January 2025. Hazards: IFR and mountain obscuration (the old Sierra), moderate turbulence, sustained surface winds greater than 30 kt and non-convective LLWS below 2,000 ft AGL (Tango), moderate icing and freezing levels (Zulu). Alaska and Hawaii still issue text AIRMETs under the Sierra, Tango and Zulu names.",
         "**SIGMET**: non-convective hazards to all aircraft, valid up to 4 hours (6 for volcanic ash): severe icing, severe or extreme turbulence or CAT, dust or sandstorm or volcanic ash reducing visibility below 3 SM.",
-        "**Convective SIGMET**: issued hourly at H+55, valid 2 hours, for severe thunderstorms (surface wind 50 kt or more, hail 3/4 in or more, tornadoes), embedded thunderstorms, lines of thunderstorms, or thunderstorms covering 40 percent or more of a 3,000 sq mi area. It implies severe turbulence, severe icing and LLWS, so none of those are listed separately.",
+        "**Convective SIGMET**: issued hourly at H+55, valid for up to 1 hour (shortened from 2 hours on about 1 December 2026, when the outlook section was also dropped), for severe thunderstorms (surface wind 50 kt or more, hail 3/4 in or more, tornadoes), embedded thunderstorms, lines of thunderstorms, or thunderstorms covering 40 percent or more of a 3,000 sq mi area. It implies severe turbulence, severe icing and LLWS, so none of those are listed separately.",
         "**CWA** (Center Weather Advisory) and **AWW** (Severe Weather Watch Bulletin) fill the gaps between scheduled products."
       ] },
       { h: "Check yourself" },
@@ -282,14 +282,14 @@ window.LESSONS.push(
       { p: "Va is the speed at which a full, abrupt control deflection (one axis, one time) produces the limit load factor exactly as the wing stalls. Above Va the wing can produce more than the limit load before stalling; below it the stall protects the structure. Because the stall speed drops with weight while the limit load does not, **Va decreases as weight decreases**: Va_new = Va_max × √(W_new ÷ W_max). For the 172S, 105 × √(2,200 ÷ 2,550) ≈ 98 KIAS and 105 × √(1,900 ÷ 2,550) ≈ 91 KIAS, which match the POH values (98 and 90) within rounding. The Seminole goes from 135 KIAS at 3,800 lb to 112 KIAS at 2,700 lb. Flying a light airplane at the heavy-weight Va in turbulence is the classic trap. Va does not protect against repeated or multi-axis full deflections (AA587)." },
       { h: "Stall types the ACS asks for" },
       { table: { head: ["Stall", "Setup", "The point"], rows: [
-        ["Power-off", "Landing configuration, approach descent", "Recognize and recover promptly after the full stall; minimal altitude loss"],
+        ["Power-off", "Landing configuration, approach descent", "Recover at the first indication or after the full stall, as the evaluator specifies (Commercial ACS); minimal altitude loss"],
         ["Power-on", "Takeoff or departure configuration, high power", "High pitch, strong left-turning tendency; bank no more than 20° in the turning version; wing drop control with rudder, not aileron"],
         ["Accelerated", "Turn of about 45° bank with increasing back pressure (commercial)", "Stall at a higher-than-normal airspeed; recover at the first indication, never full"],
         ["Cross-control", "Skidding base-to-final turn: inside rudder, opposite aileron, back pressure", "The inside wing stalls first with little warning; the spin entry at pattern altitude"],
         ["Elevator trim", "Go-around with full nose-up trim and full power", "Pitch rises faster than you can push; manage trim and power together"],
         ["Secondary", "Recovering too aggressively from a stall", "Pulling before airspeed is restored stalls it again"]
       ] } },
-      { p: "Recovery is always the same first step: reduce the angle of attack by moving the elevator forward until the wing is flying, then level the wings with coordinated controls and add power. The AFH stresses AOA reduction first; adding power with the nose high only deepens the stall. The ACS stall tasks expect you to acknowledge the cues of the impending stall and recover after the full stall occurs (power-on and power-off), and at the first indication for the accelerated stall." },
+      { p: "Recovery is always the same first step: reduce the angle of attack by moving the elevator forward until the wing is flying, then level the wings with coordinated controls and add power. The AFH stresses AOA reduction first; adding power with the nose high only deepens the stall. The Commercial ACS stall tasks expect you to acknowledge the cues at the first indication of a stall and then recover either at that first indication or after the full stall, as specified by the evaluator (power-on and power-off), and at the first indication of an impending stall for the accelerated stall." },
       { h: "Spins" },
       { p: "A spin needs two things: a stall and yaw. The low wing is more stalled (higher AOA, less lift, more drag), the high wing less so, and the asymmetry sustains autorotation. Phases: entry, incipient (first two turns), developed, recovery. Airspeed is low and roughly constant in a spin; in a spiral it is increasing rapidly, which is the discriminator when you are disoriented. The 172S recovers with the standard sequence; the Seminole, like nearly all light twins, is not approved for spins and a spin in a twin may be unrecoverable." },
       { memo: { title: "PARE", text: "Power idle, Ailerons neutral, Rudder full opposite the rotation, Elevator briskly forward (through neutral). Neutralize the rudder as rotation stops, then recover from the dive without exceeding Vne or the G limit. Always use the POH sequence for your airplane." } },
@@ -385,7 +385,7 @@ window.LESSONS.push(
       ] } },
       { p: "ACS at the 180° points: altitude ±100 ft, airspeed ±10 kt of entry, heading ±10°, bank roughly 30° at the steepest point. Rate the roll so the bank is still shallow when the nose is highest; the common error is rolling too fast, which makes the maneuver a steep turn with a bump in it. Rudder: as in the chandelle, slow-speed torque at the top of each loop needs right rudder, especially on the left-turning half." },
       { h: "Eights on pylons" },
-      { p: "The only maneuver flown at **pivotal altitude**, where the lateral reference line (through your eye, parallel to the lateral axis) appears to pivot on the pylon. Pivotal altitude (ft AGL) ≈ groundspeed in knots squared ÷ 11.3 (mph squared ÷ 15). At 100 kt that is about 885 ft AGL; at 90 kt about 717 ft. Pivotal altitude depends only on groundspeed, not on distance from the pylon or bank angle. Because groundspeed changes around each turn, you descend as the groundspeed drops (headwind side) and climb as it increases (downwind side): if the pylon moves ahead of the reference line, lower the nose; if it moves behind, raise it. Enter on the downwind leg, 45° to the pylons, bank 30–40° at the steepest, and select pylons about 3–5 seconds of straight flight apart. Altitude is not graded directly; keeping the line on the pylon and coordination are. Never use rudder to hold the pylon." },
+      { p: "The only maneuver flown at **pivotal altitude**, where the lateral reference line (through your eye, parallel to the lateral axis) appears to pivot on the pylon. Pivotal altitude (ft AGL) ≈ groundspeed in knots squared ÷ 11.3 (mph squared ÷ 15). At 100 kt that is about 885 ft AGL; at 90 kt about 717 ft. Pivotal altitude depends only on groundspeed, not on distance from the pylon or bank angle. Because groundspeed changes around each turn, you descend as the groundspeed drops (headwind side) and climb as it increases (downwind side): if the pylon moves ahead of the reference line, lower the nose; if it moves behind, raise it. Enter diagonally crosswind between the pylons to a point downwind of the first pylon so that the first turn is into the wind (AFH), keep the bank to no more than 40° (ACS), and select pylons about 3–5 seconds of straight flight apart. Altitude is not graded directly; keeping the line on the pylon and coordination are. Never use rudder to hold the pylon." },
       { h: "Steep spiral" },
       { p: "A constant-radius gliding turn around a point, power idle, used to lose altitude over a selected spot. At least three 360° turns, bank up to but not exceeding 60° at the steepest point, airspeed ±10 kt of the specified glide speed, roll out toward a specified heading ±10°, and complete the maneuver no lower than 1,500 ft AGL. Wind correction is the same as turns around a point: steepest bank on the downwind side, shallowest upwind. Clear the engine every 360 with a brief application of power (and keep the mixture appropriate for the altitude), and watch Vne and the load factor if the bank gets steep. Plan the rollout at a specified altitude and heading, since this is often flown as the setup for an emergency approach." },
       { h: "Power-off 180 accuracy approach" },
@@ -441,7 +441,7 @@ window.LESSONS.push(
       { h: "The Vmc demonstration (Commercial ACS)" },
       { ol: [
         "Entry altitude that allows completion no lower than 3,000 ft AGL or the manufacturer's recommended altitude, whichever is higher.",
-        "Gear up, flaps takeoff, props forward, trim for takeoff, airspeed at or above Vsse (82 KIAS in the Seminole).",
+        "Gear up, flaps takeoff, props forward, trim for takeoff, single-engine climb attitude at about 10 kt above Vsse (Vsse is 82 KIAS in the Seminole).",
         "Reduce one throttle to idle (simulated failure; never feather), bring the other to takeoff power, and establish a bank of up to 5° toward the operating engine.",
         "Increase pitch to decelerate about 1 kt per second, holding heading with rudder.",
         "Recover at the **first** of: loss of directional control, stall warning, or buffet. Recovery is simultaneous: reduce power on the operating engine, lower the nose to regain airspeed, re-establish heading, accelerate to Vsse or Vyse, then restore power. Heading within ±20° during recovery."
@@ -517,18 +517,18 @@ window.LESSONS.push(
       { p: "Three ideas explain why a light twin flies the way it does on one engine: a windmilling propeller is a giant disc of drag, the airplane only climbs on excess thrust, and the ball lies to you. Interviewers love \"why does it lose 80 percent of its climb?\" and \"how do you find zero sideslip?\" because both separate pilots who understand from pilots who memorized." },
       { h: "The full-feathering propeller" },
       { ul: [
-        "On the Seminole's Hartzell, governor oil pressure drives the blades toward **low pitch / high rpm**; a feathering spring and blade counterweights drive them toward **high pitch / feather**. Lose oil pressure (engine failure, or pull the prop control to feather, which dumps the oil) and the blades go to feather on their own.",
+        "On the Seminole's Hartzell, governor oil pressure drives the blades toward **low pitch / high rpm**; a nitrogen (air) charge and a feathering spring, helped by blade counterweights, drive them toward **high pitch / feather** (verify POH). Lose oil pressure (engine failure, or pull the prop control to feather, which dumps the oil) and the blades go to feather on their own.",
         "**Start locks** (centrifugal latch pins) engage when rpm falls below roughly 950 rpm (verify POH) so the prop does not feather at every shutdown. The consequence in flight: if a failed engine's rpm has already decayed below the latch speed, the prop will not feather. Feather promptly.",
         "Feathering check on run-up: pull each prop control to feather briefly, confirm the rpm drops, push it back forward before the rpm reaches the latch range.",
         "**Unfeathering** in flight: an accumulator (oil stored under nitrogen pressure) where installed pushes the blades out of feather when the control is moved forward; otherwise, prop control forward and crank with the starter until the engine turns and oil pressure builds. Expect an overspeed as the engine comes back; retard the throttle and prop first."
       ] },
       { h: "Why windmilling is the enemy" },
-      { p: "A windmilling propeller at flat pitch is being driven by the airflow and acts like a flat plate roughly the diameter of the disc. On a light twin the drag of the windmilling prop is the single largest controllable drag item, bigger than the gear or the flaps, and it is all on one side, so it is also a yaw and roll moment. The AFH and FAA-P-8740-66 (Flying Light Twins Safely) list the drag items that erase single-engine climb: the windmilling propeller first, then extended landing gear and flaps beyond the optimum setting, then flying wings-level with the ball centered instead of at zero sideslip. Feathering the prop recovers most of the airplane's remaining climb." },
+      { p: "A windmilling propeller at flat pitch is being driven by the airflow and acts like a flat plate roughly the diameter of the disc. The AFH says a windmilling propeller at low blade angle can produce as much drag as the parasite drag of the whole airframe, and it is all on one side, so it is also a yaw and roll moment. In the Seminole the POH climb penalties are of the same order for each item (reported as about 200 fpm for a windmilling prop, 250 fpm for extended gear, 525 fpm for gear plus full flaps; verify in your POH), so cleaning up matters as much as feathering. The AFH and FAA-P-8740-66 (Flying Light Twins Safely) list the drag items that erase single-engine climb: the windmilling propeller, extended landing gear, flaps beyond the optimum setting, and flying wings-level with the ball centered instead of at zero sideslip. Feathering the prop and cleaning up recover the airplane's remaining climb." },
       { h: "Where the 80 percent comes from" },
       { p: "Climb rate depends on **excess thrust** (thrust minus drag), not total thrust. Suppose each engine supplies 100 units and the airplane needs 160 units to hold altitude at Vyse. Two engines: 40 units of excess. One engine: 100 minus 160 is negative before you fix anything; after feathering and cleaning up, drag might be 90 units and excess is 10. Half the power, but a quarter of the excess, and the real-world loss is typically 80 percent or more because the dead side also adds asymmetric drag. That is why the airplane must be flown at exactly Vyse (88 KIAS in the Seminole): any other speed costs excess thrust the airplane does not have." },
       { h: "Zero sideslip" },
-      { p: "With one engine out, the good engine yaws the airplane toward the dead side and the rudder stops it. If you hold the wings level and the ball centered, the airplane is actually flying with the fuselage sideways to the relative wind (a sideslip toward the dead engine), the vertical fin is partly blanked, and the fuselage drag is up. Banking about 2–3° toward the operating engine (airplane-specific, always less than the 5° used for Vmc certification) puts the relative wind straight down the fuselage: **zero sideslip**. In that condition the ball is displaced about one-third to one-half a ball toward the operating engine (it is sensing the bank, not a slip). A yaw string on the nose streams straight back. Zero sideslip gives the best single-engine climb and the lowest actual Vmc." },
-      { callout: "Too much bank is also wrong. Beyond about 5°, the airplane is now sideslipping the other way, with the lift vector tilted enough to cost climb. The target is the small bank, half-ball, straight yaw string, flown at blue line.", kind: "tip" },
+      { p: "With one engine out, the good engine yaws the airplane toward the dead side and the rudder stops it. If you hold the wings level and the ball centered, the airplane is actually flying with the fuselage sideways to the relative wind (a sideslip toward the dead engine), the vertical fin is partly blanked, and the fuselage drag is up. Banking about 2–3° toward the operating engine (airplane-specific, always less than the 5° used for Vmc certification) puts the relative wind straight down the fuselage: **zero sideslip**. In that condition the ball is displaced about one-third to one-half a ball toward the operating engine (it is sensing the bank, not a slip). A yaw string on the nose streams straight back. Zero sideslip gives the best single-engine climb. (Actual Vmc keeps decreasing with more bank toward the operating engine, which is why certification allows up to 5°, but bank beyond zero sideslip costs climb.)" },
+      { callout: "Too much bank is also wrong. Beyond the zero-sideslip bank the airplane is sideslipping the other way (toward the operating engine), and the extra drag and tilted lift vector cost climb. The target is the small bank, half-ball, straight yaw string, flown at blue line.", kind: "tip" },
       { h: "Single-engine performance definitions" },
       { table: { head: ["Term", "Definition"], rows: [
         ["Single-engine service ceiling", "Density altitude at which the best single-engine rate of climb is 50 fpm (all-engine service ceiling: 100 fpm)"],
@@ -545,7 +545,7 @@ window.LESSONS.push(
         "Why does the airplane lose about 80 percent of its climb with 50 percent of its power?",
         "Describe zero sideslip: bank, ball, yaw string, and why wings-level and ball-centered is wrong.",
         "Define single-engine service ceiling and absolute ceiling.",
-        "Which single drag item hurts single-engine climb most, and what else erases it?"
+        "Which drag items erase single-engine climb, and what does the POH say each one costs?"
       ] }
     ]
   },
@@ -573,7 +573,7 @@ window.LESSONS.push(
         "28 V system: a 60 A belt-driven alternator, a 24 V main battery, and on Nav III airplanes a 24 V standby battery that automatically feeds the **essential bus** when main bus voltage drops. Buses: main 1 and 2, essential, avionics 1 and 2, crossfeed. The master switch has BAT and ALT halves; the STBY BATT switch has ARM, OFF and TEST (the before-start test checks that the standby battery holds voltage).",
         "Annunciators: LOW VOLTS (usually the alternator offline), STBY BATT (standby battery supplying the essential bus), OIL PRESS, LOW FUEL L/R, and on later airplanes PITOT HEAT OFF/FAIL and a CO monitor. Main and essential bus volts and both battery amps are on the EIS.",
         "Alternator failure: LOW VOLTS plus discharge. Confirm ALT on, one reset (ALT off then on), check the ALT field breaker. If it will not come back, shed load and plan on the standby battery carrying the essential bus (PFD, AHRS, ADC, one nav/com) for at least 30 minutes once the main battery is down. Land as soon as practical; in IMC, as soon as possible.",
-        "Alive without electrical power: the engine (magnetos), the pneumatic stall horn, the standby airspeed and altimeter, the compass. Dead: flaps, transponder, lights, pitot heat, radios, the G1000, and the electric standby attitude indicator once its own short reserve (where fitted) runs out."
+        "Alive without electrical power: the engine (magnetos), the pneumatic stall horn, the standby airspeed and altimeter, the compass, and on most Nav III airplanes the **vacuum-driven** standby attitude indicator (engine-driven vacuum pump). Dead: flaps, transponder, lights, pitot heat, radios, the G1000, and, on later airplanes that have an electronic standby instrument instead of the vacuum gyro, that instrument once its own backup battery runs out."
       ] },
       { h: "G1000 architecture and failure modes" },
       { table: { head: ["Unit", "Provides", "Failure looks like", "Fallback"], rows: [
@@ -586,7 +586,7 @@ window.LESSONS.push(
       ] } },
       { p: "Two gotchas: a magnetometer error gives a smooth, wrong heading that only the wet compass can catch; and GPS integrity loss produces LOI, which means no approach guidance and dead reckoning on the map. The standby instruments are the legal IFR backup; check them on every preflight and cross-check them in cruise." },
       { h: "Limits and speeds worth confirming" },
-      { p: "MTOW 2,550 lb (utility 2,200). Vso 40, Vs1 48, Vr 55, Vx 62, Vy 74, best glide 68, Va 105/98/90 at 2,550/2,200/1,900 lb, Vfe 110 (10°) and 85 (10–30°), Vno 129, Vne 163 KIAS; maximum demonstrated crosswind 15 kt; load factor +3.8/−1.52. Flaps electric, 0/10/20/30. Stall warning is a pneumatic reed horn. No vacuum system on a Nav III airplane." },
+      { p: "MTOW 2,550 lb (utility 2,200). Vso 40, Vs1 48, Vr 55, Vx 62, Vy 74, best glide 68, Va 105/98/90 at 2,550/2,200/1,900 lb, Vfe 110 (10°) and 85 (10–30°), Vno 129, Vne 163 KIAS; maximum demonstrated crosswind 15 kt; load factor +3.8/−1.52. Flaps electric, 0/10/20/30. Stall warning is a pneumatic reed horn. Most Nav III (G1000) airplanes keep one engine-driven vacuum pump solely for the standby attitude indicator (VAC indication on the EIS, LOW VACUUM annunciation); later airplanes with an electronic standby instrument have no vacuum system, so check the POH for yours." },
       { h: "Check yourself" },
       { ul: [
         "Magneto check limits, and what no rpm drop means.",
@@ -608,7 +608,7 @@ window.LESSONS.push(
       { h: "Engines and propellers" },
       { ul: [
         "Two Lycoming O-360-A1H6, 180 hp at 2,700 rpm each, carbureted, counter-rotating (the right engine is an LO-360 that turns counterclockwise viewed from behind), so there is no critical engine. Carburetor heat is available and needed: the first sign of carb ice with a constant-speed prop is a loss of manifold pressure with no rpm change.",
-        "Hartzell two-blade constant-speed, full-feathering props. Oil pressure from the governor drives the blades toward low pitch/high rpm; a spring and counterweights drive them toward feather. Loss of oil pressure feathers the prop. Centrifugal start locks engage below about 950 rpm so the prop does not feather at shutdown, which is also why a failed engine must be feathered before its rpm decays.",
+        "Hartzell two-blade constant-speed, full-feathering props. Oil pressure from the governor drives the blades toward low pitch/high rpm; a nitrogen charge and spring, helped by counterweights, drive them toward feather. Loss of oil pressure feathers the prop. Centrifugal start locks engage below about 950 rpm so the prop does not feather at shutdown, which is also why a failed engine must be feathered before its rpm decays.",
         "Unfeathering accumulators are optional equipment; without them, unfeathering means prop control forward and cranking with the starter.",
         "Run-up: magneto check per POH limits, carb heat check, prop cycle, feather check (pull each prop to feather briefly and watch rpm fall, push forward before the latch range), and a governor check."
       ] },
@@ -622,12 +622,12 @@ window.LESSONS.push(
       { h: "Fuel system" },
       { ul: [
         "One tank in each nacelle, 55 gal each, 110 total, 108 usable, 100LL. Each engine normally feeds from its own tank.",
-        "Selectors: ON, OFF, X-FEED. **Crossfeed** lets an engine draw from the opposite tank; it is for extending single-engine range and balancing after an engine failure, in level flight only, never for takeoff or landing, and never both selectors on crossfeed at once (that leaves both engines on one tank with no supply to either from the other side).",
+        "Selectors: ON, OFF, X-FEED. **Crossfeed** lets an engine draw from the opposite tank; it is for extending single-engine range and balancing after an engine failure, in level flight only, never for takeoff or landing, and never both selectors on crossfeed at once (a POH prohibition; each engine would then be drawing only from the opposite tank).",
         "Each engine has an engine-driven pump and an electric pump. Electric pumps ON for priming, takeoff, landing, tank switching and whenever fuel pressure fluctuates. Fuel pressure gauges show each side.",
         "Sump drains on each tank plus strainer drains; the combustion heater burns aircraft fuel, so the heater is a fuel consumer too."
       ] },
       { h: "Electrical system" },
-      { p: "Two engine-driven alternators operated in parallel, one battery, with an alternator-inoperative light and a loadmeter or ammeter for each side. The voltage and alternator ratings depend on the model year (older airframes 14 V, 2000-and-later airframes 28 V), so read the POH for the airplane you fly and do not assume. One alternator carries the entire load if the other fails; the response is to confirm the failed side, reduce electrical load, and continue, because the gear pump, flaps indication, fuel pumps, lights and avionics all need it. The gear can still be extended by free-fall with no electrical power at all, which is the point of the emergency system." },
+      { p: "Two engine-driven alternators operated in parallel, one battery, with an alternator-inoperative light and a loadmeter or ammeter for each side. The voltage and alternator ratings depend on the model year (many Seminoles, including mid-2000s airframes, are 14 V; some later airframes are 28 V), so read the POH for the airplane you fly and do not assume. One alternator carries the entire load if the other fails; the response is to confirm the failed side, reduce electrical load, and continue, because the gear pump, flaps indication, fuel pumps, lights and avionics all need it. The gear can still be extended by free-fall with no electrical power at all, which is the point of the emergency system." },
       { h: "Other systems to know" },
       { ul: [
         "Flaps: manual handle, 0/10/25/40, Vfe 111 KIAS. Manual flaps work with everything else failed.",
@@ -705,9 +705,9 @@ window.LESSONS.push(
       { h: "The classes" },
       { table: { head: ["Class", "Where", "Entry requirement", "Equipment", "Speed limit"], rows: [
         ["A", "18,000 ft MSL to FL600", "IFR clearance, instrument-rated pilot", "IFR equipment, Mode C, ADS-B Out", "No 250-kt rule (it starts above 10,000); Mach as assigned"],
-        ["B", "Surface to about 10,000 ft MSL, upside-down wedding cake, 30 NM Mode C veil", "ATC **clearance** (hear \"cleared into the Bravo\"); private pilot or student/sport/recreational with the 61.95 endorsement, and some Bravos bar students entirely", "Two-way radio, Mode C, ADS-B Out (inside the veil too)", "250 kt below 10,000; 200 kt under a Bravo shelf or in a VFR corridor"],
+        ["B", "Surface to about 10,000 ft MSL, upside-down wedding cake, 30 NM Mode C veil", "ATC **clearance** (hear \"cleared into the Bravo\"); private pilot, or a student (61.95), sport (61.325) or recreational (61.101(d)) pilot with the required training and endorsement, and some Bravos bar students entirely", "Two-way radio, Mode C, ADS-B Out (inside the veil too)", "250 kt below 10,000; 200 kt under a Bravo shelf or in a VFR corridor"],
         ["C", "Surface to 4,000 ft above the airport: 5 NM core, 10 NM shelf from 1,200 ft; outer area 20 NM", "Two-way radio communication established (your call sign acknowledged; \"stand by\" counts)", "Two-way radio, Mode C, ADS-B Out", "200 kt within 4 NM of the primary airport at or below 2,500 ft AGL"],
-        ["D", "Surface to about 2,500 ft above the airport, about 4 NM radius", "Two-way radio communication established", "Two-way radio", "200 kt within 4 NM at or below 2,500 ft AGL"],
+        ["D", "Surface to about 2,500 ft above the airport; lateral dimensions individually tailored (often about 4 NM)", "Two-way radio communication established", "Two-way radio", "200 kt within 4 NM at or below 2,500 ft AGL"],
         ["E", "Surface areas, 700 ft or 1,200 ft AGL floors, 14,500 ft MSL where nothing lower is charted, up to 18,000; airways, and above FL600", "None VFR; IFR clearance when IFR", "ADS-B Out and Mode C at and above 10,000 ft MSL except at and below 2,500 ft AGL", "250 kt below 10,000"],
         ["G", "Uncontrolled: surface to the Class E floor", "None", "None", "250 kt below 10,000"]
       ] } },
@@ -730,7 +730,7 @@ window.LESSONS.push(
         "Memory key: the 500/1,000/2,000 cloud clearances follow you everywhere except Bravo (clear of clouds), low Golf by day (clear of clouds) and the high-altitude set (1,000/1,000/1 SM)."
       ] },
       { h: "Transponder and ADS-B Out (91.215, 91.225)" },
-      { p: "Both are required in the same places: Class A, B and C; within the 30 NM Mode C veil of a Class B primary airport from the surface to 10,000 ft MSL; above the ceiling and within the lateral boundaries of Class B or C up to 10,000 ft MSL; in Class E at and above 10,000 ft MSL except at and below 2,500 ft AGL; and (ADS-B) in Class E over the Gulf of Mexico at and above 3,000 ft MSL within 12 NM of the coast. Class D needs neither. An aircraft never certificated with an engine-driven electrical system (gliders, some antiques) is exempt from the veil, the above-B/C and the high Class E requirements, but not from Class A, B or C themselves. ADS-B Out must be on at all times in airspace that requires it, and a deviation request to ATC (for an inoperative unit) must be made in advance, at least an hour, through the FAA ADAPT tool for the ADS-B case." },
+      { p: "Both are required in the same places: Class A, B and C; within the 30 NM Mode C veil of a Class B primary airport from the surface to 10,000 ft MSL; above the ceiling and within the lateral boundaries of Class B or C up to 10,000 ft MSL; in Class E at and above 10,000 ft MSL except at and below 2,500 ft AGL; and (ADS-B) in Class E over the Gulf of America (the name 91.225 now uses for the Gulf of Mexico) at and above 3,000 ft MSL within 12 NM of the U.S. coast. Class D needs neither. An aircraft never certificated with an engine-driven electrical system (gliders, some antiques) is exempt from the veil and the high Class E requirements, provided it stays outside Class A, B and C and below the Class B/C ceiling or 10,000 ft MSL, whichever is lower; it is not exempt in Class A, B or C or in the airspace above a Class B or C area. ADS-B Out must be on at all times in airspace that requires it, and a deviation needs ATC authorization: for an inoperative ADS-B Out or transponder the request may be made at any time, while for an aircraft not equipped it must be made at least 1 hour before the operation (the FAA's ADAPT web tool handles the ADS-B requests)." },
       { h: "The two entries people get wrong" },
       { ul: [
         "Class B: \"radar contact\" is not a clearance. \"Cleared into the Class Bravo\" is. If you cannot get the words, stay out.",
@@ -764,7 +764,7 @@ window.LESSONS.push(
         ["Boundary", "Yellow with black graphic", "Runway safety area/OFZ boundary (back of the hold sign) and ILS critical area boundary (ladder): once you are past it, you are clear"],
         ["Information", "Black on yellow", "Noise abatement, frequencies, procedures"]
       ] } },
-      { p: "A runway sign with the lower number on the left (\"27-9\") tells you runway 27 is to your left. A sign with one number and an arrow (\"27 →\") means the runway ahead is runway 27 for taxiing onto in that direction. \"27-APCH\" is a runway approach area hold: you are not on the runway, but you are under its approach path." },
+      { p: "The numbers on a runway holding position sign are arranged to match the runway: \"27-9\" tells you the threshold of runway 27 is to your left and that of runway 9 to your right. A red sign with a single number (\"27\") stands where a taxiway meets the beginning of that takeoff runway; a black-on-yellow \"27 →\" is a destination sign pointing the taxi route to runway 27. \"27-APCH\" is a runway approach area hold: you are not on the runway, but you are under its approach path." },
       { h: "Markings" },
       { ul: [
         "**Runway holding position**: two solid lines, two dashed; solid lines on the side where you must hold, dashed on the runway side. You are not clear of the runway until the entire airplane is past the marking.",
@@ -786,7 +786,7 @@ window.LESSONS.push(
       { ol: [
         "Study the diagram before taxi; brief the route, hot spots and every runway you will cross. Write the clearance down.",
         "Read back every runway assignment and hold-short instruction with the runway designator and your call sign; ATC must hear it. \"Line up and wait\" and every clearance to enter, cross, take off from or land on a runway also gets a full readback.",
-        "A taxi clearance never includes crossing a runway. Since 2010 ATC must issue an explicit instruction to cross or hold short of each runway on your route (two runways with centerlines less than 1,000 ft apart may be crossed on one instruction). If you did not hear \"cross runway 27,\" hold short and ask.",
+        "A taxi clearance never includes crossing a runway. Since 2010 ATC must issue an explicit instruction to cross or hold short of each runway on your route (at approved airports, runways whose centerlines are 1,300 ft or less apart along the taxi route may be crossed on one instruction). If you did not hear \"cross runway 27,\" hold short and ask.",
         "Sterile cockpit on the ground: no heads-down programming while moving; taxi slowly at unfamiliar airports and stop if in doubt about position.",
         "Lights: taxi light on while moving, all exterior lights on when crossing a runway and when lined up, strobes once cleared for takeoff. Transponder and ADS-B on from the start of taxi.",
         "After landing: clear the hold line completely, stop, and only then get the ground frequency.",
@@ -824,23 +824,23 @@ window.LESSONS.push(
       { p: "Also on the chart: **military training routes** (IR for IFR, VR for VFR; four-digit routes have all segments at or below 1,500 ft AGL, three-digit routes have at least one segment above), flown at up to 250 kt and more; **TRSAs** (voluntary participation around some Class D airports); **parachute jump areas**; and wildlife refuges and parks where 2,000 ft AGL is requested. Look at the chart margin or Chart Supplement for the altitudes, times and controlling agency of every SUA on your route." },
       { h: "Temporary flight restrictions" },
       { ul: [
-        "**91.137 disaster and hazard areas**, three flavors: (a)(1) protect persons and property on the surface (only relief aircraft); (a)(2) a safe environment for disaster relief aircraft (you may enter if carrying relief, authorized by the agency, IFR under ATC, operating to or from an airport within the area without hampering relief, or news media with a flight plan); (a)(3) prevent an unsafe congestion of sightseeing aircraft (enter if IFR, operating to or from an airport within the area, or on a flight plan filed with FSS and in radio contact). Wildfires, hurricanes and major accidents produce these.",
+        "**91.137 disaster and hazard areas**, three flavors: (a)(1) protect persons and property on the surface (only relief aircraft); (a)(2) a safe environment for disaster relief aircraft (you may enter if carrying relief, authorized by the agency, IFR under ATC, operating to or from an airport within the area without hampering relief, or news media with a flight plan); (a)(3) prevent an unsafe congestion of sightseeing aircraft (enter only if on an ATC-approved IFR flight plan, operating directly to or from an airport within the area or unable to go above or around it VFR because of weather or terrain and not there to observe the event, carrying incident or event personnel or law enforcement, or carrying accredited news representatives with a flight plan filed with the FSS or ATC facility named in the NOTAM). Wildfires, hurricanes and major accidents produce these.",
         "**91.141 presidential and VIP movements**: usually a 10 NM inner ring and a 30 NM outer ring with specific requirements (flight plan, discrete squawk, two-way comm, no loitering); read the NOTAM.",
         "**91.143 space flight operations**, **91.145 aerial demonstrations and major sporting events** (air shows, the Super Bowl), and **91.138** Hawaii.",
         "**99.7 special security instructions, the stadium TFR**: 3 NM radius, 3,000 ft AGL, from one hour before to one hour after any MLB, NFL, NCAA Division I football or major motor speedway event in a stadium of 30,000 or more seats. It is a standing FDC NOTAM, so it does not appear as a separate TFR on many apps; you have to know the schedule.",
         "**DC SFRA and FRZ**: the SFRA (roughly 30 NM around the DCA VOR) requires a flight plan, a discrete code and two-way comm; the FRZ (about 15 NM) is effectively closed. 91.161 requires the FAA's online SFRA awareness course before any VFR flight within 60 NM of the DCA VOR/DME."
       ] },
-      { callout: "An intercept means you did something wrong, or are about to. If a military aircraft appears beside you: do not maneuver abruptly, follow the signals (rocking wings means follow me), squawk 7700, and try 121.5. AIM 5-6-2 has the signals; know that they exist before you need them.", kind: "warn" },
+      { callout: "An intercept means you did something wrong, or are about to. If a military aircraft appears beside you: do not maneuver abruptly, follow the signals (rocking wings means follow me), squawk 7700, and try 121.5. AIM 5-6-13 and 5-6-14 have the procedures and signals; know that they exist before you need them.", kind: "warn" },
       { h: "NOTAMs" },
       { table: { head: ["Type", "Content"], rows: [
-        ["NOTAM (D)", "Distant: all navaids in the NAS, public-use airports and seaplane bases in the Chart Supplement. Keyworded: RWY, TWY, APRON, AD, OBST, NAV, COM, SVC, AIRSPACE, ODP, SID, STAR, CHART, DATA, IAP, VFP, ROUTE, SPECIAL, SECURITY, (O) other"],
+        ["NOTAM (D)", "Distant: all navaids in the NAS, public-use airports and seaplane bases in the Chart Supplement. Keyworded: RWY, TWY, APRON, AD, OBST, NAV, COM, SVC, AIRSPACE, ODP, SID, STAR, CHART, DATA, IAP, VFP, ROUTE, SPECIAL, SECURITY, GPS TESTING, PRN (GPS)"],
         ["FDC", "Flight Data Center: regulatory. Amendments to instrument procedures and charts, TFRs, special notices. An FDC NOTAM on an approach changes the minimums you may use"],
         ["Pointer", "Points to another NOTAM (typically to make a TFR easier to find)"],
         ["SAA", "Special activity airspace: schedules for SUA activation beyond the charted times"],
         ["Military", "Military airfields and navaids"],
         ["International", "ICAO-format NOTAMs for operations outside the U.S."]
       ] } },
-      { p: "Sources: FAA NOTAM Search, the Flight Service briefing (1-800-WX-BRIEF or 1800wxbrief.com), an EFB briefing, and the FAA Domestic and International Notices pages, which replaced the Notices to Air Missions Publication in 2020 and hold long-term items that never appear in a local NOTAM search. The U.S. NOTAM system has been moving to the ICAO format, so expect Q-lines and coordinates in the raw text; the plain-language translation in your EFB is still your friend, but it is not the regulatory text." },
+      { p: "Sources: FAA NOTAM Search, the Flight Service briefing (1-800-WX-BRIEF or 1800wxbrief.com), an EFB briefing, and the FAA Domestic and International Notices pages, which replaced the Notices to Airmen Publication (NTAP) in 2020 and hold long-term items that never appear in a local NOTAM search. NOTAM once again officially stands for Notice to Airmen (the FAA dropped 'Notice to Air Missions' in 2025). The U.S. NOTAM system has been moving to the ICAO format, so expect Q-lines and coordinates in the raw text; the plain-language translation in your EFB is still your friend, but it is not the regulatory text." },
       { h: "Check yourself" },
       { ul: [
         "Which three SUA types may a VFR pilot enter without permission, and which two need it?",
@@ -972,7 +972,7 @@ window.LESSONS.push(
   },
   {
     id: "perf-takeoff-landing", topic: "perf", title: "Takeoff and landing performance: factors and chart method", minutes: 9,
-    refs: ["PHAK Ch. 11", "AFH Ch. 6", "C172S POH Sec. 5", "PA-44 POH Sec. 5", "AC 91-79A"], tags: ["flight-review", "kt", "c172", "pa44", "cax"],
+    refs: ["PHAK Ch. 11", "AFH Ch. 6", "C172S POH Sec. 5", "PA-44 POH Sec. 5", "AC 91-79B"], tags: ["flight-review", "kt", "c172", "pa44", "cax"],
     quiz: ["perf-mcq-001", "perf-mcq-002", "perf-mcq-003", "perf-mcq-004", "perf-mcq-005", "perf-mcq-006", "perf-mcq-007", "perf-mcq-010", "perf-mcq-019", "perf-mcq-022", "perf-mcq-023", "perf-mcq-024", "perf-card-001", "perf-card-002", "perf-card-003", "perf-card-005", "perf-scn-001", "perf-oral-001", "aero-mcq-021", "aero-scen-001", "weather-scen-005", "multi-mcq-015"],
     keywords: ["density altitude", "pressure altitude", "takeoff distance", "landing distance", "headwind", "tailwind", "crosswind component", "interpolation", "50-foot obstacle", "contaminated runway", "hydroplaning"],
     body: [
@@ -1084,7 +1084,7 @@ window.LESSONS.push(
       { p: "The engine-failure flow has to be in your hands, not in the checklist, because the first ten seconds decide the outcome: pitch for best glide, pick the field, then try to get the engine back. The AFH sets the principles; the POH sets the numbers and the order. The 172S is the example here; verify POH values against the airplane you fly." },
       { h: "Engine failure in flight" },
       { memo: { title: "ABCDE", text: "Airspeed: best glide (172S 68 KIAS at gross; slightly less when light). Best field: into the wind if you can, within gliding range, and commit to it. Checklist: the restart flow. Declare: 121.5 or the frequency you are on, squawk 7700. Execute (or Exit): secure the airplane, brief the passengers, land and get out." } },
-      { p: "The 172S POH restart flow (verify in Section 3) is a fuel-and-spark sweep: airspeed 68 KIAS, fuel selector BOTH, fuel shutoff valve ON (in), auxiliary fuel pump ON, mixture RICH (if no restart in a few seconds, lean it toward cutoff and back; a flooded engine wants less fuel), magnetos BOTH, or START if the propeller has stopped. Most engine failures in singles are fuel: a tank run dry, the selector in the wrong place, a shutoff valve pulled, or carburetor ice in a carbureted airplane. The flow checks each of them in order. If it does not restart, do not keep troubleshooting below about 1,000 ft AGL; fly the landing." },
+      { p: "The 172S POH restart flow (verify in Section 3) is a fuel-and-spark sweep: airspeed 68 KIAS, fuel shutoff valve ON (in), fuel selector BOTH, auxiliary fuel pump ON, mixture RICH (if no restart in a few seconds, lean it toward cutoff and back; a flooded engine wants less fuel), magnetos BOTH, or START if the propeller has stopped. Most engine failures in singles are fuel: a tank run dry, the selector in the wrong place, a shutoff valve pulled, or carburetor ice in a carbureted airplane. The flow checks each of them in order. If it does not restart, do not keep troubleshooting below about 1,000 ft AGL; fly the landing." },
       { ul: [
         "At 68 KIAS the 172S glides roughly 1.5 NM per 1,000 ft in still air (about 9:1). Best glide is for distance; minimum sink is slower and buys time, not range.",
         "Pick the field early and fly a pattern to it: a key position abeam the touchdown point at about 1,000 ft AGL, then base and final, with flaps and a slip as the variable. Overshooting into a field is survivable; stalling short of it usually is not."
@@ -1093,7 +1093,7 @@ window.LESSONS.push(
       { p: "The AFH's worked example is the argument against the turn back: an engine failure at 300 ft AGL with a 4-second reaction, a standard-rate turn through 225° and a 65-kt glide ends up about 1,000 ft below the runway elevation. Lower the nose immediately to the POH speed (172S: 70 KIAS flaps up, 65 KIAS with flaps; verify), land within roughly 30° either side of the nose, and use the remaining seconds for fuel off, mixture off, magnetos off, master off and doors unlatched. Brief the altitude at which a turn back becomes an option for your airplane and your airport before every takeoff, and do not improvise it." },
       { h: "Fires" },
       { table: { head: ["Fire", "Flow (172S POH principles; verify)", "Notes"], rows: [
-        ["Engine fire during start", "Keep cranking to draw the fire into the engine. If it starts, run at about 1,700 rpm for a few minutes, shut down and inspect. If it does not: throttle full open, mixture idle cut-off, keep cranking, then fuel shutoff OFF, master OFF, magnetos OFF, evacuate with the extinguisher.", "Induction fires are almost always the result of over-priming."],
+        ["Engine fire during start", "Keep cranking to draw the fire into the engine. If it starts, run at 1,800 rpm for a few minutes, shut down and inspect. If it does not: throttle full open, mixture idle cut-off, keep cranking, then fuel shutoff OFF, master OFF, magnetos OFF, evacuate with the extinguisher.", "Induction fires are almost always the result of over-priming."],
         ["Engine fire in flight", "Mixture idle cut-off, fuel shutoff OFF, auxiliary pump OFF, master OFF (after the last radio call), cabin heat and air OFF, airspeed about 100 KIAS (verify POH; increase it if the fire does not go out), forced landing.", "Starve the fire of fuel first. Never attempt a restart after an engine fire. Dense black smoke means an oil fire."],
         ["Electrical fire in flight", "Master OFF, avionics OFF, all switches except magnetos OFF, vents closed, extinguisher; ventilate once out. If power is essential: master ON, breakers checked, radios on one at a time.", "The goal is to isolate the circuit; re-energizing recreates the problem, so land as soon as possible."],
         ["Cabin fire", "Master OFF if electrical, vents closed, extinguisher, then open vents and windows to clear smoke; land as soon as possible.", "Fight the fire first, then the smoke; opening vents too early feeds it."]
@@ -1103,12 +1103,12 @@ window.LESSONS.push(
       { h: "The forced landing itself" },
       { ul: [
         "Before touchdown: flaps once the field is assured, mixture idle cut-off, fuel shutoff OFF, magnetos OFF, master OFF just before touchdown (after the last radio call and flap setting), doors unlatched, belts tight.",
-        "Touch down at the lowest controllable airspeed in a normal landing attitude; a sink rate above about 500 fpm at contact is injurious, and a steep bank or nose-low attitude near the ground is worse than any obstacle. A controlled arrival into small trees beats a stall from 50 ft.",
+        "Touch down at the lowest controllable airspeed in a normal landing attitude; a flat touchdown at a sink rate well in excess of 500 fpm on a hard surface can be injurious (AFH), and a steep bank or nose-low attitude near the ground is worse than any obstacle. A controlled arrival into small trees beats a stall from 50 ft.",
         "Terrain: into the wind, along the furrows, uphill rather than downhill, roads only if clear of wires. At night, toward the dark area next to lights and turn the landing light on late.",
         "After: evacuate upwind, account for everyone, confirm the ELT is transmitting, call 911."
       ] },
       { h: "Declaring" },
-      { p: "\"Mayday\" three times is distress; \"Pan-Pan\" three times is urgency. Squawk 7700; 121.5 is guarded by ATC, FSS and most airliners. The PIC may deviate from any rule to the extent required by the emergency (91.3) and files a written report only if the Administrator asks; if ATC gave you priority, 91.123 lets the facility request a report within 48 hours. Nobody has ever been sorry they declared early." },
+      { p: "\"Mayday\" three times is distress; \"Pan-Pan\" three times is urgency. Squawk 7700; 121.5 is guarded by military towers, most civil towers and radar facilities, and many airliners monitor it. The PIC may deviate from any rule to the extent required by the emergency (91.3) and files a written report only if the Administrator asks; if ATC gave you priority, 91.123 lets the facility request a report within 48 hours. Nobody has ever been sorry they declared early." },
       { h: "Check yourself" },
       { ul: [
         "Recite ABCDE and the 172S restart flow in order.",
@@ -1131,11 +1131,11 @@ window.LESSONS.push(
       { ol: [
         "**Recognize and accept it as an emergency.** The AFH's most-stressed point: do not panic, and do not try to stay visual by descending. Keep the wings level.",
         "**Go to the instruments and trust them.** Trim for hands-off level flight at cruise airspeed, make small, smooth inputs, and keep the scan moving. Turns at the smallest practical bank, never more than 10°; pitch changes of no more than one bar width; power changes of about 100 rpm or 1 in Hg; descents under 500 fpm. No combined maneuvers.",
-        "**Decide**: the traditional escape is a gentle 180 back to the VMC you just left (a timed one-minute standard-rate turn), if you know the weather behind you is still there. If the terrain is rising or you climbed into it, climb to a safe altitude instead, level the wings and get help.",
+        "**Decide**: the traditional escape is a gentle 180 back to the VMC you just left (the AFH wants a shallow bank of 10° or less for a non-instrument pilot; a current instrument pilot can use a timed one-minute standard-rate turn), if you know the weather behind you is still there. If the terrain is rising or you climbed into it, climb to a safe altitude instead, level the wings and get help.",
         "**Get help**: 7700, 121.5 or the frequency you have, \"Mayday\" or \"Pan-Pan,\" and ask for vectors to VMC or the nearest ILS. Current or not, say the words; controllers will clear and vector a pilot who asks.",
         "Autopilot: if you know how to engage it, use it for wings-level and altitude hold; it does not get disoriented."
       ] },
-      { callout: "The AFH notes that an untrained pilot can lose control within minutes; the old 178-second study is the number everyone remembers. For a rated pilot out of currency the skills are there but the scan is slow, and the leans arrive when you look down for a frequency. Fly the airplane first, talk second.", kind: "warn" },
+      { callout: "An untrained pilot can lose control within minutes; the 178-second average from the 1954 University of Illinois study (not an AFH figure) is the number everyone remembers. For a rated pilot out of currency the skills are there but the scan is slow, and the leans arrive when you look down for a frequency. Fly the airplane first, talk second.", kind: "warn" },
       { h: "Icing encounter without deice" },
       { ol: [
         "Pitot heat on, autopilot off so you feel the trim and airspeed trend, and tell ATC in the same breath: \"picking up ice, request\" and the altitude or heading you want. If there is no time to wait, 91.3 covers the deviation; tell them what you did.",
@@ -1206,9 +1206,9 @@ window.LESSONS.push(
       ] },
       { callout: "Interview gotcha: the Part 91 triggers are FL250 (10-minute supply), FL350 (mask on one pilot) and FL410 (end of the quick-donning exception). Below FL350 in a pressurized Part 91 airplane there is no mask-wearing requirement at all; above FL410 somebody is wearing the mask no matter what.", kind: "tip" },
       { h: "Part 121 differs (121.333)" },
-      { p: "Above **FL250** each flight deck crewmember must have a quick-donning mask at their station, and one pilot at the controls must wear it, except that with quick-donning masks for all flight deck crew the exception runs up to **FL410** for airplanes with more than 30 passenger seats or a payload over 7,500 lb, and to **FL350** for smaller airplanes (the 2020 amendment raised the large-airplane threshold from FL350). When one pilot leaves the controls above the applicable level, the other dons the mask, and each crewmember checks their own oxygen equipment before takeoff. Passenger supply rules are in 121.329 and 121.331." },
+      { p: "Above **FL250** each flight deck crewmember must have a quick-donning mask at their station, and one pilot at the controls must wear it, except that with quick-donning masks for all flight deck crew the exception runs up to **FL410** for airplanes with more than 30 passenger seats or a payload over 7,500 lb, and to **FL350** for smaller airplanes. If one pilot leaves the controls above **FL410**, the remaining pilot must put on and use the mask until the other returns (121.333(c)(3); the March 2020 amendment raised that one-pilot-at-the-controls threshold from FL250 to FL410). Each crewmember checks their own oxygen equipment before takeoff. Passenger supply rules are in 121.329 and 121.331." },
       { h: "RVSM in one paragraph" },
-      { p: "Reduced Vertical Separation Minimum runs from FL290 through FL410 with 1,000-ft separation. The airplane must be RVSM-approved (two independent primary altimeters, altitude alerting, an autopilot with altitude hold, an altitude-reporting transponder), and since 2019 qualifying ADS-B Out replaces the separate LOA. A non-RVSM aircraft may be cleared through only to climb or descend. The crew cross-checks the altimeters at intervals and tells ATC immediately of any loss of RVSM capability; the tolerances are in AIM 4-6." },
+      { p: "Reduced Vertical Separation Minimum runs from FL290 through FL410 with 1,000-ft separation. The airplane must be RVSM-approved (two independent altitude measurement systems, an altitude alert system, and at least one automatic altitude control system, per Part 91 Appendix G), and since 2019 qualifying ADS-B Out replaces the separate LOA. A non-RVSM aircraft may be cleared through only to climb or descend. The crew cross-checks the altimeters at intervals and tells ATC immediately of any loss of RVSM capability; the tolerances are in AIM 4-6." },
       { h: "Check yourself" },
       { ul: [
         "Explain cabin altitude, cabin differential and what the outflow valve does.",

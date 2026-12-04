@@ -59,7 +59,7 @@ window.BANK.push(
       "A drop in both RPM and manifold pressure, with carburetor heat producing an immediate improvement"
     ],
     a: 2,
-    exp: "With a constant-speed prop the governor holds RPM, so the loss of power from ice shows up as a decreasing manifold pressure. (With a fixed-pitch prop it shows as an RPM drop.) Full carb heat introduces warm, less dense air and melting ice into the engine, so power drops further and the engine may run rough before manifold pressure recovers; partial heat without a carb temperature gauge can move the mixture into the icing range. Carb ice can form at temperatures well above freezing with high humidity, especially at low power settings."
+    exp: "With a constant-speed prop the governor holds RPM, so the loss of power from ice shows up as a decreasing manifold pressure. (With a fixed-pitch prop it shows as an RPM drop.) Full carb heat introduces warm, less dense air and melting ice into the engine, so power drops further and the engine may run rough before manifold pressure recovers; partial heat without a carburetor air temperature gauge can leave the carburetor in, or move it into, the icing temperature range. Carb ice can form at temperatures well above freezing with high humidity, especially at low power settings."
   },
   {
     id: "systems-mcq-006", type: "mcq", topic: "systems", ref: "PHAK Ch. 7", tags: ["flight-review", "cfi"],
@@ -107,7 +107,7 @@ window.BANK.push(
       "Adjusting the mixture to the engine"
     ],
     a: 1,
-    exp: "The governor's flyweights spin with the engine; an increase in RPM swings them outward, moving the pilot valve so oil flows to (or from) the propeller piston and the blades take a bigger bite, loading the engine back to the set RPM. The prop control sets the speeder spring tension, i.e., the target RPM. The throttle controls manifold pressure. In the Seminole, oil pressure moves the blades toward low pitch and the spring/counterweights toward high pitch and feather; on most non-feathering singles it is the reverse."
+    exp: "The governor's flyweights spin with the engine; an increase in RPM swings them outward, moving the pilot valve so oil flows to (or from) the propeller piston and the blades take a bigger bite, loading the engine back to the set RPM. The prop control sets the speeder spring tension, i.e., the target RPM. The throttle controls manifold pressure. In the Seminole, oil pressure moves the blades toward low pitch, and nitrogen pressure and a spring (helped by blade counterweights) move them toward high pitch and feather; on most non-feathering singles it is the reverse."
   },
   {
     id: "systems-mcq-010", type: "mcq", topic: "systems", ref: "PHAK Ch. 7", tags: ["flight-review", "ipc"],
@@ -155,7 +155,7 @@ window.BANK.push(
       "The GPS navigation is lost, but all flight instruments remain"
     ],
     a: 0,
-    exp: "The G1000 separates the Attitude and Heading Reference System (attitude, heading, rate of turn) from the Air Data Computer (airspeed, altitude, VSI, OAT, TAS). An AHRS failure removes attitude and heading from the PFD but leaves the air data tapes. The standby instruments (on Nav III airplanes an electrically powered standby attitude indicator fed by the essential bus/standby battery, plus a pneumatic standby airspeed indicator and altimeter; there is no vacuum system; later airplanes use a battery-backed electronic standby) and the magnetic compass provide the backup. An ADC failure does the opposite, leaving attitude and heading and requiring the standby airspeed and altimeter."
+    exp: "The G1000 separates the Attitude and Heading Reference System (attitude, heading, rate of turn) from the Air Data Computer (airspeed, altitude, VSI, OAT, TAS). An AHRS failure removes attitude and heading from the PFD but leaves the air data tapes. The standby instruments (on Nav III airplanes a vacuum-driven standby attitude indicator powered by a single engine-driven vacuum pump, with a LOW VACUUM annunciation and a GYRO flag if suction is lost, plus a pitot-static standby airspeed indicator and altimeter; some later airplanes use a battery-backed electronic standby instead) and the magnetic compass provide the backup. An ADC failure does the opposite, leaving attitude and heading and requiring the standby airspeed and altimeter."
   },
   {
     id: "systems-mcq-014", type: "mcq", topic: "systems", ref: "IFH Ch. 5, PHAK Ch. 8", tags: ["ipc", "flight-review"],
@@ -218,7 +218,7 @@ window.BANK.push(
     exp: "Each Seminole engine has an engine-driven pump as its primary source and an electric pump as a backup and for priming. Low-altitude phases (takeoff, landing, and the approach) are flown with the electric pumps on so a failure of an engine-driven pump cannot interrupt fuel flow when there is no time to troubleshoot. The pumps are also used during crossfeed and as a first response to fuel-pressure fluctuation. Verify the specific checklist usage against your airplane's POH."
   },
   {
-    id: "systems-mcq-019", type: "mcq", topic: "systems", ref: "PHAK Ch. 7, AIM 8-1-1", tags: ["flight-review"],
+    id: "systems-mcq-019", type: "mcq", topic: "systems", ref: "PHAK Ch. 7", tags: ["flight-review"],
     q: "At a self-serve pump you draw a fuel sample that is clear and smells like kerosene. The correct identification and action is",
     choices: [
       "It is 100LL that has lost its dye; it is safe to use",
@@ -290,7 +290,7 @@ window.BANK.push(
   {
     id: "systems-card-005", type: "card", topic: "systems", ref: "PHAK Ch. 7", tags: ["pa44", "flight-review"],
     front: "Constant-speed propeller and governor: what controls what",
-    back: "Throttle → manifold pressure (power).\nProp control → governor speeder spring → target RPM.\nGovernor flyweights sense RPM; pilot valve ports oil to/from the hub to change pitch.\nOverspeed → more pitch (bigger bite); underspeed → less pitch.\nSeminole (feathering): oil → low pitch; spring + counterweights → high pitch/feather; loss of oil → feather.\nTypical non-feathering single: oil → high pitch; loss of oil → low pitch (high RPM)."
+    back: "Throttle → manifold pressure (power).\nProp control → governor speeder spring → target RPM.\nGovernor flyweights sense RPM; pilot valve ports oil to/from the hub to change pitch.\nOverspeed → more pitch (bigger bite); underspeed → less pitch.\nSeminole (feathering): oil → low pitch; nitrogen charge + spring (+ counterweights) → high pitch/feather; loss of oil → feather.\nTypical non-feathering single: oil → high pitch; loss of oil → low pitch (high RPM)."
   },
   {
     id: "systems-card-006", type: "card", topic: "systems", ref: "C172S POH Sec. 7", tags: ["c172", "ipc"],
@@ -300,7 +300,7 @@ window.BANK.push(
   {
     id: "systems-card-007", type: "card", topic: "systems", ref: "IFH Ch. 5, C172S POH Sec. 7", tags: ["c172", "ipc"],
     front: "G1000: what AHRS, ADC, and the magnetometer provide, and what fails when each fails",
-    back: "AHRS: attitude, heading (with magnetometer), rate of turn, slip/skid. Failure → red X on attitude/heading; use standby AI and compass.\nADC: airspeed, altitude, VSI, OAT/TAS. Failure → red X on tapes; use standby airspeed/altimeter.\nMagnetometer: heading input to AHRS. Failure → heading flagged; use compass.\nPFD failure → reversionary mode puts flight data on the MFD.\nStandby instruments vary by year (electric standby AI plus pneumatic ASI/altimeter on Nav III, no vacuum system; battery-backed electronic standby on later airplanes); check your airplane."
+    back: "AHRS: attitude, heading (with magnetometer), rate of turn, slip/skid. Failure → red X on attitude/heading; use standby AI and compass.\nADC: airspeed, altitude, VSI, OAT/TAS. Failure → red X on tapes; use standby airspeed/altimeter.\nMagnetometer: heading input to AHRS. Failure → heading flagged; use compass.\nPFD failure → reversionary mode puts flight data on the MFD.\nStandby instruments vary by year (Nav III: vacuum-driven standby AI from one engine-driven vacuum pump, watch for LOW VACUUM / the GYRO flag, plus pitot-static standby ASI and altimeter; some later airplanes: battery-backed electronic standby); check your airplane."
   },
   {
     id: "systems-card-008", type: "card", topic: "systems", ref: "IFH Ch. 5", tags: ["ipc", "flight-review"],

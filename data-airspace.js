@@ -155,7 +155,7 @@ window.BANK.push(
       "Class G airspace within 30 NM of any towered airport"
     ],
     a: 0,
-    exp: "91.225 requires ADS-B Out in Class A, B, and C; within the Mode C veil; within the lateral limits of Class B or C up to 10,000 ft MSL; in Class E at and above 10,000 ft MSL except at and below 2,500 ft AGL; and in Class E over the Gulf of Mexico at and above 3,000 ft MSL within 12 NM of the coast. These mirror the Mode C transponder rule in 91.215. Class D and ordinary low-altitude Class E and G carry no ADS-B requirement."
+    exp: "91.225 requires ADS-B Out in Class A, B, and C; within the Mode C veil; within the lateral limits of Class B or C up to 10,000 ft MSL; in Class E at and above 10,000 ft MSL except at and below 2,500 ft AGL; and in Class E over the Gulf of America (formerly Gulf of Mexico) at and above 3,000 ft MSL within 12 NM of the coast. These mirror the Mode C transponder rule in 91.215. Class D and ordinary low-altitude Class E and G carry no ADS-B requirement."
   },
   {
     id: "airspace-mcq-014", type: "mcq", topic: "airspace", ref: "AIM 3-4-3", tags: ["flight-review", "ipc"],
@@ -230,8 +230,8 @@ window.BANK.push(
     exp: "The solid lines are always on the side where the aircraft must hold; the dashed lines are on the runway side. An aircraft exiting the runway crosses from the dashed side and is not clear of the runway until the entire aircraft is past the holding position marking. The same pattern painted on a runway marks a hold point for LAHSO or for intersecting runways, where you must stop short when instructed."
   },
   {
-    id: "airspace-mcq-020", type: "mcq", topic: "airspace", ref: "AIM 2-3-5; AIM 2-3-8", tags: ["flight-review", "ipc"],
-    q: "What does a yellow 'ladder'-style holding position marking across a taxiway, together with a sign showing a ladder graphic, indicate?",
+    id: "airspace-mcq-020", type: "mcq", topic: "airspace", ref: "AIM 2-3-5; AIM 2-3-8; AIM 2-3-9; AIM 1-1-9", tags: ["flight-review", "ipc"],
+    q: "What does a yellow 'ladder'-style holding position marking across a taxiway, together with a red sign with white 'ILS' lettering, indicate?",
     choices: [
       "A taxiway hold point used only for intersecting taxiways",
       "The boundary between the movement and non-movement areas",
@@ -239,7 +239,7 @@ window.BANK.push(
       "The ILS critical area holding position; hold there when instructed because taxiing beyond it can disturb the localizer or glideslope signal for aircraft on approach"
     ],
     a: 3,
-    exp: "The ILS critical area holding position is marked with a yellow ladder-shaped marking and a sign with a ladder graphic. When the ILS is in use and weather is below a prescribed ceiling and visibility (typically 800 ft/2 SM), ATC will instruct you to hold short of the ILS critical area, and you must read it back. Beyond it, the aircraft's structure can distort the localizer or glideslope. The boundary sign on the back has a ladder graphic and tells you when you are clear of the critical area."
+    exp: "The ILS critical area holding position is marked with a yellow ladder-shaped pavement marking and a mandatory instruction sign (white 'ILS' on a red background). When the ILS is in use and weather is below a prescribed ceiling and visibility (typically 800 ft/2 SM), ATC will instruct you to hold short of the ILS critical area, and you must read it back. Beyond it, the aircraft's structure can distort the localizer or glideslope. The separate ILS critical area boundary sign (yellow background with a black ladder graphic), seen when taxiing away from the runway, tells you when you are clear of the critical area."
   },
   {
     id: "airspace-mcq-021", type: "mcq", topic: "airspace", ref: "AIM 2-3-6", tags: ["flight-review"],
@@ -263,10 +263,10 @@ window.BANK.push(
       "The displaced threshold area may be used for landing in an emergency only; the chevroned area may be used for takeoff"
     ],
     a: 2,
-    exp: "A displaced threshold moves the landing point down the runway, usually for obstacle clearance on approach; the pavement before it is full-strength and is available for taxi, takeoff, and rollout from the opposite direction, marked with white arrows leading to a demarcation bar. Yellow chevrons mark a blast pad or stopway that is not load-bearing for normal use and is unusable except as an emergency overrun. Demarcation bars (yellow) separate a displaced threshold from a blast pad or taxiway that precedes it."
+    exp: "A displaced threshold moves the landing point down the runway, usually for obstacle clearance on approach; the pavement before it is full-strength and is available for taxi, takeoff, and rollout from the opposite direction, marked with white arrows leading to a 10-ft-wide white threshold bar. Yellow chevrons mark a blast pad or stopway that is not load-bearing for normal use and is unusable except as an emergency overrun. A yellow demarcation bar separates a runway with a displaced threshold from a blast pad, stopway, or taxiway that precedes it."
   },
   {
-    id: "airspace-mcq-023", type: "mcq", topic: "airspace", ref: "AIM 2-1-6; AIM 2-1-11", tags: ["flight-review", "atp"],
+    id: "airspace-mcq-023", type: "mcq", topic: "airspace", ref: "AIM 2-1-6; AIM 2-1-10", tags: ["flight-review", "atp"],
     q: "While taxiing toward a runway crossing at a large airport, you see red in-pavement lights illuminate ahead of you at the runway edge. Tower has just cleared you to cross. What should you do?",
     choices: [
       "Continue crossing, because an ATC clearance always overrides automated lighting",
@@ -275,7 +275,7 @@ window.BANK.push(
       "Stop only if the lights are flashing; steady red means proceed with caution"
     ],
     a: 1,
-    exp: "Runway Status Lights (RWSL) operate automatically from surveillance data, independent of ATC. Red RELs at a taxiway/runway intersection mean it is unsafe to enter or cross; red Takeoff Hold Lights (THLs) on the runway mean unsafe to depart. The AIM directs pilots never to cross or take off over illuminated red lights even with a clearance, and to notify ATC. Lead-on/lead-off taxiway centerline lights alternating green and yellow, by contrast, simply warn you are within the runway environment or ILS critical area."
+    exp: "Runway Status Lights (RWSL) operate automatically from surveillance data, independent of ATC. Red RELs at a taxiway/runway intersection mean it is unsafe to enter or cross; red Takeoff Hold Lights (THLs) on the runway mean unsafe to depart. The AIM directs pilots never to cross or take off over illuminated red lights even with a clearance, and to contact ATC to resolve the conflict. Lead-on/lead-off taxiway centerline lights alternating green and yellow, by contrast, simply warn you are within the runway environment or ILS critical area."
   },
   {
     id: "airspace-mcq-024", type: "mcq", topic: "airspace", ref: "AIM 4-3-18; AIM 4-4-7", tags: ["flight-review", "atp"],
@@ -290,7 +290,7 @@ window.BANK.push(
     exp: "The AIM requires pilots to read back all runway assignments and all hold-short instructions with the runway designator and callsign, and controllers are required to obtain that readback. Line up and wait, cross runway, and takeoff clearances should also be read back with the runway. A full readback catches hearback errors, which are a leading cause of runway incursions. If any instruction is unclear, ask; never guess which runway or taxiway was meant."
   },
   {
-    id: "airspace-mcq-025", type: "mcq", topic: "airspace", ref: "AIM 2-1-10", tags: ["flight-review"],
+    id: "airspace-mcq-025", type: "mcq", topic: "airspace", ref: "AIM 2-1-9", tags: ["flight-review"],
     q: "The rotating beacon at a Class D airport is operating during the day. What does this generally indicate?",
     choices: [
       "The ground visibility is less than 3 SM and/or the ceiling is less than 1,000 ft, so a Special VFR or IFR clearance is required to operate in the surface area",
@@ -302,7 +302,7 @@ window.BANK.push(
     exp: "In Class B, C, D, and E surface areas, daytime beacon operation often indicates the weather is below basic VFR minimums (ground visibility less than 3 SM and/or ceiling less than 1,000 ft), meaning an ATC clearance under 91.157 Special VFR is needed. The AIM is careful to say there is no regulatory requirement for daytime operation, so the beacon is a hint, not a weather report: confirm with ATIS, METAR, or the tower. Beacon colors: white/green civil land airport, white/yellow water, white/green/yellow heliport, two white flashes alternating with green for military."
   },
   {
-    id: "airspace-mcq-026", type: "mcq", topic: "airspace", ref: "AIM 2-1-9", tags: ["flight-review"],
+    id: "airspace-mcq-026", type: "mcq", topic: "airspace", ref: "AIM 2-1-8", tags: ["flight-review"],
     q: "To turn on pilot-controlled lighting and select high intensity, what do you do?",
     choices: [
       "Key the microphone 3 times within 5 seconds on the CTAF",
@@ -369,17 +369,17 @@ window.BANK.push(
   {
     id: "airspace-card-004", type: "card", topic: "airspace", ref: "AIM 4-1-9; AIM 4-1-11", tags: ["flight-review"],
     front: "CTAF, UNICOM, and MULTICOM: what are they and what frequency is MULTICOM?",
-    back: "CTAF = Common Traffic Advisory Frequency: whatever frequency is designated for self-announcing at an airport without an operating tower (may be the UNICOM, MULTICOM, FSS, or part-time tower frequency). Identified by the solid blue circle with a 'C' on the chart.\nUNICOM = non-government air/ground station (FBO) providing airport info (fuel, wind, runway in use); common UNICOM frequencies 122.7, 122.725, 122.8, 122.975, 123.0, 123.05, 123.075.\nMULTICOM = 122.9, used as CTAF where there is no tower, FSS, or UNICOM.\nSelf-announce position within 10 miles inbound, entering downwind, base, final, exiting runway; when departing, before taxi and before takeoff."
+    back: "CTAF = Common Traffic Advisory Frequency: whatever frequency is designated for self-announcing at an airport without an operating tower (may be the UNICOM, MULTICOM, FSS, or part-time tower frequency). Identified on the sectional by a 'C' in a solid circle next to the frequency.\nUNICOM = non-government air/ground station (FBO) providing airport info (fuel, wind, runway in use); common UNICOM frequencies 122.7, 122.725, 122.8, 122.975, 123.0, 123.05, 123.075.\nMULTICOM = 122.9, used as CTAF where there is no tower, FSS, or UNICOM.\nSelf-announce position within 10 miles inbound, entering downwind, base, final, exiting runway; when departing, before taxi and before takeoff."
   },
   {
-    id: "airspace-card-005", type: "card", topic: "airspace", ref: "AIM 4-1-15; AIM 5-1-3", tags: ["flight-review"],
+    id: "airspace-card-005", type: "card", topic: "airspace", ref: "AIM 4-1-15", tags: ["flight-review"],
     front: "VFR flight following: what is it, what does ATC provide, and what are its limits?",
     back: "Radar traffic information service for VFR aircraft, requested from approach control or center (\"request flight following\") and provided on a workload-permitting basis.\nATC provides traffic advisories, safety alerts, and will help with airspace (and usually coordinates Class B/C/D entry), but the pilot remains responsible for see-and-avoid, terrain, weather, and airspace compliance unless explicitly cleared.\nATC may terminate it any time (\"radar service terminated, squawk VFR\"). Note that flight following is NOT a Class B clearance; you still need to hear \"cleared into the Class Bravo.\""
   },
   {
     id: "airspace-card-006", type: "card", topic: "airspace", ref: "AIM 5-1-3", tags: ["flight-review", "ipc"],
     front: "NOTAM types and where to get them.",
-    back: "NOTAM (D): distant; all navaids in the NAS, public-use airports, and seaplane bases listed in the Chart Supplement (runway/taxiway closures, lighting outages, obstructions, airspace). Keyworded (RWY, TWY, APRON, NAV, COM, SVC, OBST, AIRSPACE, ODP, SID, STAR, etc.)\nFDC NOTAMs: regulatory in nature; amendments to instrument approach procedures and charts, and TFRs (also Special Notices)\nPointer NOTAMs point to another NOTAM; SAA NOTAMs for special activity airspace; Military NOTAMs for military airfields; International NOTAMs\nSources: FAA NOTAM Search (notams.aim.faa.gov), FSS briefing (1-800-WX-BRIEF / 1800wxbrief.com), EFB briefings, and the FAA Domestic Notices and International Notices web pages (which replaced the NTAP in 2020). 91.103 requires familiarity with all available information, which includes NOTAMs."
+    back: "NOTAM (D): distant; all navaids in the NAS, public-use airports, and seaplane bases listed in the Chart Supplement (runway/taxiway closures, lighting outages, obstructions, airspace). Keyworded (RWY, TWY, APRON, NAV, COM, SVC, OBST, AIRSPACE, ODP, SID, STAR, etc.)\nFDC NOTAMs: regulatory in nature; amendments to instrument approach procedures and charts, and TFRs (also Special Notices)\nPointer NOTAMs point to another NOTAM (e.g., a TFR); special use airspace (SUA) activations outside published times are issued as NOTAM (D)s; Military NOTAMs for military airfields; International NOTAMs (ICAO format)\nSources: FAA NOTAM Search (notams.aim.faa.gov), FSS briefing (1-800-WX-BRIEF / 1800wxbrief.com), EFB briefings, and the FAA Domestic Notices and International Notices web pages (which replaced the NTAP in 2020). 91.103 requires familiarity with all available information, which includes NOTAMs."
   },
   {
     id: "airspace-card-007", type: "card", topic: "airspace", ref: "AIM 2-3-3; AIM 4-3-4", tags: ["flight-review"],
@@ -387,7 +387,7 @@ window.BANK.push(
     back: "Runway number = magnetic azimuth of the runway centerline rounded to the nearest 10 degrees with the last zero dropped (e.g., 268 degrees magnetic = Runway 27). Parallel runways add L/C/R. Numbers change over time as magnetic variation drifts.\nWind sock (cone): wind blows into the large end, so the small end points downwind; land toward the large end (into the wind). A fully extended sock indicates roughly 15 kt or more.\nTetrahedron: small end points in the direction of landing; it may be manually locked to show the runway in use, so do not rely on it for wind. Disregard it when a tower is operating.\nSegmented circle: contains the wind indicator plus landing strip indicators and L-shaped traffic pattern indicators; the short leg shows the base leg and tells you whether the pattern is left or right for each runway."
   },
   {
-    id: "airspace-card-008", type: "card", topic: "airspace", ref: "AIM 5-1-4; AIM 5-1-14", tags: ["flight-review"],
+    id: "airspace-card-008", type: "card", topic: "airspace", ref: "AIM 5-1-5; AIM 5-1-14", tags: ["flight-review"],
     front: "VFR flight plans: how are they activated and closed, and what happens if you forget?",
     back: "File with FSS (1800wxbrief.com, phone, or EFB). A VFR flight plan is NOT automatically activated: open it with FSS after departure (radio or phone). It is also not automatically closed on landing: close it with FSS by phone or radio (a tower does not close VFR flight plans unless you ask and they agree).\nIf not closed within 30 minutes after the ETA, FSS begins search procedures (information requests to the destination, then alerting Search and Rescue). Update your ETA with FSS if you will be more than 30 minutes late.\nA DVFR flight plan is required to penetrate an ADIZ."
   },
@@ -397,7 +397,7 @@ window.BANK.push(
     back: "Class A: VFR not permitted\nClass B: 3 SM / clear of clouds\nClass C, D, and E below 10,000 MSL: 3 SM / 500 below, 1,000 above, 2,000 horizontal\nClass E at or above 10,000 MSL: 5 SM / 1,000 below, 1,000 above, 1 SM horizontal\nClass G at or below 1,200 AGL: day 1 SM clear of clouds; night 3 SM, 500/1,000/2,000\nClass G above 1,200 AGL but below 10,000 MSL: day 1 SM, night 3 SM; 500/1,000/2,000\nClass G above 1,200 AGL and at or above 10,000 MSL: 5 SM / 1,000/1,000/1 SM\nSurface areas: no VFR beneath a ceiling below 1,000 ft; takeoff/landing requires 3 SM ground visibility (or SVFR)"
   },
   {
-    id: "airspace-card-010", type: "card", topic: "airspace", ref: "AIM 5-6-1; 14 CFR Part 99; AIM 3-5-3", tags: ["flight-review"],
+    id: "airspace-card-010", type: "card", topic: "airspace", ref: "AIM 5-6-4; 14 CFR Part 99; AIM 3-5-3", tags: ["flight-review"],
     front: "ADIZ and TFR basics: what do you need to penetrate an ADIZ, and how do you learn about TFRs?",
     back: "ADIZ (Air Defense Identification Zone): a flight plan is required (IFR, or DVFR for VFR), two-way radio, an operating transponder with altitude reporting, and position reports, with the ADIZ penetration time and point reported to ATC or FSS; significant deviations from the filed estimate or route must be reported. Applies to the U.S. coastal/contiguous ADIZ and the Alaska ADIZ.\nTFRs are issued as FDC NOTAMs under 91.137-91.145 (disaster/hazard areas, VIP movement under 91.141, stadium/sporting events under 99.7 special security instructions, space launches, etc.). Get them from the FSS briefing, tfr.faa.gov, and EFB overlays; a stadium TFR (3 NM / 3,000 ft AGL, one hour before to one hour after a major sporting event) is a standing NOTAM that does not show up as a separate TFR on many apps."
   },
@@ -425,7 +425,7 @@ window.BANK.push(
       "Accept the clearance and land on the first few hundred feet of the runway at minimum airspeed to ensure stopping"
     ],
     a: 1,
-    exp: "LAHSO is pilot-elected and the AIM expects the PIC to decline whenever it would compromise safety; POH landing distances assume a dry, level runway, ideal technique, and maximum braking, and wet pavement at night with a possible tailwind component can easily add 50 percent or more. The LAHSO program itself is designed for dry runways and basic VFR conditions, and a go-around is not an acceptable substitute for a decision made before the clearance is accepted. Declining does not require a reason, though a brief one helps ATC; it will cost a few minutes of sequencing and nothing else."
+    exp: "LAHSO is pilot-elected and the AIM expects the PIC to decline whenever it would compromise safety; POH landing distances assume a dry, level runway, ideal technique, and maximum braking, and wet pavement at night with a possible tailwind component can easily add 50 percent or more. ATC issues LAHSO only with at least a 1,000 ft ceiling and 3 SM visibility, the PIC is expected to check landing performance against the published available landing distance for the actual conditions, and a go-around is not an acceptable substitute for a decision made before the clearance is accepted. Declining does not require a reason, though a brief one helps ATC; it will cost a few minutes of sequencing and nothing else."
   },
   {
     id: "airspace-scn-003", type: "scenario", topic: "airspace", ref: "AIM Ch. 7 Sec. 4 (Wake Turbulence)", tags: ["flight-review", "c172"],
@@ -437,7 +437,7 @@ window.BANK.push(
       "Decline and ask for at least 3 minutes, since a 2-minute wait is required by regulation for a small aircraft behind a large jet"
     ],
     a: 1,
-    exp: "Wingtip vortices begin at rotation, sink at 300-500 fpm, and drift with the wind; a light quartering tailwind is the worst case because it keeps the upwind vortex on the runway and pushes it toward your rotation point. The correct technique behind a departing large aircraft is to rotate before its rotation point and climb above its flight path while staying upwind, which in a 172 behind a 737 is often impossible, in which case the right answer is to tell tower you will wait. When a pilot accepts a takeoff clearance with a wake turbulence advisory, the pilot has accepted responsibility for separation; ATC applies mandatory time intervals (2 or 3 minutes) only in specific cases such as departures behind a heavy or intersection departures behind a large aircraft; a 737 is a large aircraft departing full length ahead of you, so no interval is required and it is up to you to request more time."
+    exp: "Wingtip vortices begin at rotation, sink at several hundred feet per minute, and drift with the wind; a light quartering tailwind is the worst case because it keeps the upwind vortex on the runway and pushes it toward your rotation point. The correct technique behind a departing large aircraft is to rotate before its rotation point and climb above its flight path while staying upwind, which in a 172 behind a 737 is often impossible, in which case the right answer is to tell tower you will wait. When a pilot accepts a takeoff clearance with a wake turbulence advisory, the pilot has accepted responsibility for separation; ATC applies mandatory time intervals (2 or 3 minutes) only in specific cases such as departures behind a heavy or intersection departures behind a large aircraft; a 737 is a large aircraft departing full length ahead of you, so no interval is required and it is up to you to request more time."
   },
 
   // ───────────────────────── ORAL ─────────────────────────
@@ -456,7 +456,7 @@ window.BANK.push(
   {
     id: "airspace-oral-002", type: "oral", topic: "airspace", ref: "AIM 3-2-4; 3-2-5; 14 CFR 91.129; 91.130", tags: ["flight-review", "cfi"],
     q: "Compare Class C and Class D: dimensions, equipment, and exactly what it takes to legally enter each.",
-    answer: "Class C is normally a 5 NM core from the surface to 4,000 ft above the airport and a 10 NM shelf from 1,200 to 4,000 ft above the airport, with a 20 NM outer area where services are available but nothing is required. Class D is roughly a 4 NM radius from the surface to 2,500 ft above the airport. Both require only that two-way radio communications be established before entry and maintained while inside. Communications are established when the controller responds with my callsign, even if it is only \"Cessna 123AB, standby\"; a reply without my callsign does not count. Class C additionally requires a transponder with altitude reporting and ADS-B Out; Class D has no equipment requirement beyond the radio. Both have 3 SM and 500/1,000/2,000 VFR minimums, and within 4 NM of the primary airport at or below 2,500 ft AGL the speed limit is 200 KIAS.",
+    answer: "Class C is normally a 5 NM core from the surface to 4,000 ft above the airport and a 10 NM shelf from 1,200 to 4,000 ft above the airport, with a 20 NM outer area where services are available but nothing is required. Class D is individually tailored, commonly about a 4 NM radius, from the surface to 2,500 ft above the airport. Both require only that two-way radio communications be established before entry and maintained while inside. Communications are established when the controller responds with my callsign, even if it is only \"Cessna 123AB, standby\"; a reply without my callsign does not count. Class C additionally requires a transponder with altitude reporting and ADS-B Out; Class D has no equipment requirement beyond the radio. Both have 3 SM and 500/1,000/2,000 VFR minimums, and within 4 NM of the primary airport at or below 2,500 ft AGL the speed limit is 200 KIAS.",
     points: [
       "Class C: 5 NM core to 4,000 ft above airport, 10 NM shelf 1,200-4,000; Class D: ~4 NM to 2,500 ft above airport",
       "Entry for both: two-way radio communications established (callsign used by ATC)",
@@ -466,19 +466,19 @@ window.BANK.push(
     ]
   },
   {
-    id: "airspace-oral-003", type: "oral", topic: "airspace", ref: "AIM 3-4-1 through 3-4-8; AIM 3-5-3", tags: ["flight-review", "cfi"],
+    id: "airspace-oral-003", type: "oral", topic: "airspace", ref: "AIM 3-4-1 through 3-4-9; AIM 3-5-3", tags: ["flight-review", "cfi"],
     q: "Name the types of special use airspace and tell me which ones you may fly through VFR, which require permission, and how you find out whether they are active.",
-    answer: "Prohibited areas are closed to all flight for national security reasons. Restricted areas contain hazards such as live fire; when active I need authorization from the using or controlling agency, and IFR flights are routed around unless ATC confirms the area is cold. Warning areas start 3 NM offshore and contain similar hazards, but because they may lie in international airspace entry is not prohibited, so I treat them like restricted areas. MOAs separate military training from IFR traffic; VFR flight is allowed but I should contact the controlling agency or FSS and exercise extreme caution. Alert areas simply warn of high-volume training or unusual activity with no restriction. Controlled firing areas are not charted because activity stops when aircraft are detected, and National Security Areas are voluntary avoidance. Times, altitudes, and the controlling agency are printed in the chart margin, and real-time status comes from FSS, the controlling agency, ATC with flight following, and SAA NOTAMs on sua.faa.gov. TFRs are separate, issued as FDC NOTAMs, and must be checked on every flight.",
+    answer: "Prohibited areas are closed to all flight for national security reasons. Restricted areas contain hazards such as live fire; when active I need authorization from the using or controlling agency, and IFR flights are routed around unless ATC confirms the area is cold. Warning areas start 3 NM offshore and contain similar hazards, but because they may lie in international airspace entry is not prohibited, so I treat them like restricted areas. MOAs separate military training from IFR traffic; VFR flight is allowed but I should contact the controlling agency or FSS and exercise extreme caution. Alert areas simply warn of high-volume training or unusual activity with no restriction. Controlled firing areas are not charted because activity stops when aircraft are detected, and National Security Areas are voluntary avoidance. Times, altitudes, and the controlling agency are printed in the chart margin, and real-time status comes from FSS, the controlling agency, ATC with flight following, NOTAMs for SUA activated outside its published times, and the FAA SUA website (sua.faa.gov). TFRs are separate, issued as FDC NOTAMs, and must be checked on every flight.",
     points: [
       "Prohibited: no entry; Restricted: permission when active, ATC routes IFR around",
       "Warning areas: 3 NM offshore, hazardous, entry not legally prohibited",
       "MOA: VFR permitted with caution; Alert: no restriction; CFA: uncharted; NSA: voluntary avoidance",
-      "Status from chart margin, FSS, controlling agency, ATC, SAA NOTAMs",
+      "Status from chart margin, FSS, controlling agency, ATC, SUA NOTAMs/FAA SUA website",
       "TFRs are FDC NOTAMs; check every flight"
     ]
   },
   {
-    id: "airspace-oral-004", type: "oral", topic: "airspace", ref: "AIM 2-3-5; AIM 4-3-18; AIM 4-3-20; AC 91-73", tags: ["flight-review", "atp", "cfi"],
+    id: "airspace-oral-004", type: "oral", topic: "airspace", ref: "AIM 2-3-5; AIM 4-3-18; AIM 4-3-21; AC 91-73", tags: ["flight-review", "atp", "cfi"],
     q: "What do you do, as a matter of personal procedure, to avoid a runway incursion at an unfamiliar airport?",
     answer: "I start on the ground with the airport diagram out and the hot spots identified, write down the taxi clearance, and read it back in full with every runway assignment, hold-short instruction, and crossing. I taxi with the diagram oriented to my heading, confirm each sign and marking against the clearance, and treat any confusion as a reason to stop and ask rather than continue. I never cross a runway holding position marking (solid lines on my side) or illuminated red runway status lights without an explicit clearance, even if I think I was cleared. After landing I keep rolling until the entire airplane is past the holding position marking and only then stop, finish the after-landing checklist, and switch to ground. I keep the cockpit sterile during taxi, with lights on when crossing or entering runways so I am visible. If I lose situational awareness, I stop, tell ATC where I think I am, and ask for progressive taxi.",
     points: [
@@ -490,7 +490,7 @@ window.BANK.push(
     ]
   },
   {
-    id: "airspace-oral-005", type: "oral", topic: "airspace", ref: "14 CFR 91.157; AIM 2-1-10; AIM 4-4-6", tags: ["flight-review", "ipc", "cfi"],
+    id: "airspace-oral-005", type: "oral", topic: "airspace", ref: "14 CFR 91.157; AIM 2-1-9; AIM 4-4-6", tags: ["flight-review", "ipc", "cfi"],
     q: "You arrive at a Class D airport in the afternoon and notice the beacon is on. Explain what that tells you and what your options are.",
     answer: "A beacon running during daylight hours in a Class B, C, D, or E surface area generally means the ground visibility is below 3 SM and/or the ceiling is below 1,000 ft, so the field is IFR. The AIM is careful to say there is no regulatory requirement for daytime beacon operation, so I confirm with the ATIS or ASOS rather than assuming. If the field is below basic VFR, I cannot enter the surface area VFR; my options are to divert, hold outside the surface area in VFR conditions, request a Special VFR clearance (at least 1 SM visibility and clear of clouds, ATC permitting, and at night only if I am instrument rated and current in an IFR-equipped airplane), or pick up an IFR clearance if I am instrument current. Special VFR is issued only if it does not delay IFR traffic and is not available to fixed-wing aircraft at some Class B airports.",
     points: [
@@ -504,10 +504,10 @@ window.BANK.push(
   {
     id: "airspace-oral-006", type: "oral", topic: "airspace", ref: "AIM Ch. 7 Sec. 4 (Wake Turbulence)", tags: ["flight-review", "cfi"],
     q: "Explain how wingtip vortices behave and the techniques you use to avoid them on takeoff and landing behind a large aircraft.",
-    answer: "Vortices are generated whenever the wing is producing lift, so from rotation to touchdown; they are strongest when the generating aircraft is heavy, clean, and slow. They sink at 300-500 fpm and level off roughly 500 to 900 ft below the flight path, and in a no-wind condition they spread laterally at about 2-3 kt; a 1-5 kt crosswind component can hold the upwind vortex on the runway and drift the downwind one onto a parallel runway, and a light quartering tailwind is the worst case because it moves the vortices toward the touchdown or rotation zone. Landing behind a large aircraft, I stay at or above its flight path and land beyond its touchdown point; landing behind a departing aircraft, I land well before its rotation point. Departing behind a departing large aircraft, I rotate before its rotation point and climb above and upwind of its path, or wait. Departing behind a landing aircraft, I rotate beyond its touchdown point. In the en route environment I avoid flying directly below and behind a heavy, and ATC applies extra separation such as 2- or 3-minute departure intervals behind heavies or for intersection departures behind large aircraft, but once I accept a clearance with a wake turbulence advisory the avoidance is my responsibility.",
+    answer: "Vortices are generated whenever the wing is producing lift, so from rotation to touchdown; they are strongest when the generating aircraft is heavy, clean, and slow. They sink at several hundred feet per minute, and once within about 100-200 ft of the ground they move laterally at about 2-3 kt in calm wind; a 1-5 kt crosswind component can hold the upwind vortex on the runway and drift the downwind one onto a parallel runway, and a light quartering tailwind is the worst case because it moves the vortices toward the touchdown or rotation zone. Landing behind a large aircraft, I stay at or above its flight path and land beyond its touchdown point; landing behind a departing aircraft, I land well before its rotation point. Departing behind a departing large aircraft, I rotate before its rotation point and climb above and upwind of its path, or wait. Departing behind a landing aircraft, I rotate beyond its touchdown point. In the en route environment I avoid flying directly below and behind a heavy, and ATC applies extra separation such as 2- or 3-minute departure intervals behind heavies or for intersection departures behind large aircraft, but once I accept a clearance with a wake turbulence advisory the avoidance is my responsibility.",
     points: [
       "Generated from rotation to touchdown; worst when heavy, clean, slow",
-      "Sink 300-500 fpm, level off 500-900 ft below; light quartering tailwind is worst case",
+      "Sink several hundred fpm; near the ground spread laterally at 2-3 kt; light quartering tailwind is worst case",
       "Landing: stay above the flight path, land beyond their touchdown point",
       "Takeoff: rotate before their rotation point, climb above and upwind; or wait",
       "Pilot responsible once accepting clearance with advisory; can request more time"

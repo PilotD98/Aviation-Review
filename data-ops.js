@@ -38,7 +38,7 @@ window.BANK.push(
     exp: "Private carriage is carriage for one or a few selected customers, generally under long-term contracts, with no holding out to the public. AC 120-12A notes that operations for as few as three customers have been found to be private carriage, while serving 18 to 24 customers has been found to be common carriage. Holding out through a broker or agent, or by a reputation for taking everyone referred, is still holding out even without paid advertising."
   },
   {
-    id: "ops-mcq-004", type: "mcq", topic: "ops", ref: "14 CFR 119.3, 119.21", tags: ["part135"],
+    id: "ops-mcq-004", type: "mcq", topic: "ops", ref: "14 CFR 110.2, 119.21", tags: ["part135"],
     q: "A company flies scheduled passenger service with a 9-seat, non-turbojet airplane, 6 round trips per week on a published schedule between two points. Under Part 119 this is a:",
     choices: [
       "Domestic operation, conducted under Part 121",
@@ -47,7 +47,7 @@ window.BANK.push(
       "Supplemental operation, conducted under Part 121"
     ],
     a: 1,
-    exp: "119.3 defines a commuter operation as scheduled passenger-carrying service with at least five round trips per week on at least one route, in non-turbojet airplanes with 9 or fewer passenger seats and 7,500 lb or less payload (or rotorcraft). 119.21 sends commuter and on-demand operations to Part 135. The same schedule in a turbojet, or in an airplane with more than 9 passenger seats, would be a domestic operation under Part 121. Scheduled service with fewer than five round trips per week falls under the on-demand definition."
+    exp: "14 CFR 110.2 (where the former 119.3 definitions now live) defines a commuter operation as scheduled passenger-carrying service with at least five round trips per week on at least one route, in non-turbojet airplanes with 9 or fewer passenger seats and 7,500 lb or less payload (or rotorcraft). 119.21 sends commuter and on-demand operations to Part 135. The same schedule in a turbojet, or in an airplane with more than 9 passenger seats, would be a domestic operation under Part 121. Scheduled service with fewer than five round trips per week falls under the on-demand definition."
   },
   {
     id: "ops-mcq-005", type: "mcq", topic: "ops", ref: "14 CFR 135.243(c)", tags: ["part135"],
@@ -59,7 +59,7 @@ window.BANK.push(
       "1,500 hours total, 500 cross-country, 100 night, 75 hours instrument, and an ATP certificate"
     ],
     a: 2,
-    exp: "135.243(c) requires a commercial certificate with appropriate category/class ratings and instrument rating, plus 1,200 hours total, 500 cross-country, 100 night, and 75 hours of actual or simulated instrument time of which at least 50 hours were in actual flight. The 500/100/25 numbers are the VFR PIC minimums of 135.243(b). The 1,500-hour ATP minimum applies only when the aircraft or operation requires an ATP under 135.243(a)."
+    exp: "135.243(c) requires a commercial certificate with appropriate category/class ratings and instrument rating, plus 1,200 hours total, 500 cross-country, 100 night, and 75 hours of actual or simulated instrument time of which at least 50 hours were in actual flight. The 500-hour figures are the VFR PIC minimums of 135.243(b): 500 hours total including 100 cross-country, 25 of which were at night. The 1,500-hour ATP minimum applies only when the aircraft or operation requires an ATP under 135.243(a)."
   },
   {
     id: "ops-mcq-006", type: "mcq", topic: "ops", ref: "14 CFR 135.243(a)", tags: ["part135", "atp"],
@@ -143,7 +143,7 @@ window.BANK.push(
       "Smoking, use of seat belts, seat backs upright, location and means of opening exits, location of survival equipment, and, if applicable, ditching/flotation and normal and emergency use of oxygen"
     ],
     a: 3,
-    exp: "135.117(a) lists the required items: smoking; use of seat belts including how to fasten and unfasten them; placement of seat backs upright for takeoff and landing; location and means of opening the passenger entry door and emergency exits; location of survival equipment; ditching procedures and use of flotation equipment for extended overwater operations; normal and emergency use of oxygen when required; and location and operation of fire extinguishers. The briefing may be given by the PIC or another crewmember, may be supplemented by printed cards, and persons needing assistance must be briefed individually."
+    exp: "135.117(a) lists the required items: smoking; use of seat belts including how to fasten and unfasten them; placement of seat backs upright for takeoff and landing; location and means of opening the passenger entry door and emergency exits; location of survival equipment; ditching procedures and use of flotation equipment for extended overwater operations; normal and emergency use of oxygen when required; and location and operation of fire extinguishers. The oxygen item applies to flights above 12,000 ft MSL. The briefing may be given by the PIC or another crewmember, must be supplemented by printed cards carried aboard, and persons needing assistance must be briefed individually."
   },
   {
     id: "ops-mcq-013", type: "mcq", topic: "ops", ref: "14 CFR 135.203(a)", tags: ["part135"],
@@ -206,7 +206,7 @@ window.BANK.push(
     exp: "135.225(a) and (c) prohibit beginning an approach, or the final approach segment, unless the latest weather from an approved reporting facility is at or above minimums. 135.225(d) then allows a pilot who has already begun the final approach segment (for example, past the FAF on an ILS) and later receives a below-minimum report to continue to MDA or DA/DH and land if the actual conditions there meet the minimums. This is the Part 135 analogue of 121.651(c). Note 135.225(e) also adds 100 feet and 1/2 mile to the minimums for a turbine-airplane PIC with fewer than 100 hours PIC in that type."
   },
   {
-    id: "ops-mcq-018", type: "mcq", topic: "ops", ref: "14 CFR 135.227(a),(b)", tags: ["part135"],
+    id: "ops-mcq-018", type: "mcq", topic: "ops", ref: "14 CFR 135.227(a),(c),(e)", tags: ["part135"],
     q: "Preflighting a Part 135 airplane on a cold morning, you find a thin, smooth layer of frost on the wings. Under 135.227 you may:",
     choices: [
       "Take off if the frost has been polished smooth",
@@ -215,7 +215,7 @@ window.BANK.push(
       "Take off after confirming the frost is only on the upper wing surface"
     ],
     a: 2,
-    exp: "135.227(a) prohibits takeoff with frost, ice, or snow adhering to any rotor blade, propeller, windshield, stabilizing or control surface, powerplant installation, or airspeed/altimeter/rate-of-climb/attitude instrument system, or wing. The FAA removed the 'polished frost' exception from Parts 125 and 135 (and 91.527) in 2009 because even thin roughness can cut lift and raise stall speed significantly. The remaining narrow exception is frost under the wing in the area of the fuel tanks if authorized by the FAA. 135.227(b) separately prohibits flight into known or forecast light or moderate icing unless the aircraft has functioning de-ice or anti-ice equipment protecting each propeller, windshield, wing, stabilizing or control surface, and each pitot-static and attitude system; (c) prohibits flight into known or forecast severe icing."
+    exp: "135.227(a) prohibits takeoff with frost, ice, or snow adhering to any rotor blade, propeller, windshield, stabilizing or control surface, powerplant installation, or airspeed/altimeter/rate-of-climb/attitude instrument system, or wing. The FAA removed the 'polished frost' exception from Parts 125 and 135 (and 91.527) by a final rule published in December 2009 and effective 1 February 2010, because even thin roughness can cut lift and raise stall speed significantly. The remaining narrow exception is frost under the wing in the area of the fuel tanks if authorized by the FAA. 135.227(c) separately prohibits IFR flight into known or forecast light or moderate icing (or VFR flight into known light or moderate icing) unless the aircraft has functioning de-ice or anti-ice equipment protecting each rotor blade, propeller, windshield, wing, stabilizing or control surface, and each airspeed, altimeter, rate-of-climb, or flight attitude instrument system; 135.227(e) prohibits flight into known or forecast severe icing unless the airplane meets the Appendix A section 34 or transport-category icing certification provisions. (135.227(b) is the ground-icing pretakeoff contamination check rule.)"
   },
   {
     id: "ops-mcq-019", type: "mcq", topic: "ops", ref: "14 CFR 91.175(f)", tags: ["part135", "atp"],
@@ -231,15 +231,15 @@ window.BANK.push(
   },
   {
     id: "ops-mcq-020", type: "mcq", topic: "ops", ref: "14 CFR 121.645(b)", tags: ["atp"],
-    q: "Minimum fuel for a turbine-powered airplane in a Part 121 flag operation (alternate required):",
+    q: "Minimum fuel for a turbojet airplane in a Part 121 flag operation outside the 48 contiguous states (alternate required):",
     choices: [
       "Fuel to the destination, then to the most distant alternate, then 45 minutes at normal cruise",
       "Fuel to the destination, then to the alternate, then 45 minutes holding",
       "Fuel to the destination plus 15 percent of total trip fuel, then to the alternate",
-      "Fuel to fly to and land at the destination, then 10 percent of the total time required to fly from departure to destination, then to the alternate, then 30 minutes holding at 1,500 feet above the alternate in standard temperature"
+      "Fuel to fly to and land at the destination, then 10 percent of the total time required to fly from departure to destination, then to the most distant alternate, then 30 minutes holding at 1,500 feet above the alternate in standard temperature"
     ],
     a: 3,
-    exp: "121.645(b) applies to turbine-engine-powered airplanes in flag and supplemental operations: destination fuel, plus 10 percent of the total time from takeoff to landing at the destination, plus fuel to the alternate, plus 30 minutes holding at 1,500 feet above the alternate airport in standard temperature. The 'most distant alternate plus 45 minutes' formula is 121.639, the domestic rule. Reciprocating-engine flag airplanes use 121.641."
+    exp: "121.645(b) applies to turbine-engine-powered airplanes other than turbopropeller airplanes in flag and supplemental operations outside the 48 contiguous states and D.C.: fuel to fly to and land at the destination, plus 10 percent of the total time from departure to landing at the destination, plus fuel to fly to and land at the most distant alternate on the release, plus 30 minutes at holding speed at 1,500 feet above the alternate airport in standard temperature. The 'most distant alternate plus 45 minutes at normal cruise' formula is 121.639, the domestic rule (which 121.645(a) also allows for flag operations within the 48 contiguous states). Nonturbine and turbopropeller flag airplanes use 121.641."
   },
   {
     id: "ops-mcq-021", type: "mcq", topic: "ops", ref: "14 CFR 121.533, 121.593, 121.663", tags: ["atp"],
@@ -263,7 +263,7 @@ window.BANK.push(
       "A commercial certificate with 1,500 hours total time and a type rating"
     ],
     a: 1,
-    exp: "Since the 2013 First Officer Qualification rule, 121.436(a) requires every Part 121 pilot (PIC or SIC) to hold an ATP certificate and an aircraft type rating; a restricted-privileges ATP issued under 61.160 satisfies this for an SIC. The 1,000-hour requirement (121.436(a)(3)) applies only to the PIC and may be met with SIC time in 121 operations, PIC time under 91.1053(a)(2)(i) or 135.243(a)(1), or a combination. An SIC-only type rating (61.55) does not satisfy 121.436."
+    exp: "Since the 2013 First Officer Qualification rule, 121.436 requires every Part 121 pilot to hold an ATP certificate and an aircraft type rating: paragraph (a) for the PIC (an ATP not subject to the 61.167 restricted-privileges limitations) and paragraph (b) for the SIC, for whom a restricted-privileges ATP issued under 61.160 is sufficient. The 1,000-hour requirement (121.436(a)(3)) applies only to the PIC and may be met with SIC time in 121 operations, PIC time under 91.1053(a)(2)(i) or 135.243(a)(1), or a combination. An SIC-only type rating (61.55) does not satisfy 121.436(b)."
   },
   {
     id: "ops-mcq-023", type: "mcq", topic: "ops", ref: "14 CFR 61.153, 61.159, 61.160", tags: ["atp"],
@@ -271,11 +271,11 @@ window.BANK.push(
     choices: [
       "A 21-year-old with a bachelor's degree with an aviation major from an institution of higher education, with at least 60 semester credit hours of aviation coursework, who completed commercial and instrument training through the school's Part 141 program",
       "A 23-year-old with an associate's degree with an aviation major",
-      "A 21-year-old former military pilot with 750 hours total time",
+      "A 20-year-old former military pilot with 1,000 hours total time",
       "Any applicant with 1,000 hours who has completed the ATP CTP course"
     ],
     a: 0,
-    exp: "61.160 sets the reduced totals: 750 hours for military pilots (61.160(a)), 1,000 hours for a bachelor's degree with an aviation major and at least 60 semester credit hours of aviation coursework (61.160(b)), and 1,250 hours for either an associate's degree with an aviation major (61.160(c)) or a bachelor's with 30-59 hours of aviation coursework (61.160(d)). All R-ATP routes require at least age 21 and 200 hours cross-country (versus 23 and 500 cross-country for the unrestricted ATP under 61.153 and 61.159). An R-ATP holder may serve as SIC but not PIC in Part 121 operations until the unrestricted ATP is earned."
+    exp: "61.160 sets the reduced totals: 750 hours for military pilots (61.160(a)), 1,000 hours for a bachelor's degree with an aviation major and at least 60 semester credit hours of aviation coursework (61.160(b)), and 1,250 hours for either an associate's degree with an aviation major (61.160(c)) or a bachelor's with 30-59 hours of aviation coursework (61.160(d)). All R-ATP routes require at least age 21 (so the 20-year-old is ineligible whatever his hours) and 200 hours cross-country (versus 23 and 500 cross-country for the unrestricted ATP under 61.153 and 61.159). An R-ATP holder may serve as SIC but not PIC in Part 121 operations until the unrestricted ATP is earned."
   },
   {
     id: "ops-mcq-024", type: "mcq", topic: "ops", ref: "14 CFR 61.156", tags: ["atp"],
@@ -337,7 +337,7 @@ window.BANK.push(
       "FDP 12 hours, flight time 8 hours; the crew must stop after the third leg"
     ],
     a: 1,
-    exp: "Table B for a 0500-0559 report gives 12 hours FDP for 1 through 4 segments, and Table A gives 9 hours of flight time for a 0500-1959 report. A 0530 report with an 1815 release is 12:45 of FDP, 45 minutes over. 117.19(a) allows the PIC and the certificate holder to extend an unaugmented FDP for unforeseen operational circumstances by up to 2 hours, but any extension of more than 30 minutes requires concurrence of both, may occur only once before the next 30-hour rest period, and must be reported to the FAA within 10 days. 13 hours would apply to a 0600 report; 14 hours to a 0700-1159 report."
+    exp: "Table B for a 0500-0559 report gives 12 hours FDP for 1 through 4 segments, and Table A gives 9 hours of flight time for a 0500-1959 report. A 0530 report with an 1815 release is 12:45 of FDP, 45 minutes over. 117.19(a) allows the PIC and the certificate holder, acting together, to extend the FDP for unforeseen operational circumstances arising before takeoff by up to 2 hours; an extension of more than 30 minutes may occur only once before the next 30-hour rest period under 117.25(b) and must be reported by the certificate holder to the FAA within 10 days. With four segments, 13 hours would require a 0700-1259 report (a 0600-0659 report gets 13 hours only for one or two segments), and 14 hours applies only to a 0700-1159 report with one or two segments."
   },
   {
     id: "ops-scn-002", type: "scenario", topic: "ops", ref: "14 CFR 135.225(c),(d)", tags: ["part135"],
@@ -361,7 +361,7 @@ window.BANK.push(
       "You may fly but must file a fatigue report within 24 hours so the airline can adjust future scheduling"
     ],
     a: 0,
-    exp: "117.5(a) requires each flightcrew member to report for an FDP rested and prepared to perform assigned duties; (b) prohibits the certificate holder from assigning, and the crewmember from accepting, an FDP if the crewmember has reported being too fatigued; (c) prohibits continuing a flight if the crewmember is determined to be too fatigued; and (d) requires the crewmember to affirmatively state fitness for duty as part of the dispatch or flight release before every flight. A scheduled rest period is not the same as an actual sleep opportunity, and no captain or scheduler can override your own self-assessment. Airlines must have a fatigue risk management plan and a non-punitive fatigue reporting process, so calling in fatigued is a legitimate, expected action."
+    exp: "117.5(a) requires each flightcrew member to report for an FDP rested and prepared to perform assigned duties; (b) prohibits the certificate holder from assigning, and the crewmember from accepting, an FDP if the crewmember has reported for it too fatigued to safely perform the assigned duties; (c) prohibits the certificate holder from letting a crewmember continue an FDP once the crewmember has reported being too fatigued to continue; and (d) requires the crewmember to affirmatively state fitness for duty as part of the dispatch or flight release before every flight. A scheduled rest period is not the same as an actual sleep opportunity, and no captain or scheduler can override your own self-assessment. Part 121 airlines must have an FAA-accepted fatigue risk management plan whose reporting policy is meant to encourage fatigue reports, so calling in fatigued is a legitimate, expected action."
   },
   {
     id: "ops-scn-004", type: "scenario", topic: "ops", ref: "14 CFR 135.267(b),(c),(d)", tags: ["part135"],
@@ -385,7 +385,7 @@ window.BANK.push(
   {
     id: "ops-card-002", type: "card", topic: "ops", ref: "14 CFR 135.244, 135.245, 135.247", tags: ["part135"],
     front: "Part 135 operating experience (135.244), SIC qualifications (135.245), and recent experience (135.247).",
-    back: "135.244 operating experience before serving as PIC carrying passengers: 10 hr single-engine, 15 hr multiengine reciprocating, 20 hr turboprop, 25 hr turbojet (may be reduced up to 50% by substituting one additional takeoff and landing per hour).\n135.245: SIC must hold at least a commercial certificate with appropriate category/class ratings and an instrument rating (for airplane IFR).\n135.247: 3 takeoffs and landings in that type (or category/class as applicable) within preceding 90 days to carry passengers; at night (1 hr after sunset to 1 hr before sunrise) they must be to a full stop."
+    back: "135.244 operating experience (applies only to PICs in COMMUTER passenger-carrying operations, not on-demand charter): 10 hr single-engine, 15 hr multiengine reciprocating, 20 hr multiengine turbine-engine-powered, 25 hr turbojet airplane, in the make and basic model (may be reduced by up to 50% by substituting one additional takeoff and landing per hour).\n135.245: SIC must hold at least a commercial certificate with appropriate category/class ratings and an instrument rating (the only exception is a helicopter SIC under VFR), and must meet instrument recency (6 approaches, holding, intercepting/tracking within 6 calendar months) to serve under IFR.\n135.247: 3 takeoffs and 3 landings as sole manipulator in the same category and class (and type, if a type rating is required) within the preceding 90 days to carry passengers; for night passenger flights they must have been made at night (1 hr after sunset to 1 hr before sunrise). Unlike 61.57(b), 135.247 requires full-stop landings only in tailwheel airplanes."
   },
   {
     id: "ops-card-003", type: "card", topic: "ops", ref: "14 CFR 135.209", tags: ["part135"],
@@ -395,7 +395,7 @@ window.BANK.push(
   {
     id: "ops-card-004", type: "card", topic: "ops", ref: "14 CFR 121.619, 121.639", tags: ["atp"],
     front: "Part 121 domestic: when is an alternate required, and what is the minimum fuel?",
-    back: "121.619 alternate not required if, for 1 hour before to 1 hour after ETA, forecast ceiling is at least 2,000 ft and visibility at least 3 miles (the 1-2-3 rule). Alternate minimums come from OpSpecs under 121.625 (not the standard 600-2 / 800-2).\n121.639 fuel: fly to the destination, then to the most distant alternate listed on the dispatch release, then 45 minutes at normal cruising fuel consumption.\nFlag/supplemental turbine (121.645(b)): destination + 10% of total flight time + alternate + 30 min holding at 1,500 ft above the alternate."
+    back: "121.619 alternate not required if, for 1 hour before to 1 hour after ETA, forecast ceiling is at least 2,000 ft and visibility at least 3 miles (the 1-2-3 rule). Alternate minimums come from OpSpecs under 121.625 (not the standard 600-2 / 800-2).\n121.639 fuel: fly to the destination, then to the most distant alternate listed on the dispatch release, then 45 minutes at normal cruising fuel consumption.\nFlag/supplemental turbojet (turbine other than turboprop) outside the 48 contiguous states (121.645(b)): destination + 10% of the total time from departure to destination + most distant alternate + 30 min holding at 1,500 ft above the alternate."
   },
   {
     id: "ops-card-005", type: "card", topic: "ops", ref: "14 CFR 121.687, 121.663, 121.597", tags: ["atp"],
@@ -410,12 +410,12 @@ window.BANK.push(
   {
     id: "ops-card-007", type: "card", topic: "ops", ref: "14 CFR 117.3, 117.19, 117.25, 117.27", tags: ["atp"],
     front: "Part 117 key definitions and limits: acclimated, theater, FDP extension, rest, consecutive nights.",
-    back: "Acclimated: in a theater for 72 hours, or given 36 consecutive hours of rest. Theater: departure and arrival points within 60 degrees of longitude.\nFDP extension (117.19): unaugmented up to 2 hr for unforeseen circumstances; more than 30 min needs PIC + certificate holder concurrence, only once before the next 30-hr rest, reported to FAA within 10 days.\nRest (117.25): 10 consecutive hr with 8 hr uninterrupted sleep opportunity before FDP; 30 consecutive hr free in any 168 hr; 56 hr (3 physiological nights) on return to base after >60 degrees longitude for more than 168 hr.\nConsecutive nights (117.27): max 3 FDPs infringing the WOCL (0200-0559), or 5 with a 2-hr mid-duty sleep opportunity."
+    back: "Acclimated: in a theater for 72 hours, or given 36 consecutive hours of rest. Theater: departure and arrival points within 60 degrees of longitude.\nFDP extension (117.19): the PIC and certificate holder together may extend up to 2 hr for unforeseen operational circumstances arising before takeoff; an extension of more than 30 min may occur only once before the next 30-hr rest and must be reported to the FAA within 10 days.\nRest (117.25): 10 consecutive hr with 8 hr uninterrupted sleep opportunity before FDP; 30 consecutive hr free in any 168 hr; 56 hr (3 physiological nights) on return to base after >60 degrees longitude for more than 168 hr.\nConsecutive nights (117.27): max 3 FDPs infringing the WOCL (0200-0559), or 5 with a 2-hr mid-duty sleep opportunity."
   },
   {
-    id: "ops-card-008", type: "card", topic: "ops", ref: "14 CFR 61.153, 61.159, 121.383(c)", tags: ["atp"],
+    id: "ops-card-008", type: "card", topic: "ops", ref: "14 CFR 61.153, 61.159, 121.383(d),(e)", tags: ["atp"],
     front: "Unrestricted ATP (airplane) eligibility and aeronautical experience; Part 121 age limit.",
-    back: "61.153: age 23, good moral character, English, hold commercial with instrument rating (or equivalent), pass knowledge and practical tests; ATP CTP (61.156) before the multiengine knowledge test.\n61.159: 1,500 hr total; 500 XC; 100 night; 50 in class (multiengine for AMEL); 75 instrument (actual or simulated); 250 PIC (or SIC performing PIC duties under supervision) including 100 XC and 25 night.\n121.383(c): no one who has reached their 65th birthday may serve as a pilot in Part 121 operations."
+    back: "61.153: age 23, good moral character, English, hold commercial with instrument rating (or equivalent), pass knowledge and practical tests; ATP CTP (61.156) before the multiengine knowledge test.\n61.159: 1,500 hr total; 500 XC; 100 night; 50 in class (multiengine for AMEL); 75 instrument (actual or simulated); 250 PIC (or SIC performing PIC duties under supervision) including 100 XC and 25 night.\n121.383(d),(e): no one who has reached their 65th birthday may serve as a pilot in Part 121 operations."
   },
   {
     id: "ops-card-009", type: "card", topic: "ops", ref: "14 CFR 121.542", tags: ["atp"],
@@ -453,24 +453,24 @@ window.BANK.push(
   {
     id: "ops-oral-003", type: "oral", topic: "ops", ref: "14 CFR 117.5, 117.9, 117.11", tags: ["atp"],
     q: "You're legal on paper for your FDP but you feel fatigued. What does Part 117 say, and what would you actually do?",
-    answer: "Part 117 puts the fitness-for-duty responsibility on me personally: 117.5 requires me to report rested and prepared, prohibits the airline from assigning me and me from accepting an FDP if I report that I am too fatigued, and requires me to affirmatively state that I am fit for duty as part of the dispatch release before each flight. Being within the Table A and B numbers is necessary but not sufficient. Practically, I would assess myself honestly using the fatigue training I receive under 117.9, tell the captain and crew scheduling early, and submit a fatigue report through the company's fatigue risk management program; those programs are required to be non-punitive. If fatigue develops during a trip, 117.5(c) prohibits continuing the flight once I am determined to be too fatigued to safely perform. The airline cannot discipline me for a good-faith fatigue call, and the alternative is accepting a risk the rule was written specifically to remove.",
+    answer: "Part 117 puts the fitness-for-duty responsibility on me personally: 117.5 requires me to report rested and prepared, prohibits the airline from assigning me and me from accepting an FDP if I report that I am too fatigued, and requires me to affirmatively state that I am fit for duty as part of the dispatch release before each flight. Being within the Table A and B numbers is necessary but not sufficient. Practically, I would assess myself honestly using the fatigue training I receive under 117.9, tell the captain and crew scheduling early, and submit a fatigue report through the company's fatigue risk management plan, whose reporting policy is meant to encourage fatigue reports rather than punish them. If fatigue develops during a trip, 117.5(c) prohibits the airline from letting me continue the FDP once I report that I am too fatigued to continue. Once I report fatigue the rule itself forbids the airline from assigning me, and the alternative is accepting a risk the rule was written specifically to remove.",
     points: [
       "117.5: report rested; may not accept FDP if too fatigued; affirmative fit-for-duty statement on the release",
       "Flight time and FDP tables are a ceiling, not a guarantee of fitness",
-      "Report early to captain and crew scheduling; use the non-punitive fatigue reporting system",
+      "Report early to captain and crew scheduling; use the company fatigue reporting system",
       "117.9 requires annual fatigue education and awareness training",
-      "117.5(c) prohibits continuing a flight once determined too fatigued"
+      "117.5(c): airline may not let a crewmember continue an FDP after a fatigue report"
     ]
   },
   {
     id: "ops-oral-004", type: "oral", topic: "ops", ref: "14 CFR 121.533, 121.537, 121.557, 121.593, 121.663", tags: ["atp"],
     q: "What is operational control, and how is it exercised at a Part 121 domestic carrier versus a supplemental carrier?",
-    answer: "Operational control is the authority over initiating, conducting, and terminating a flight, and it must be held by the certificate holder, never delegated to a customer or broker. At a domestic or flag carrier, 121.533 and 121.535 make the PIC and the aircraft dispatcher jointly responsible for preflight planning, delay, and dispatch release; no flight may start until a dispatcher specifically authorizes it (121.593), and both sign the dispatch release (121.663), which lists the airports, alternates, type of operation, minimum fuel, and weather. The dispatcher also monitors the flight and must pass along any information that could affect safety (121.601). At a supplemental carrier there is no dispatcher; 121.537 gives the Director of Operations and the PIC joint responsibility, exercised through a flight release under 121.597 prepared by a qualified flight follower. In every case the PIC retains full control and authority over the aircraft once underway and has emergency authority under 121.557 to deviate from any rule to the extent required.",
+    answer: "Operational control is the authority over initiating, conducting, and terminating a flight, and it must be held by the certificate holder, never delegated to a customer or broker. At a domestic or flag carrier, 121.533 and 121.535 make the PIC and the aircraft dispatcher jointly responsible for preflight planning, delay, and dispatch release; no flight may start until a dispatcher specifically authorizes it (121.593), and both sign the dispatch release (121.663), which lists the airports, alternates, type of operation, minimum fuel, and weather. The dispatcher also monitors the flight and must pass along any information that could affect safety (121.601). At a supplemental carrier there is no dispatcher; 121.537 gives the Director of Operations and the PIC joint responsibility, exercised under a flight following system through a flight release (121.597) executed by the PIC or the person the operator has authorized to exercise operational control, and signed by the PIC only when both believe the flight can be made safely. In every case the PIC retains full control and authority over the aircraft once underway and has emergency authority under 121.557 to deviate from any rule to the extent required.",
     points: [
       "Operational control = authority to initiate, conduct, and terminate a flight; stays with the certificate holder",
       "Domestic/flag: PIC and dispatcher jointly responsible (121.533/121.535); dispatcher must authorize (121.593)",
       "Dispatch release signed by both; contents per 121.687",
-      "Supplemental: Director of Operations and PIC; flight release (121.597), flight followers",
+      "Supplemental: Director of Operations and PIC; flight release (121.597) under a flight following system",
       "PIC emergency authority (121.557) and final authority in flight"
     ]
   },
@@ -490,7 +490,7 @@ window.BANK.push(
   {
     id: "ops-oral-006", type: "oral", topic: "ops", ref: "14 CFR 61.153, 61.156, 61.159, 61.160, 121.436", tags: ["atp"],
     q: "What are the eligibility paths to an ATP certificate, and how does an R-ATP differ from an unrestricted ATP at a Part 121 carrier?",
-    answer: "The unrestricted ATP under 61.153 and 61.159 requires age 23, a commercial certificate with instrument rating, the ATP CTP course before the multiengine knowledge test, and 1,500 hours total with 500 cross-country, 100 night, 75 instrument, 50 in class, and 250 PIC. 61.160 allows an ATP with restricted privileges at age 21 and 200 hours cross-country for military pilots at 750 hours, graduates of an aviation bachelor's program with 60 credit hours of aviation coursework at 1,000 hours, and graduates with a bachelor's with 30-59 hours or an associate's with 30 hours at 1,250 hours, in each case with the flight training done through the school's approved Part 141 program; a 21- or 22-year-old with 1,500 hours also receives an R-ATP until age 23. Under 121.436 every Part 121 pilot must hold an ATP and a type rating, and the R-ATP satisfies that for an SIC. To upgrade to captain, a pilot needs the unrestricted ATP plus 1,000 hours of qualifying time, typically as a Part 121 SIC.",
+    answer: "The unrestricted ATP under 61.153 and 61.159 requires age 23, a commercial certificate with instrument rating, the ATP CTP course before the multiengine knowledge test, and 1,500 hours total with 500 cross-country, 100 night, 75 instrument, 50 in class, and 250 PIC. 61.160 allows an ATP with restricted privileges at age 21 and 200 hours cross-country for military pilots at 750 hours, graduates of an aviation bachelor's program with 60 credit hours of aviation coursework at 1,000 hours, and graduates with a bachelor's with 30-59 hours or an associate's with 30 hours at 1,250 hours, the degree paths requiring the flight training to be done through the school's approved Part 141 program; a 21- or 22-year-old with 1,500 hours also receives an R-ATP until age 23. Under 121.436 every Part 121 pilot must hold an ATP and a type rating, and the R-ATP satisfies that for an SIC. To upgrade to captain, a pilot needs the unrestricted ATP plus 1,000 hours of qualifying time, typically as a Part 121 SIC.",
     points: [
       "Unrestricted ATP: 23 years old, 1,500 hr, 500 XC, 100 night, 75 instrument, 250 PIC; CTP before the knowledge test",
       "R-ATP (61.160): 21 years, 200 XC; 750 military / 1,000 bachelor's (60 hr) / 1,250 bachelor's (30-59 hr) or associate's",
@@ -502,14 +502,14 @@ window.BANK.push(
   {
     id: "ops-oral-007", type: "oral", topic: "ops", ref: "14 CFR 135.243, 135.293, 135.297, 135.299, 135.247, 135.244", tags: ["part135"],
     q: "A charter company wants to put you on the line as PIC of a PA-44 flying IFR passengers. What must be true of you before that first revenue leg?",
-    answer: "I need a commercial certificate with multiengine and instrument ratings and a current second-class medical, and the 135.243(c) experience of 1,200 hours total, 500 cross-country, 100 night, and 75 hours of instrument time with at least 50 in actual flight. I must complete the company's approved training program and pass the 135.293(a) written or oral test on company and regulatory knowledge, a 135.293(b) competency check in the aircraft, a 135.297 instrument proficiency check within the preceding 6 months, and a 135.299 line check over a company route within the preceding 12 months. Under 135.244 I need 15 hours of operating experience in a multiengine reciprocating airplane with a qualified pilot before carrying passengers, and 135.247 requires three takeoffs and landings in the type within 90 days, to a full stop for night passengers. Along the way I would also be reviewing the GOM, OpSpecs, and the company's hazmat and crew resource management training, because the line check will expect me to operate by the company's procedures, not just the FARs.",
+    answer: "I need a commercial certificate with multiengine and instrument ratings and a current second-class medical, and the 135.243(c) experience of 1,200 hours total, 500 cross-country, 100 night, and 75 hours of instrument time with at least 50 in actual flight. I must complete the company's approved training program and pass the 135.293(a) written or oral test on company and regulatory knowledge, a 135.293(b) competency check in the aircraft, a 135.297 instrument proficiency check within the preceding 6 months, and a 135.299 line check over a company route within the preceding 12 months. If the company were a commuter (scheduled) operator, 135.244 would also require 15 hours of operating experience in a multiengine reciprocating airplane under a check pilot before serving as PIC; it does not apply to on-demand charter. 135.247 requires three takeoffs and landings as sole manipulator in the same category and class (airplane multiengine land) within 90 days, done at night (1 hour after sunset to 1 hour before sunrise) for night passengers. Along the way I would also be reviewing the GOM, OpSpecs, and the company's hazmat and crew resource management training, because the line check will expect me to operate by the company's procedures, not just the FARs.",
     points: [
       "135.243(c): commercial + instrument; 1,200 total / 500 XC / 100 night / 75 instrument (50 actual)",
       "135.293(a) written/oral test and (b) competency check within 12 calendar months",
       "135.297 instrument proficiency check within 6 calendar months",
       "135.299 line check within 12 calendar months over a company route segment",
-      "135.244 operating experience: 15 hr multiengine reciprocating",
-      "135.247: 3 takeoffs/landings in type in 90 days (full stop at night)"
+      "135.244 operating experience (commuter operations only): 15 hr multiengine reciprocating",
+      "135.247: 3 takeoffs/landings in category and class in 90 days (at night for night passengers)"
     ]
   }
 );
