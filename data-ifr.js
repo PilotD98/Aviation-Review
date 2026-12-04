@@ -39,7 +39,7 @@ window.BANK.push(
       "Ceiling 800 ft and visibility 2 SM"
     ],
     a: 3,
-    exp: "Standard alternate minimums under 91.169(c)(1) are 600-2 for a precision approach and 800-2 for a non-precision approach. An RNAV LNAV approach is non-precision, so 800-2 applies. Published approach minimums are for flying the approach, not for selecting an alternate, and 1,000-3 is the VFR-based figure used for the destination exemption."
+    exp: "Standard alternate minimums under 91.169(c)(1) are 600-2 for a precision approach and 800-2 for a non-precision approach. An RNAV LNAV approach is non-precision, so 800-2 applies. Published approach minimums are for flying the approach, not for selecting an alternate, and 1,000-3 is basic VFR, not an alternate-filing standard (the destination exemption test is 2,000-3)."
   },
   {
     id: "ifr-mcq-004", type: "mcq", topic: "ifr", ref: "14 CFR 91.169(c)(2)", tags: ["ipc"],
@@ -114,8 +114,8 @@ window.BANK.push(
     exp: "The memory aid is AVEF: Assigned route; if being Vectored, direct to the fix, route, or airway specified in the vector clearance; the route ATC has advised may be Expected in a further clearance; and finally the route Filed in the flight plan. 'Expected' comes before 'filed' because ATC has already planned traffic around what they told you to expect."
   },
   {
-    id: "ifr-mcq-010", type: "mcq", topic: "ifr", ref: "14 CFR 91.185(c)(2)", tags: ["ipc"],
-    q: "Lost comms in IMC. You were assigned 6,000, told to expect 9,000 in 10 minutes, and the MEA on the next segment is 7,000. What altitude do you fly on that segment?",
+    id: "ifr-mcq-010", type: "mcq", topic: "ifr", ref: "14 CFR 91.185(c)(2); AIM 6-4-1", tags: ["ipc"],
+    q: "Lost comms in IMC. You were assigned 6,000 and told to expect 9,000 ten minutes after departure; that time has now passed, and the MEA on the segment you are flying is 7,000. What altitude do you fly on that segment?",
     choices: [
       "9,000 ft (the expected altitude), because it is the highest of the three for that segment",
       "6,000 ft, the last assigned altitude",
@@ -123,7 +123,7 @@ window.BANK.push(
       "The altitude you filed in the flight plan"
     ],
     a: 0,
-    exp: "91.185(c)(2) requires the highest of: the MEA for the route segment being flown, the altitude ATC advised to expect in a further clearance, or the last assigned altitude. Here 9,000 is highest, so fly 9,000. The comparison is made for each segment, so you may climb and descend as segments change (the MEA term uses the minimum altitude for IFR operations for that segment)."
+    exp: "91.185(c)(2) requires the highest of: the MEA for the route segment being flown, the altitude ATC advised to expect in a further clearance, or the last assigned altitude. Here 9,000 is highest, so fly 9,000. (AIM 6-4-1: when the expected altitude was tied to a time or fix, hold the higher of the assigned altitude or the MEA until that time or fix, then climb.) The comparison is made for each segment, so you may climb and descend as segments change (the MEA term uses the minimum altitude for IFR operations for that segment)."
   },
   {
     id: "ifr-mcq-011", type: "mcq", topic: "ifr", ref: "14 CFR 91.185(c)(3)", tags: ["ipc"],
@@ -310,14 +310,14 @@ window.BANK.push(
     exp: "Convert gradient to rate: ft/NM × groundspeed ÷ 60 = fpm, so 350 × 90 ÷ 60 = 525 fpm. The standard assumption when no gradient is published is 200 ft/NM, crossing the DER at least 35 ft above DER elevation, and no turn until 400 ft above DER elevation. Always use groundspeed, not airspeed, and remember a Seminole with one engine out may not meet a 350 ft/NM requirement at all."
   },
   {
-    id: "ifr-mcq-028", type: "mcq", topic: "ifr", ref: "AIM 5-3-4; Pilot/Controller Glossary (MOCA)", tags: ["ipc"],
+    id: "ifr-mcq-028", type: "mcq", topic: "ifr", ref: "14 CFR 91.177(a)(1); Pilot/Controller Glossary (MOCA)", tags: ["ipc"],
     q: "A MOCA (shown with an asterisk on the enroute chart) guarantees acceptable navigational signal coverage within what distance of the VOR?",
     choices: ["10 NM", "40 NM", "The entire airway segment", "22 NM"],
     a: 3,
     exp: "The MOCA provides the required obstacle clearance for the whole route segment but assures acceptable VOR signal coverage only within 22 NM of the VOR. The MEA provides both obstacle clearance and navigation signal coverage for the entire segment. ATC may assign an altitude down to the MOCA when you are within that 22 NM (or when using GPS, per AIM, you may be assigned the MOCA regardless)."
   },
   {
-    id: "ifr-mcq-029", type: "mcq", topic: "ifr", ref: "AIM 5-3-5; Pilot/Controller Glossary (MCA, MRA)", tags: ["ipc"],
+    id: "ifr-mcq-029", type: "mcq", topic: "ifr", ref: "14 CFR 91.177(b); Pilot/Controller Glossary (MCA, MRA)", tags: ["ipc"],
     q: "What is a Minimum Crossing Altitude (MCA) and when must you be at it?",
     choices: [
       "The lowest altitude at which an intersection can be identified by navaid; you must be at it to use the intersection as a reporting point",
@@ -329,7 +329,7 @@ window.BANK.push(
     exp: "An MCA is published where the MEA increases and the climb must begin before the fix so that obstacle clearance is maintained in the next segment. You must cross the fix at or above the MCA when continuing in the direction specified. An MRA, by contrast, is the lowest altitude at which a fix can be identified by navaid reception; it has nothing to do with obstacles."
   },
   {
-    id: "ifr-mcq-030", type: "mcq", topic: "ifr", ref: "14 CFR 91.175(i); AIM 5-4-7", tags: ["ipc"],
+    id: "ifr-mcq-030", type: "mcq", topic: "ifr", ref: "14 CFR 91.175(i); AIM 5-4-6", tags: ["ipc"],
     q: "You are being radar vectored at 4,000 ft and ATC says 'Cleared ILS runway 36 approach.' You are not yet on a published segment. What altitude do you maintain?",
     choices: [
       "4,000 ft until established on a segment of a published route or the IAP, unless ATC assigns a different altitude",
@@ -338,7 +338,7 @@ window.BANK.push(
       "Descend to the altitude shown for the first segment of the approach you will join"
     ],
     a: 0,
-    exp: "91.175(i): when on an unpublished route or being radar vectored, you maintain the last assigned altitude after an approach clearance until the aircraft is established on a segment of a published route or IAP, unless ATC assigns another altitude. The AIM 5-4-7 guidance is the same: 'maintain [altitude] until established.' Once established, you may descend to the altitude published for that segment."
+    exp: "91.175(i): when on an unpublished route or being radar vectored, you maintain the last assigned altitude after an approach clearance until the aircraft is established on a segment of a published route or IAP, unless ATC assigns another altitude. The AIM 5-4-6 guidance is the same: 'maintain [altitude] until established.' Once established, you may descend to the altitude published for that segment."
   },
   {
     id: "ifr-mcq-031", type: "mcq", topic: "ifr", ref: "AIM 5-4-21", tags: ["ipc"],
@@ -436,7 +436,7 @@ window.BANK.push(
     back: "STANDARD: cross DER ≥35 ft above DER elevation; climb to 400 ft above DER before any turn; climb ≥200 ft/NM to the minimum IFR altitude.\nODP: obstacle clearance only, textual or graphic, may be flown without ATC clearance (unless ATC assigns another DP); the 'T' triangle on the approach plate tells you nonstandard takeoff minimums and/or an ODP are published in the TPP front section.\nSID: ATC-assigned, graphic, provides obstacle clearance + transition to enroute structure.\nFPM = (ft/NM × groundspeed) ÷ 60."
   },
   {
-    id: "ifr-card-010", type: "card", topic: "ifr", ref: "AIM 5-3-4; AIM 5-3-5; IPH Ch. 2; Pilot/Controller Glossary", tags: ["ipc"],
+    id: "ifr-card-010", type: "card", topic: "ifr", ref: "14 CFR 91.177; AIM 5-3-4; IPH Ch. 2; Pilot/Controller Glossary", tags: ["ipc"],
     front: "Enroute minimum altitudes: MEA, MOCA, MRA, MCA, MAA, OROCA, MVA",
     back: "MEA: obstacle clearance + navaid signal coverage for whole segment.\nMOCA (*): obstacle clearance for segment; navaid coverage only within 22 NM of the VOR.\nMRA: lowest altitude to receive the navaids that define a fix.\nMCA: altitude you must cross a fix at when continuing toward a higher MEA.\nMAA: maximum authorized altitude (signal interference/airspace).\nOROCA: off-route; 1,000 ft (2,000 ft mountainous) clearance in the grid; no comm/nav guarantee.\nMVA: ATC's lowest vectoring altitude; not on pilot charts."
   },
@@ -490,7 +490,7 @@ window.BANK.push(
   },
   {
     id: "ifr-scn-004", type: "scenario", topic: "ifr", ref: "14 CFR 91.169; AIM 1-1-17; AIM 1-1-18", tags: ["ipc"],
-    q: "Planning an IFR flight in a WAAS-equipped C172S (GTN 650) to an airport forecast 1,500 overcast and 3 SM at ETA. The destination has only an RNAV (GPS) approach with LPV and LNAV minimums. The nearest candidate alternate also has only an RNAV (GPS) approach (LPV DA 250 ft, LNAV MDA 600 ft HAA) with no non-standard alternate minimums and is forecast 700 overcast and 3 SM. Can you file it?",
+    q: "Planning an IFR flight in a WAAS-equipped C172S (GTN 650) to an airport forecast 1,500 overcast and 3 SM at ETA. The destination has only an RNAV (GPS) approach with LPV and LNAV minimums. The nearest candidate alternate also has only an RNAV (GPS) approach (LPV DA 250 ft HAT, LNAV MDA 600 ft HAT) with no non-standard alternate minimums and is forecast 700 overcast and 3 SM. Can you file it?",
     choices: [
       "Yes; because the receiver is WAAS, the LPV DA counts as precision, so 600-2 applies and 700-3 meets it",
       "No; a GPS approach can only be planned at the destination or the alternate, never both",
@@ -577,7 +577,7 @@ window.BANK.push(
   {
     id: "ifr-oral-007", type: "oral", topic: "ifr", ref: "AIM 5-1-15; 14 CFR 91.157(b)(4); AIM 4-4-8", tags: ["ipc"],
     q: "When and how can you cancel IFR, and what should you consider before doing so? Also, what is VFR-on-top?",
-    answer: "I can cancel IFR any time I'm in VFR conditions outside Class A airspace, either with ATC or by calling flight service after landing at a non-towered airport; at a towered airport the flight plan is closed automatically when I land. Before canceling in the air I consider whether I can stay VFR all the way to the airport, that I lose IFR separation and the protection of the clearance, and that at a non-towered field holding the clearance may block other IFR traffic, so I cancel as soon as I'm sure of a VFR landing. VFR-on-top is an IFR clearance that lets me fly VFR altitudes above a cloud layer while remaining on my IFR flight plan; I must maintain VFR cloud clearances and visibility, fly VFR cruising altitudes, follow my IFR clearance and route, and it's not permitted in Class A.",
+    answer: "I can cancel IFR any time I'm in VFR conditions outside Class A airspace, either with ATC or by calling flight service after landing at a non-towered airport; at a towered airport the flight plan is closed automatically when I land. Before canceling in the air I consider whether I can stay VFR all the way to the airport, that I lose IFR separation and the protection of the clearance, and that at a non-towered field holding the clearance may block other IFR traffic, so I cancel as soon as I'm sure of a VFR landing. VFR-on-top is a pilot-requested IFR clearance that lets me fly at VFR altitudes in VFR conditions (above, below, or between layers) while remaining on my IFR flight plan; I must maintain VFR cloud clearances and visibility, fly VFR cruising altitudes, follow my IFR clearance and route, and it's not permitted in Class A.",
     points: ["Cancel only in VFR conditions, never in Class A", "Towered airport closes it on landing; non-towered: cancel with ATC/FSS", "Consider loss of separation/clearance and blocking other IFR traffic", "VFR-on-top: pilot-requested IFR clearance; VFR altitudes/cloud clearances; not in Class A", "SVFR at night requires an instrument-rated pilot and IFR-equipped aircraft"]
   },
   {
@@ -767,7 +767,7 @@ window.BANK.push(
       "Circling east of the runway is permitted at night only if the airport has a VASI/PAPI"
     ],
     a: 1,
-    exp: "Circling restrictions are published when terrain or obstacles in a sector cannot be protected to the circling MDA under certain conditions; 'at night' limits the restriction to night operations. Read the notes section and the minimums box carefully, because such notes also commonly restrict categories (e.g., 'Circling NA Cat D') or sectors ('Circling NA northwest of Rwy 9-27'). A 'visual segment obstacle' note on a plate similarly warns that the final visual segment is not obstacle-free to 34:1."
+    exp: "Circling restrictions are published when terrain or obstacles in a sector cannot be protected to the circling MDA under certain conditions; 'at night' limits the restriction to night operations. Read the notes section and the minimums box carefully, because such notes also commonly restrict categories (e.g., 'Circling NA Cat D') or sectors ('Circling NA northwest of Rwy 9-27'). A 'Visual Segment - Obstacles' note in the profile view (published in place of the VDA/TCH) similarly warns that obstacles lie between the MDA and the runway and must be avoided visually."
   },
 
   // ---------- charts / card ----------
@@ -813,7 +813,7 @@ window.BANK.push(
       "The airport is acceptable because alternate minimums are only advisory for Part 91 operations"
     ],
     a: 1,
-    exp: "The 'A' triangle tells you standard alternate minimums do not apply; the published values govern. 91.169(c)(1)(i)(A) requires using the alternate minimums specified for the procedure, so 900-2½ is the test, and a forecast of 700-2 fails it. The localizer is listed NA for alternate purposes. Alternate minimums are regulatory for Part 91 filing even though you may actually fly the approach to its published minimums if you divert there."
+    exp: "The 'A' triangle tells you standard alternate minimums do not apply; the published values govern. 91.169(c)(1)(i) requires using the alternate minimums specified for the procedure, so 900-2½ is the test, and a forecast of 700-2 fails it. The localizer is listed NA for alternate purposes. Alternate minimums are regulatory for Part 91 filing even though you may actually fly the approach to its published minimums if you divert there."
   },
   {
     id: "charts-scn-002", type: "scenario", topic: "charts", ref: "AIM 5-4-5; AIM 5-4-20", tags: ["ipc", "pa44"],
@@ -912,7 +912,7 @@ window.BANK.push(
       "The last valid reading, because DME unlocks in the cone of confusion"
     ],
     a: 1,
-    exp: "DME measures the straight-line (slant) distance from the aircraft to the antenna, so over the station it reads your altitude expressed in nautical miles (12,000 ft ≈ 2 NM). The error is greatest when high and close; at distances greater than about 3 times your altitude in NM it is negligible. DME groundspeed is accurate only when flying directly to or from the station; on an arc it reads near zero."
+    exp: "DME measures the straight-line (slant) distance from the aircraft to the antenna, so over the station it reads your altitude expressed in nautical miles (12,000 ft ≈ 2 NM). The error is greatest when high and close; it is negligible when you are 1 NM or more from the station for each 1,000 ft of altitude above it. DME groundspeed is accurate only when flying directly to or from the station; on an arc it reads near zero."
   },
   {
     id: "nav-mcq-006", type: "mcq", topic: "nav", ref: "AIM 1-1-9", tags: ["ipc"],
@@ -996,19 +996,19 @@ window.BANK.push(
       "Approaches only, since approach waypoints change rarely"
     ],
     a: 2,
-    exp: "AIM 1-1-17 allows enroute and terminal IFR use with an expired database if the pilot verifies the data for correctness against current charts. For approaches the database must be current, or the pilot must verify that the specific procedure has not been amended since the database was issued (the AFM supplement may be more restrictive). Many AFM supplements simply prohibit approaches with an expired database."
+    exp: "AIM 1-1-17 allows enroute and terminal IFR use with an expired database if the pilot verifies the data for correctness against current charts. For approaches the database must be current, or the pilot must verify that the specific procedure has not been amended since the database expired (the AFM supplement may be more restrictive). Many AFM supplements simply prohibit approaches with an expired database."
   },
   {
     id: "nav-mcq-013", type: "mcq", topic: "nav", ref: "14 CFR 91.225; 14 CFR 91.227", tags: ["ipc", "flight-review"],
     q: "Which airspace requires ADS-B Out under 91.225?",
     choices: [
       "All controlled airspace, including Class E below 10,000 ft MSL",
-      "Class A, B, and C; Class E at and above 10,000 ft MSL (excluding below 2,500 ft AGL); within the 30 NM Mode C veil of Class B primary airports; and Class E over the Gulf of Mexico at and above 3,000 ft MSL within 12 NM of the coast",
+      "Class A, B, and C; Class E at and above 10,000 ft MSL (excluding at and below 2,500 ft AGL); within the 30 NM Mode C veil of Class B primary airports; and Class E over the Gulf of America at and above 3,000 ft MSL within 12 NM of the coast",
       "Only Class A and B, and within 30 NM of a Class B primary airport",
       "Class B and C surface areas only, plus above FL180"
     ],
     a: 1,
-    exp: "91.225 mirrors the Mode C transponder rule of 91.215 (Class A, B, C; above 10,000 ft MSL except below 2,500 AGL; the 30-NM veil) and adds the Gulf of Mexico Class E area. Above FL180 the equipment must be 1090 MHz extended squitter; below FL180 either 1090ES or 978 MHz UAT is acceptable. 91.227 sets the performance requirements, and ATC may deny deviation requests for non-equipped aircraft."
+    exp: "91.225 mirrors the Mode C transponder rule of 91.215 (Class A, B, C; at and above 10,000 ft MSL except at and below 2,500 AGL; the 30-NM veil) and adds the Gulf of America Class E area. In Class A (18,000 ft MSL and above) the equipment must be 1090 MHz extended squitter; below 18,000 ft MSL either 1090ES or 978 MHz UAT is acceptable. 91.227 sets the performance requirements, and ATC may deny deviation requests for non-equipped aircraft."
   },
   {
     id: "nav-mcq-014", type: "mcq", topic: "nav", ref: "IFH Ch. 5", tags: ["ipc"],
@@ -1064,7 +1064,7 @@ window.BANK.push(
   {
     id: "nav-card-006", type: "card", topic: "nav", ref: "AIM 1-2-1; AIM 1-2-2; AIM 5-4-18", tags: ["ipc"],
     front: "RNAV vs RNP, and ADS-B Out basics",
-    back: "RNAV: navigation on any desired path within coverage of navaids/self-contained systems.\nRNP: RNAV plus onboard performance monitoring and alerting; the number is the 95% lateral accuracy in NM (RNP 2 enroute, RNP 1 terminal, RNP 0.3 approach).\nRNP AR: authorization required; special training/aircraft; curved RF legs and RNP < 0.3.\nADS-B OUT (91.225/91.227): required in Class A, B, C; Class E ≥10,000 MSL (not <2,500 AGL); 30 NM Mode C veil; Gulf Class E ≥3,000 MSL within 12 NM. 1090ES required above FL180; UAT (978) acceptable below."
+    back: "RNAV: navigation on any desired path within coverage of navaids/self-contained systems.\nRNP: RNAV plus onboard performance monitoring and alerting; the number is the 95% lateral accuracy in NM (RNP 2 enroute, RNP 1 terminal, RNP 0.3 approach).\nRNP AR: authorization required; special training/aircraft; curved RF legs and RNP < 0.3.\nADS-B OUT (91.225/91.227): required in Class A, B, C; Class E ≥10,000 MSL (not ≤2,500 AGL); 30 NM Mode C veil; Gulf Class E ≥3,000 MSL within 12 NM. 1090ES required in Class A; UAT (978) acceptable below 18,000 MSL."
   },
 
   // ---------- nav / scenario ----------
@@ -1109,7 +1109,7 @@ window.BANK.push(
   {
     id: "nav-oral-003", type: "oral", topic: "nav", ref: "AIM 7-3-3; AIM 5-4-5; AIM 1-1-18", tags: ["ipc"],
     q: "What are the temperature limits on an LNAV/VNAV approach, and why don't they apply to LPV?",
-    answer: "LNAV/VNAV vertical guidance may come from baro-VNAV, which computes the glidepath from barometric altitude. Since the altimeter reads high in cold air and low in hot air, the computed path flattens in the cold and steepens in the heat, so the chart publishes temperature limits, for example 'Baro-VNAV NA below −15°C or above 48°C,' outside of which the DA may not be used unless the aircraft has temperature-compensated VNAV. A WAAS receiver flying LNAV/VNAV uses a geometric, satellite-derived glidepath that isn't affected by temperature, so the limitation doesn't apply to it, and the same is true of LPV, which is why LPV lines carry no temperature note. Regardless of the type of vertical guidance, at a Cold Temperature Airport I still correct the published altitudes on the indicated segments because the altimeter itself is in error.",
+    answer: "LNAV/VNAV vertical guidance may come from baro-VNAV, which computes the glidepath from barometric altitude. Since the altimeter reads high in cold air and low in hot air, the computed path flattens in the cold and steepens in the heat, so the chart publishes temperature limits, for example 'For uncompensated Baro-VNAV systems, LNAV/VNAV NA below −15°C or above 48°C,' outside of which the DA may not be used unless the aircraft has temperature-compensated VNAV. A WAAS receiver flying LNAV/VNAV uses a geometric, satellite-derived glidepath that isn't affected by temperature, so the limitation doesn't apply to it, and the same is true of LPV, which is why LPV lines carry no temperature note. Regardless of the type of vertical guidance, at a Cold Temperature Airport I still correct the published altitudes on the indicated segments because the altimeter itself is in error.",
     points: ["Baro-VNAV glidepath derived from barometric altitude; cold flattens, heat steepens it", "Published temperature limits on LNAV/VNAV lines; NA outside them without temp compensation", "WAAS LNAV/VNAV and LPV use geometric glidepaths: limits don't apply", "Cold Temperature Airport corrections still apply to indicated altitudes", "Know which source your avionics are using"]
   },
   {

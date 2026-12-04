@@ -5,7 +5,7 @@ window.LESSONS.push(
   topic: "regs",
   title: "Getting current again: flight review, IPC, medical",
   minutes: 7,
-  refs: ["14 CFR 61.56", "14 CFR 61.57(c),(d)", "14 CFR 61.23", "14 CFR 61.113(i); Part 68", "AC 61-98D", "Instrument ACS (FAA-S-ACS-8C), IPC appendix"],
+  refs: ["14 CFR 61.56", "14 CFR 61.57(c),(d)", "14 CFR 61.23", "14 CFR 61.113(i); Part 68", "AC 61-98E", "Instrument ACS (FAA-S-ACS-8C), IPC appendix"],
   tags: ["flight-review", "ipc"],
   quiz: ["regs-mcq-001", "regs-mcq-002", "regs-mcq-005", "regs-mcq-006", "regs-mcq-007", "regs-card-002", "regs-oral-001", "ifr-oral-010"],
   keywords: ["flight review", "IPC", "medical", "BasicMed", "61.56", "61.23", "currency", "WINGS"],
@@ -77,7 +77,7 @@ window.LESSONS.push(
     ] },
     { h: "Instrument: 61.57(c)" },
     { memo: { title: "6-6-HIT", text: "6 approaches in the preceding 6 calendar months, plus Holding, Intercepting and Tracking courses with navigation systems." } },
-    { p: "The tasks may be done in actual conditions, in simulated conditions with a **safety pilot**, or in an FFS, FTD, or FAA-approved ATD representing the aircraft category. Since 2018 an instructor does not have to be present for ATD currency work, and you can mix aircraft and device time freely within the six months. What makes an approach loggable (InFO 15012 and the 2015 Chief Counsel interpretation): flown **solely by reference to instruments**, in actual IMC or under a view-limiting device, and flown to **DA or MDA**, except that in actual conditions you may break out above minimums and still log it provided you were in IMC from at least the **final approach fix**. Log location, type of approach, and for simulated conditions the **safety pilot's name** (61.51(g))." },
+    { p: "The tasks may be done in actual conditions, in simulated conditions with a **safety pilot**, or in an FFS, FTD, or FAA-approved ATD representing the aircraft category. Since 2018 an instructor does not have to be present for ATD currency work, and you can mix aircraft and device time freely within the six months. What makes an approach loggable (InFO 15012, September 2015): flown **solely by reference to instruments**, in actual IMC or under a view-limiting device, established on each required segment and flown to **DA or MDA**, except that in actual conditions you may break out above minimums and still log it provided the transition from IMC to visual conditions happened **on the final approach segment** (inside the final approach fix). Log location, type of approach, and for simulated conditions the **safety pilot's name** (61.51(g))." },
     { h: "Lapse and the IPC: 61.57(d)" },
     { p: "If you have not met (c) within the preceding 6 calendar months, you may not act as PIC under IFR, but for the **next 6 calendar months** you can still get current the normal way with a safety pilot or a device. Once more than 6 calendar months pass beyond that (12 calendar months since you were last current, counting from the end of the month), you need an **IPC** from an authorized instructor, examiner, or other person authorized by the FAA, covering the areas of operation and tasks listed in the Instrument ACS. The IPC may be done partly in an FFS/FTD/ATD, but the circling approach and landing tasks must be in an aircraft or FFS." },
     { callout: "Calendar-month arithmetic: last current in January 2025 means legal IFR through 31 July 2025, self-recovery allowed through 31 January 2026, IPC required from 1 February 2026.", kind: "tip" },
@@ -85,7 +85,7 @@ window.LESSONS.push(
     { ul: [
       "At least a **private pilot** certificate with **category and class** ratings appropriate to the aircraft (a single-engine-only private pilot cannot be your safety pilot in the Seminole).",
       "Adequate forward and side vision from the other seat, or a competent observer.",
-      "The safety pilot is a **required crewmember**, so they need a medical. Under the FAA's stated position a BasicMed pilot can serve as safety pilot only if they are also acting as PIC.",
+      "The safety pilot is a **required crewmember**, so they need a medical or BasicMed. Since the December 2022 amendment, 61.113(i) lets a BasicMed pilot serve as a required flightcrew member (safety pilot) whether or not they are the acting PIC; before that, BasicMed worked only if the safety pilot was acting as PIC.",
       "Logging: the safety pilot may log PIC only if they are the acting PIC by agreement (61.51(e)(1)(iii)); otherwise they log SIC time for the period the view-limiting device is in use."
     ] },
     { h: "Common interview follow-ups" },
@@ -99,7 +99,7 @@ window.LESSONS.push(
     { ul: [
       "State the night window in 61.57(b) and why it differs from the logging definition of night.",
       "You did 3 full-stop night landings in a 172 last week. Can you carry passengers at night in the Seminole?",
-      "What four things must be logged for a simulated approach to count?",
+      "What must be logged for a simulated approach to count?",
       "Your last 6-6-HIT month was March 2026. When does the IPC become mandatory?",
       "Who can be your safety pilot for hood work in a PA-44, and what do they log?"
     ] }
@@ -139,9 +139,9 @@ window.LESSONS.push(
       "**Student instruction**",
       "**Nonstop commercial air tours** that begin and end at the same airport within a **25 SM** radius, conducted under **91.147** (requires a Letter of Authorization, drug and alcohol program, and passenger briefing rules)",
       "**Ferry or training flights**",
-      "**Aerial work**: crop dusting, seeding, spraying, bird chasing; **banner towing**; **aerial photography or survey**; **fire fighting**; helicopter construction/repair work; **pipeline and power-line patrol**",
-      "**Sightseeing flights in hot-air balloons** and **parachute operations** within 25 SM",
-      "Helicopter flights within a 25 SM radius with specific restrictions",
+      "**Aerial work**: crop dusting, seeding, spraying, bird chasing; **banner towing**; **aerial photography or survey**; **fire fighting**; rotorcraft or powered-lift construction/repair work; **pipeline and power-line patrol**",
+      "**Sightseeing flights in hot-air balloons or gliders** and nonstop **parachute operations** within 25 SM",
+      "Rotorcraft or powered-lift flights within a 25 SM radius with specific restrictions",
       "Emergency mail service, and carrying candidates in elections (91.321)"
     ] },
     { h: "The classic scenarios" },
@@ -190,7 +190,7 @@ window.LESSONS.push(
       ["Night VFR (c)", "+ FLAPS", "Fuses (spare set or 3 of each kind if accessible), Landing light (if for hire), Anticollision lights, Position lights, Source of electrical energy"],
       ["IFR (d)", "+ GRABCARD", "Generator/alternator of adequate capacity, Radios/nav equipment suitable for the route, Attitude indicator, Ball (slip-skid), Clock with sweep second hand or digital presentation, Altimeter (sensitive, adjustable), Rate of turn indicator, Directional gyro"]
     ] } },
-    { p: "Above **FL240** (91.205(e)) you also need DME or suitable RNAV if VOR navigation is required. For the glass-cockpit 172S, the G1000 provides attitude, heading, turn rate and the clock, but the **standby** attitude, altimeter and airspeed are required by the type certificate and the KOEL, which brings us to 91.213." },
+    { p: "At and above **FL240** (91.205(e)) you also need DME or suitable RNAV if VOR navigation is required. For the glass-cockpit 172S, the G1000 provides attitude, heading, turn rate and the clock, but the **standby** attitude, altimeter and airspeed are required by the type certificate and the KOEL, which brings us to 91.213." },
     { h: "Inoperative equipment without an MEL (91.213(d))" },
     { p: "Part 91 lets you fly a non-turbine airplane, rotorcraft, glider, balloon, powered parachute or weight-shift aircraft with inoperative equipment **without** an MEL or ferry permit only if **all** of these are true:" },
     { ol: [
@@ -217,7 +217,7 @@ window.LESSONS.push(
     { memo: { title: "AV1ATE", text: "Annual 12 months, VOR 30 days, 100-hour, Altimeter 24 months, Transponder 24 months, ELT 12 months." } },
     { h: "Check yourself" },
     { ul: [
-      "List GRABCARD and say which item is added for flight above FL240.",
+      "List GRABCARD and say which item is added for flight at and above FL240.",
       "Walk through the six 91.213(d) conditions for an inoperative turn coordinator in a glass 172 on a day VFR flight.",
       "The 100-hour is due at 1,250.0 and the tach reads 1,254.3 at the home field. Can you fly a lesson? Reposition to the shop 50 NM away?",
       "Which inspections are required for an IFR flight in controlled airspace, and how often?",
@@ -302,7 +302,7 @@ window.LESSONS.push(
     { h: "When is an alternate required? (91.169(b))" },
     { p: "An alternate is **not** required when, for the first airport of intended landing, **both** are true: (1) a standard or special **instrument approach procedure** is published for that airport; and (2) weather reports or forecasts, or any combination, indicate that from **1 hour before to 1 hour after the ETA** the **ceiling will be at least 2,000 ft above the airport elevation** and the **visibility will be at least 3 SM**. Miss either one and you file an alternate." },
     { memo: { title: "1-2-3", text: "Within 1 hour before and after ETA, ceiling at least 2,000 ft and visibility at least 3 SM, or you need an alternate. No IAP at the destination means you always need one." } },
-    { callout: "A TEMPO or PROB group inside the ETA window that drops the forecast below 2,000/3 counts against you. The FAA Chief Counsel treats conditional forecast language as part of 'the forecast'.", kind: "warn" },
+    { callout: "A TEMPO or PROB group inside the ETA window that drops the forecast below 2,000/3 counts against you. 91.169 says 'weather reports or forecasts, or any combination of them', with no exception for conditional groups, so the standard (and conservative) reading is that a TEMPO or PROB line is part of the forecast.", kind: "warn" },
     { h: "What makes an airport a legal alternate? (91.169(c))" },
     { table: { head: ["Alternate has", "Required forecast at ETA at the alternate"], rows: [
       ["Published nonstandard alternate minimums ('A' triangle, listed in TPP front section)", "Those minimums"],
@@ -352,8 +352,8 @@ window.LESSONS.push(
       ["Above 14,000", "265", "1.5 minutes"]
     ] } },
     { ul: [
-      "Cross the fix initially at or below the maximum holding speed: **slow to holding speed within 3 minutes** of your ETA at the fix. The Seminole and 172 are never close to these limits, but the question still gets asked.",
-      "Timing: the **inbound** leg is what is timed. Start the outbound timing **abeam the fix** or when **wings level** outbound, whichever occurs later; adjust the outbound time so the inbound leg is 1 minute (or 1.5).",
+      "Cross the fix initially at or below the maximum holding speed: **start the speed reduction when 3 minutes or less** from the fix. The Seminole and 172 are never close to these limits, but the question still gets asked.",
+      "Timing: the **inbound** leg is what is timed. Start the outbound timing **over or abeam the fix**, whichever occurs later; if the abeam position cannot be determined, start timing when the turn to outbound is completed (wings level); adjust the outbound time so the inbound leg is 1 minute (or 1.5).",
       "DME/GPS legs: the outbound leg ends when the charted distance from the fix is reached (DME) or when the along-track distance is reached (RNAV); no timing.",
       "Wind: correct the inbound leg normally, then **triple the drift correction on the outbound leg**."
     ] },
@@ -365,7 +365,7 @@ window.LESSONS.push(
       "**Parallel**: arriving from the non-holding side. Cross the fix, turn to parallel the holding course **outbound** on the non-holding side for 1 minute, then turn **toward the holding side** through more than 180 degrees to intercept inbound.",
       "The AIM allows **plus or minus 5 degrees** on the sector boundaries; pick the easier entry."
     ] },
-    { memo: { title: "Thumb rule (standard, right turns)", text: "Right thumb over the heading indicator on the inbound course, thumb tip at the top: the heading under your thumb area is teardrop, the opposite small sector is parallel, everything else direct. Use the left thumb for left turns." } },
+    { memo: { title: "Thumb rule (standard, right turns)", text: "Flying toward the fix, find the hold's OUTBOUND course on the heading indicator. Right thumb at the 3-o'clock index roughly marks the 70-degree line: outbound course in the upper-right sector between the nose and your thumb (within 70 degrees right of the nose) is teardrop; in the upper-left sector (within 110 degrees left of the nose) is parallel; in the remaining 180 degrees (the bottom half, tilted along the thumb line) is direct. For left turns use the left thumb at 9 o'clock and mirror it." } },
     { h: "Reports and the rest of the procedure" },
     { ul: [
       "Mandatory reports (AIM 5-3-3): **time and altitude** reaching the holding fix, and **when leaving** the fix. Also report when you are unable to make the EFC-based plan.",
@@ -407,7 +407,7 @@ window.LESSONS.push(
       "At a tower you may receive **light gun signals** (AIM 4-3-13): steady green is cleared to land, flashing green return for landing, steady red give way/continue circling, flashing red airport unsafe."
     ] },
     { h: "VFR conditions (91.185(b))" },
-    { p: "If the failure occurs in VFR conditions, or if VFR conditions are encountered **after** the failure, each pilot shall **continue the flight under VFR and land as soon as practicable**. Practicable, not possible: the AIM says this does not mean the nearest airport if a suitable one is reasonably close, and it is not a license to fly on to the destination through IMC because the weather there might be VFR. Once you are VFR, stay VFR." },
+    { p: "If the failure occurs in VFR conditions, or if VFR conditions are encountered **after** the failure, each pilot shall **continue the flight under VFR and land as soon as practicable**. Practicable, not possible: the AIM says this is not to be construed as 'as soon as possible' (you are not required to land at an unauthorized or unsuitable airport, or only minutes short of your destination), and it is not a license to fly on to the destination through IMC because the weather there might be VFR. Once you are VFR, stay VFR." },
     { h: "IFR conditions: route (91.185(c)(1))" },
     { memo: { title: "AVEF", text: "Assigned route; if being Vectored, direct from the point of failure to the fix, route, or airway specified in the vector clearance; otherwise the route ATC said to Expect in a further clearance; otherwise the route Filed in the flight plan." } },
     { h: "IFR conditions: altitude (91.185(c)(2))" },
@@ -608,7 +608,7 @@ window.LESSONS.push(
     { p: "The category is based on **Vref**, or if none is specified, **1.3 Vso at maximum certificated landing weight**. If you fly the final or the circle faster than your category speed, use the **next higher category's minimums**. Each line shows the DA or MDA, the visibility (statute miles, or RVR in hundreds of feet, e.g. 'RVR 24'), and the **HAT** (height above touchdown, straight-in) or **HAA** (height above airport, circling) in small type; the military ceiling-visibility pair in parentheses is not for civil use. Straight-in minimums apply only if the final approach course is within 30 degrees of runway alignment and the descent gradient is normal; otherwise the procedure carries only circling minimums. Circling minimums are shown by category; plates with the **inverse 'C'** symbol use the expanded 2013 circling radii (which are larger and altitude-dependent), and circling may be prohibited in sectors noted in the briefing strip." },
     { h: "5. Airport sketch and lighting" },
     { ul: [
-      "Runway layout, dimensions, lighting, displaced thresholds, and the **approach light system icon**: an **inverse 'A' with a number** identifies the system (ALSF-1, ALSF-2, SSALR, MALSR, MALSF, ODALS and so on; the number keys to the approach lighting legend in the TPP front matter), a **dot** on the icon means sequenced flashers, and a negative (reversed) symbol means pilot-controlled lighting.",
+      "Runway layout, dimensions, lighting, displaced thresholds, and the **approach light system icon**: a **circled 'A' with a number** identifies the system (ALSF-1, ALSF-2, SSALR, MALSR, MALSF, ODALS and so on; the number keys to the approach lighting legend in the TPP front matter), a **dot** on the icon means sequenced flashers, and a negative (reversed) symbol means pilot-controlled lighting.",
       "Whether the approach lights have **red terminating or side-row bars** (ALSF-1/ALSF-2) determines whether you can descend below 100 ft above TDZE on the lights alone (91.175(c)(3)(i)).",
       "Airport diagram pages for larger airports follow in the TPP; the **inoperative components table** is at the front of the TPP volume, as are the takeoff/alternate minimums pages."
     ] },
@@ -648,7 +648,7 @@ window.LESSONS.push(
     { h: "Routes" },
     { ul: [
       "**Victor airways** (V-routes) are VOR-based, from **1,200 ft AGL** (or higher where designated) up to but not including **18,000 ft MSL**. Protected width is 4 NM either side of centerline. Shown as a black line with the V number in a box.",
-      "**T-routes** are RNAV (GPS) low-altitude routes with the same altitude band, shown in blue with a 'T' number; they need an IFR-approved GPS/WAAS receiver.",
+      "**T-routes** are RNAV (GPS) low-altitude routes with the same altitude band, shown in blue with a 'T' number; they need an IFR-approved GPS (GNSS) receiver; WAAS is not required.",
       "**Jet routes** (J) and **Q-routes** live on the high-altitude chart from FL180 to FL450.",
       "**Mileage**: segment distances between fixes; the **total mileage between navaids** appears in a box; an **'x'** is a mileage breakdown point with no fix name.",
       "**Changeover point (COP)**: a staggered-line symbol with the mileage to each VOR; change frequency there instead of midway. Without a COP symbol, change over midway on a straight segment, or at the bend on a dogleg (AIM 5-3-6).",
@@ -675,7 +675,7 @@ window.LESSONS.push(
     { h: "Navaid boxes" },
     { ul: [
       "VOR, VOR/DME, VORTAC, and TACAN each have a distinct symbol; the frequency box shows identifier, frequency, Morse code and, after the ident, the class in parentheses: **(T)**, **(L)**, **(H)** or the newer **(VL)** / **(VH)**.",
-      "A navaid box with a **shadow** indicates a navaid with FSS or voice capability; an **underlined** frequency means no voice; a frequency box with a line to the navaid (remote communications outlet) gives the FSS frequency you can use through that site.",
+      "A navaid box with a **shadow** indicates that the navaid and its associated Flight Service Station share the same name; an **underlined** frequency means no voice; a frequency box with a line to the navaid (remote communications outlet) gives the FSS frequency you can use through that site.",
       "ARTCC sector frequencies appear in **postage-stamp boxes** with the center name and the remote site; use the one nearest your position when checking in after a lost-comm or an uncontrolled-airport departure."
     ] },
     { h: "Airports and airspace" },
@@ -786,7 +786,7 @@ window.LESSONS.push(
       ["Approach, LNAV", "Ramps from 1.0 NM to 0.3 NM over the 2 NM before the FAWP", "LNAV (or LNAV+V with advisory glidepath); must be active by 2 NM before the FAWP or do not descend on the final"],
       ["Approach, LPV / LP", "Angular, like a localizer, converging toward the runway", "LPV / LP; vertical guidance for LPV, none for LP"],
       ["Approach, LNAV/VNAV", "Lateral angular like LPV on WAAS units such as the G1000 and GTN (the angle comes from the database); vertical from WAAS or baro-VNAV", "L/VNAV"],
-      ["Missed", "0.3 NM until the first missed waypoint, then 1.0 NM terminal", "Sequencing resumes after the MAP when you activate the missed (or press SUSP/OBS on older units)"]
+      ["Missed", "WAAS: stays 0.3 NM until the turn initiation point when the first missed-approach leg is a TF leg aligned within 3 degrees of the final course, otherwise 1.0 NM terminal at once; non-WAAS (TSO-C129): 1.0 NM terminal as soon as the missed is activated", "Sequencing resumes after the MAP when you activate the missed (or press SUSP/OBS on older units)"]
     ] } },
     { callout: "'+V' is **advisory** vertical guidance on an LNAV or LP approach. Fly it, but your minimum is still the **MDA**, you must honor the stepdown fixes, and you may not treat it as a DA.", kind: "warn" },
     { h: "Minima lines on an RNAV (GPS) plate" },
@@ -837,15 +837,15 @@ window.LESSONS.push(
     { h: "PIC eligibility (135.243)" },
     { table: { head: ["Operation", "Certificate", "Total", "XC", "Night", "Instrument"], rows: [
       ["(a) Turbojet, 10+ passenger seats, or multiengine commuter (scheduled) ops", "ATP", "ATP minimums", "", "", ""],
-      ["(b) VFR passenger ops", "Commercial with category/class (and type if required) **plus an instrument rating for airplanes**", "500", "100", "25", ""],
+      ["(b) VFR passenger ops", "Commercial with category/class (and type if required) **plus an instrument rating for airplanes**", "500", "100", "25 (of the 100 XC hours, at night)", ""],
       ["(c) IFR passenger ops", "Commercial with instrument rating (or ATP)", "1,200", "500", "100", "75 (at least 50 in actual flight)"]
     ] } },
     { callout: "The instrument rating is required even for a **VFR-only** 135 airplane PIC (135.243(b)(3)). And the 1,200-hour IFR minimum is where most new commercial pilots get stuck; the 'CFI to 135' path exists because the hours are the gate, not the certificate.", kind: "tip" },
     { h: "Before you can carry passengers as PIC" },
     { ul: [
-      "**135.244 operating experience**: 10 hours single-engine, **15 hours multiengine reciprocating**, 20 hours multiengine turbine, 25 hours turbojet, flying as PIC under the supervision of a check pilot or qualified PIC; may be reduced up to 50% by substituting one additional takeoff and landing for each hour.",
-      "**135.247 recent experience**: 3 takeoffs and landings in the preceding 90 days in the type (category and class), at night to a full stop; this is the Part 135 version of 61.57.",
-      "**135.293** written or oral test and competency flight check (12 calendar months); **135.297** instrument proficiency check for IFR PICs (**6 calendar months**); **135.299** line check on a representative route (12 calendar months). The 135.297 check satisfies 61.57(c) currency.",
+      "**135.244 operating experience** (applies to **commuter** passenger-carrying operations only, not on-demand): 10 hours single-engine, **15 hours multiengine reciprocating**, 20 hours multiengine turbine, 25 hours turbojet, in that make and basic model, performing PIC duties under the supervision of a qualified check pilot; may be reduced by up to 50% by substituting one additional takeoff and landing for each hour.",
+      "**135.247 recent experience**: 3 takeoffs and 3 landings as sole manipulator in the preceding 90 days in the same category and class (and type if a type rating is required); for night passenger flights the three must have been made between 1 hour after sunset and 1 hour before sunrise (135.247 does not require them to be full-stop except in a tailwheel airplane). This is the Part 135 version of 61.57.",
+      "**135.293** written or oral test and competency flight check (12 calendar months); **135.297** instrument proficiency check for IFR PICs (**6 calendar months**); **135.299** line check on a representative route (12 calendar months). On flights for the certificate holder, 61.57 does not apply to a PIC who meets 135.243 and 135.247 (61.57(e)(2)); the 135.297 check is what keeps you instrument-qualified there.",
       "**135.225(e)**: a PIC of a **turbine-powered airplane** with fewer than **100 hours PIC in that type** adds 100 ft and 1/2 SM to published approach minimums, not to exceed the airport's alternate minimums (the 'high-minimums captain' rule). It does not apply to a piston Seminole, but expect the question.",
       "SIC (135.245): commercial with category/class ratings and an instrument rating; the SIC does not need 135.243 hours."
     ] },
@@ -873,7 +873,7 @@ window.LESSONS.push(
     { ul: [
       "Recite 135.243(c) for an IFR PIC, then (b) for VFR, including the rating gotcha.",
       "How much operating experience does 135.244 require in a PA-44, and how can it be reduced?",
-      "Name the three recurring 135 checks and their intervals; which one covers 61.57(c)?",
+      "Name the three recurring 135 checks and their intervals; which one takes the place of 61.57(c) on company flights?",
       "Two-pilot on-demand crew: flight time limit in 24 hours, maximum duty period, and required rest?",
       "You exceed 8 hours by 50 minutes due to a diversion. What rest is required next?"
     ] }
@@ -923,8 +923,8 @@ window.LESSONS.push(
     { p: "Read it as: the best you can do is **14 hours** for a mid-morning report with one or two legs; early-morning and late-evening reports and more segments shrink it toward 9. Augmented FDPs use Table C (117.17) and depend on rest-facility class and number of pilots, with no more than 3 segments. **Split duty** (117.15, unaugmented only): a scheduled rest opportunity of at least **3 hours** in a suitable accommodation, between **2200 and 0500 local**, is excluded from the FDP, but the FDP plus the rest may not exceed **14 hours** in total." },
     { h: "Extensions (117.19)" },
     { ul: [
-      "Unaugmented FDP may be extended up to **2 hours** for unforeseen circumstances; an extension of more than 30 minutes requires concurrence of the **PIC and the certificate holder**, is allowed only **once** before the next 30-hour rest, and must be reported to the FAA within **10 days** if it exceeds 30 minutes.",
-      "Augmented FDPs may be extended up to 3 hours under the same concurrence rule.",
+      "For unforeseen operational circumstances arising before takeoff, the **PIC and the certificate holder** together may extend a Table B or Table C FDP by up to **2 hours**; an extension of more than 30 minutes is allowed only **once** before the next 30-hour rest, may not break the 117.23 cumulative limits, and must be reported to the FAA within **10 days**.",
+      "Augmented (Table C) FDPs get the same 2-hour maximum; there is no 3-hour extension in 117.19.",
       "If the extension would exceed the limit by more than that, the flight may not depart; after takeoff the flight may continue to a safe landing."
     ] },
     { h: "Cumulative limits (117.23)" },
@@ -938,7 +938,7 @@ window.LESSONS.push(
       "Reserve (117.21): a short-call reserve availability period may not exceed **14 hours**, and RAP plus FDP together may not exceed the lesser of the Table B FDP plus 4 hours or **16 hours** (unaugmented); on long-call reserve you must get **12 hours' notice** if the assigned FDP begins before and runs into the WOCL. Airport standby counts entirely as FDP."
     ] },
     { h: "Fitness for duty (117.5): the interview answer" },
-    { p: "No certificate holder may assign, and no crewmember may accept, an FDP if the crewmember reports **too fatigued to safely perform duties**. You must affirmatively state you are fit when you report (most carriers do this on sign-in), the airline must have a non-punitive fatigue reporting system and a **fatigue risk management plan** (117.7/117.9), and a fatigue call is not something the company may discipline. The expected answer: 'Legal does not mean safe. I would assess sleep in the last 24 and 48 hours, time awake, and the WOCL exposure, and if I am not fit I call in fatigued, document it, and the FRMP handles the rest.'" },
+    { p: "No certificate holder may assign, and no crewmember may accept, an FDP if the crewmember reports **too fatigued to safely perform duties**. You must affirmatively state you are fit when you report (most carriers do this on sign-in), the airline must have an FAA-accepted **fatigue risk management plan** (FRMP, required by Public Law 111-216 sec. 212(b)) and a fatigue education and awareness training program (117.9); 117.7 is the separate, optional FRMS route to alternative limits; and a fatigue call is not something the company may discipline. The expected answer: 'Legal does not mean safe. I would assess sleep in the last 24 and 48 hours, time awake, and the WOCL exposure, and if I am not fit I call in fatigued, document it, and the FRMP handles the rest.'" },
     { h: "Check yourself" },
     { ul: [
       "Report at 0545, 3 legs, acclimated: maximum FDP and maximum flight time?",
@@ -954,7 +954,7 @@ window.LESSONS.push(
   topic: "ops",
   title: "ATP eligibility, R-ATP, ATP CTP and the Part 121 path",
   minutes: 8,
-  refs: ["14 CFR 61.153", "14 CFR 61.156", "14 CFR 61.159", "14 CFR 61.160", "14 CFR 61.39", "14 CFR 121.436", "14 CFR 121.434", "14 CFR 121.383(c)"],
+  refs: ["14 CFR 61.153", "14 CFR 61.156", "14 CFR 61.159", "14 CFR 61.160", "14 CFR 61.39", "14 CFR 121.436", "14 CFR 121.434", "14 CFR 121.383(d),(e)"],
   tags: ["atp"],
   quiz: ["ops-mcq-022", "ops-mcq-023", "ops-mcq-024", "ops-card-008", "ops-oral-006"],
   keywords: ["ATP", "R-ATP", "ATP CTP", "1500 hours", "61.159", "61.160", "121.436", "type rating", "age 65", "consolidation"],
@@ -984,7 +984,7 @@ window.LESSONS.push(
       ["Bachelor's degree with aviation major (61.160(b))", "1,000", "FAA-authorized institution (61.169 LOA), 60 semester credit hours of aviation coursework, commercial and instrument done under Part 141 through the school"],
       ["Associate's degree with aviation major (61.160(c))", "1,250", "30 semester credit hours of aviation coursework, same Part 141 conditions"],
       ["Bachelor's with 30-59 aviation credit hours (61.160(d))", "1,250", "Otherwise as (b)"],
-      ["Age 21-22 with full hours (61.160(f))", "1,500", "Standard experience; restricted only by age"]
+      ["Age 21-22 with full hours (61.160(f))", "1,500", "61.159 experience but only 200 XC needed; restriction comes off at age 23 with 500 XC"]
     ] } },
     { ul: [
       "All R-ATP paths need only **200 hours** cross-country instead of 500 (61.160(e),(f)); everything else in 61.159 still applies.",
@@ -998,8 +998,8 @@ window.LESSONS.push(
       "**121.436**: every 121 pilot holds an ATP (R-ATP acceptable for SIC) and a **type rating**; a 121 PIC also needs **1,000 hours** as SIC in 121 operations, or PIC in 91K/135 ops as listed, or a combination.",
       "Training sequence: basic indoctrination, aircraft systems ground school, FTD/FFS, type rating practical test (ATP practical if you do not already hold one), then **initial operating experience (IOE)** with a check airman on the line.",
       "**121.434(g) consolidation of knowledge and skills**: **100 hours** of line operating flight time within **120 days** after the practical test; the carrier may extend to 150 days only if by day 120 you complete refresher training or a check pilot observes you proficient on a supervised line flight.",
-      "**Age**: no person may serve as a pilot in Part 121 after reaching their **65th birthday** (121.383(c)).",
-      "Expect a 121.411 recurrent cycle, a line check every 12 calendar months, and a first-class medical every 6 months once you are 40."
+      "**Age**: no person may serve as a pilot in Part 121 after reaching their **65th birthday** (121.383(d),(e)).",
+      "Expect recurrent training (121.427) and proficiency checks (121.441), a PIC line check every 12 calendar months (121.440), and, as a captain exercising ATP privileges, a first-class medical every 6 calendar months once you are 40."
     ] },
     { memo: { title: "1,500-500-100-75-250", text: "ATP: 1,500 total, 500 XC, 100 night, 75 instrument, 250 PIC (with 100 XC and 25 night). R-ATP: 750 / 1,000 / 1,250 with 200 XC." } },
     { h: "Check yourself" },
@@ -1165,7 +1165,7 @@ window.LESSONS.push(
     { p: "The AIM says a minimum fuel advisory 'merely indicates that an emergency situation is possible should any undue delay occur.' When the remaining usable fuel suggests you need **traffic priority to ensure a safe landing**, you must **declare an emergency due to low fuel and report fuel remaining in minutes**. The AIM does not use the phrase 'emergency fuel'; ICAO phraseology that U.S. controllers recognize is **'MAYDAY MAYDAY MAYDAY FUEL'**, meaning you will land with less than your planned final reserve. Say 'minimum fuel' when you can accept no further delay; say Mayday when you need priority. Nothing in between helps you." },
     { memo: { title: "Minimum vs Mayday", text: "MINIMUM FUEL = no delay please, no priority. MAYDAY FUEL (or 'declaring an emergency, low fuel') = priority, fuel in minutes, souls on board." } },
     { h: "How to make the call (AIM 6-3-2)" },
-    { p: "Use the frequency in use first; if no answer, **121.5 MHz** (243.0 UHF), which every tower, center and FSS guards, then any nearby tower. If you cannot reach anyone, squawk **7700** and Mode C, and transmit in the blind. Include as many of these as needed, in this order:" },
+    { p: "Use the frequency in use first; if no answer, **121.5 MHz** (243.0 UHF), which military towers, most civil towers and radar facilities guard, then any nearby tower. If you cannot reach anyone, squawk **7700** and Mode C, and transmit in the blind. Include as many of these as needed, in this order:" },
     { ol: [
       "Distress or urgency signal (Mayday or Pan-Pan, three times) and the station called",
       "Aircraft identification and type",
